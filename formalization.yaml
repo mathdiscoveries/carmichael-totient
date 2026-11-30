@@ -2,25 +2,22 @@
 version: "v0.4"
 
 project:
-  name: "Carmichael's Totient Conjecture: Kernel-Verified 10^10,117 Lower Bound, 10^-5,057 Density Bound, Structural Theory, and Ford's k = 10 Descent"
+  name: "Carmichael's Totient Conjecture: Kernel-Verified 10^10,119 Lower Bound, 10^-5,059 Density Bound, 10^60 k = 10 Descent, and Structural Theory"
   description: >-
-    Unconditional Lean 4 + Mathlib formalization of Carmichael's totient
-    conjecture lower-bound and density-transfer theory (zero sorry, zero
-    native_decide, standard axioms only): proves 10^10,117 < x unconditionally
-    for every Carmichael counterexample x (10^10,240 < x in Case I and
-    10^10,117 < x in Case II via 161 kernel-checked Lucas primality ladders,
-    surpassing Masai and Valette's 1982 bound of 10^10,000), the unconditional
-    pure-kernel limiting singleton density bound liminf V1(X)/V(X) < 10^-5,057,
-    totient-value and density transfer via Ford's (1998) Lemmas 7.4-7.5 and
-    Chebyshev's prime lower bound, Ford's Lemma 7.2 prime-square forcing rule,
-    Klee's (1947) minimal-counterexample structure, Pomerance's (1974)
-    sufficient condition, Ford's reduction to k = 6, and the unconditional bound
-    m >= 32,000 for Ford's k = 10 divisible-preimage problem, plus non-vacuity
-    witnesses. Scope note: the larger 10^100,000,160,994 Carmichael bound,
-    10^-50,000,080,497 density bound, and m >= 10^60 k = 10 bound in the
-    companion manuscript (https://mathdiscoveries.org/results/carmichael-totient)
-    rely on external exact-integer certificates whose soundness and transfer
-    theorems are proved in this library.
+    Proves unconditionally in Lean 4.35 + Mathlib that every counterexample x to
+    Carmichael's totient conjecture satisfies x > 10^10,119 (x, phi(x) > 10^10,240 when 27
+    does not divide x; x > 10^10,119 and phi(x) > 10^10,118 when 27 divides x) via two
+    certified Lucas primality ladders totaling 161 prime entries, that its totient satisfies
+    m > 10^10,118 with limiting singleton density liminf V1(X)/V(X) < 10^-5,059, and that
+    every totient m whose positive preimages are all divisible by 10 satisfies m >= 10^60
+    via an 8,243-root certified descent forest (1,327 compressed trees, 3,154 Lucas primes).
+    Formalizes Ford's Lemma 7.2, Lemmas 7.4-7.5, k = 6 reduction, Klee's (1947) structure,
+    Pomerance's (1974) criterion, and zero-written-gap soundness, reciprocal-sum, and
+    bit-transfer theorems for the 10^100,000,160,994 external Lucas certificate. Covers 8 of
+    10 proved preprint claims in pure-kernel Lean 4 (134 compared theorems, 413 audited
+    declarations, zero sorry, zero native_decide, standard axioms only). Carmichael's
+    conjecture stays open. Companion paper and verification archive:
+    https://mathdiscoveries.org/results/carmichael-totient
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -32,6 +29,23 @@ classification:
   msc2020: ["11A25", "11N64", "11Y11"]
 
 sources:
+  - title: "Hundred-Billion-Digit Lower Bounds and Lean 4 Proofs for Carmichael's Totient Conjecture"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/carmichael-totient"
+    type: paper
+    location: "https://mathdiscoveries.org/results/carmichael-totient"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion version 5 preprint. Covers 8 of 10 proved claims (80%) in pure-kernel Lean 4
+      with zero written-only theorems or analytic gaps (134 compared theorems in this
+      repository; 413 axiom-audited declarations in the companion verification archive's
+      CarmichaelTotient/VerifyDraft5.lean). Only the 2 hundred-billion-digit bounds pair
+      Lean-proved soundness, reciprocal-sum, and bit-transfer theorems with the external
+      1.965-billion-prime Lucas computation. Generated and checked by AI research agents
+      built and directed by Tyler B. Hughes. No human mathematician has yet refereed the
+      proof.
   - title: "Note on Euler's phi-function"
     authors:
       - "Robert D. Carmichael"
@@ -64,7 +78,7 @@ sources:
     type: paper
     location: "Boll. Unione Mat. Ital., VI. Ser., A 1 (1982), 313-316 (Zbl 0484.10004)"
     relationship: formalizes
-    note: "Establishes x > 10^10,000; this formalization proves x > 10^10,117 purely inside the Lean 4 kernel."
+    note: "Establishes x > 10^10,000; this formalization proves x > 10^10,119 and m > 10^10,118 purely inside the Lean 4 kernel."
   - title: "The distribution of totients"
     authors:
       - "Kevin Ford"
@@ -72,23 +86,25 @@ sources:
     type: paper
     location: "Ramanujan J. 2 (1998), 67-151"
     relationship: formalizes
-    note: "Formulates Lemma 7.2, the k = 6 reduction, and the divisible-preimage problem in Section 7.3."
+    note: "Formulates Lemma 7.2, Lemmas 7.4-7.5, the k = 6 reduction, and the divisible-preimage problem in Section 7.3."
 
 status:
   scope: >-
-    Unconditionally proved inside Lean 4 + Mathlib with standard axioms only
-    (176 verified declarations, zero sorry, zero native_decide): 10^10,240 < x
-    in Case I, 10^10,117 < x in Case II, 10^10,117 < x unconditionally for every
-    Carmichael counterexample, the unconditional limiting singleton density
-    bound liminf V1(X)/V(X) < 10^-5,057, reciprocal-sum totient-value transfer,
-    Ford's Lemmas 7.4-7.5 and limiting density transfer, Ford's Lemma 7.2,
-    Klee's minimal-counterexample structure, Pomerance's sufficient condition,
-    Ford's k = 6 reduction, m >= 32,000 for every k = 10 divisible-preimage
-    witness, and concrete grounding witnesses. The library also proves the
-    soundness and transfer bridges CarmichaelBoundCertificate,
-    corollary_value_and_density_transfer, and K10RungCertificate; the larger
-    10^100,000,160,994, 10^-50,000,080,497, and 10^60 instances are verified
-    externally in exact integer arithmetic and are not proved inside Lean.
+    All 134 compared theorems in comparator.json (and all 78 CarmichaelTotient modules in
+    this repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero
+    sorry, zero native_decide, and only standard axioms [propext, Quot.sound,
+    Classical.choice]; all 413 public declarations of the companion version 5 snapshot are
+    axiom-audited in the downloadable verification archive at mathdiscoveries.org.
+    Unconditionally proved in pure-kernel Lean 4 (8 of 10 proved preprint claims, zero
+    written gaps): 10^10,240 < x, phi(x) in Case I, 10^10,119 < x and 10^10,118 < phi(x)
+    unconditionally, liminf V1(X)/V(X) < 10^-5,059, m >= 10^60 for Ford's k = 10
+    divisible-preimage problem across all 8,243 admissible roots, Ford's Lemma 7.2,
+    Lemmas 7.4-7.5, k = 6 reduction, Klee's minimal structure, Pomerance's criterion,
+    Erdos's 1958 sieve-implication theorem, and zero-written-gap soundness,
+    reciprocal-sum, and bit-transfer bridges for the external 1.965-billion-prime Lucas
+    certificate (x, phi(x) > 10^100,000,160,994 and liminf V1(X)/V(X) <
+    10^-50,000,080,497). sorry_count does not count the sorry bodies of statements in
+    Challenge.lean, which Solution.lean proves.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -100,12 +116,13 @@ automation:
       framework: "AI research agents built and directed by Tyler B. Hughes"
       tool_setup: >-
         AI research agents built and directed by Tyler B. Hughes developed and
-        checked the Lean 4 formalization and Lucas primality ladders.
+        checked the Lean 4.35 formalization, Lucas primality ladders, and
+        k = 10 descent forest compression.
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+      prompting_notes: "Statement-first pure-kernel formalization."
   spend_usd: "not tracked"
   notes: >-
     Generated and checked by AI research agents built and directed by Tyler B.
@@ -113,28 +130,375 @@ automation:
 
 fidelity:
   divergences: >-
-    The full manuscript also reports larger external exact-integer certificate
-    bounds (x, phi(x) > 10^100,000,160,994 and liminf V1(X)/V(X) <
-    10^-50,000,080,497 for Carmichael's conjecture, and m >= 10^60 for Ford's
-    k = 10 divisible-preimage question). Challenge.lean states only the 100%
-    unconditional Lean-proved bounds (x > 10^10,117, liminf V1(X)/V(X) <
-    10^-5,057, and m >= 32,000) and structural/transfer theorems; the soundness
-    and transfer bridges for larger certificates are formalized inside
-    CarmichaelTotient/CaseRules.lean, CarmichaelTotient/ValuationTree.lean, and
-    CarmichaelTotient/ValueAndDensityTransfer.lean.
+    None on the 8 pure-kernel preprint claims (including x > 10^10,119, m > 10^10,118,
+    liminf V1(X)/V(X) < 10^-5,059, and the full 8,243-root k = 10 descent to m >= 10^60).
+    Only the 2 hundred-billion-digit bounds in the companion preprint (x, m >
+    10^100,000,160,994 and liminf V1(X)/V(X) < 10^-50,000,080,497) remain conditioned on
+    the external 1.965-billion-prime Lucas certificate; their soundness, 2,000-seed
+    reciprocal-sum bound, and rational bit-to-decimal transfer theorems are proved
+    unconditionally in Challenge.lean / Solution.lean with zero written gaps.
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI review agents directed by Tyler B. Hughes"
   notes: >-
-    Audited by AI review agents and verified for standard axioms only via
-    CarmichaelTotient/Verify.lean and 6-kernel comparator replay. No human
-    mathematician has yet refereed the proof.
+    Audited by independent cross-family AI review agents for statement fidelity and
+    verified for standard axioms only across all 413 declarations in the companion
+    verification archive plus comparator replay on all 134 theorems in comparator.json.
+    No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "CarmichaelChallenge"
   statements:
+    - source: "totient_even_of_ge_three"
+      lean: "CarmichaelChallenge.totient_even_of_ge_three"
+      module: "Challenge"
+      status: proved
+    - source: "totient_two_mul_odd"
+      lean: "CarmichaelChallenge.totient_two_mul_odd"
+      module: "Challenge"
+      status: proved
+    - source: "four_dvd_counterexample"
+      lean: "CarmichaelChallenge.four_dvd_counterexample"
+      module: "Challenge"
+      status: proved
+    - source: "rad_pos"
+      lean: "CarmichaelChallenge.rad_pos"
+      module: "Challenge"
+      status: proved
+    - source: "dvd_rad_of_mem_primeFactors"
+      lean: "CarmichaelChallenge.dvd_rad_of_mem_primeFactors"
+      module: "Challenge"
+      status: proved
+    - source: "rad_dvd_self"
+      lean: "CarmichaelChallenge.rad_dvd_self"
+      module: "Challenge"
+      status: proved
+    - source: "totient_mul_of_primes_dvd"
+      lean: "CarmichaelChallenge.totient_mul_of_primes_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "totient_div_of_dvd_div_rad"
+      lean: "CarmichaelChallenge.totient_div_of_dvd_div_rad"
+      module: "Challenge"
+      status: proved
+    - source: "prime_dvd_of_ford_7_2"
+      lean: "CarmichaelChallenge.prime_dvd_of_ford_7_2"
+      module: "Challenge"
+      status: proved
+    - source: "prime_sq_dvd_of_pred_primes_dvd"
+      lean: "CarmichaelChallenge.prime_sq_dvd_of_pred_primes_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "prime_sq_dvd_of_ford_7_2"
+      lean: "CarmichaelChallenge.prime_sq_dvd_of_ford_7_2"
+      module: "Challenge"
+      status: proved
+    - source: "Ford's Lemma 7.2 prime-square forcing rule"
+      lean: "CarmichaelChallenge.ford_lemma_7_2"
+      module: "Challenge"
+      status: proved
+      note: "Every prime P = 1 + e*phi(d) under unitary divisor conditions satisfies P^2 | x."
+    - source: "rad_one"
+      lean: "CarmichaelChallenge.rad_one"
+      module: "Challenge"
+      status: proved
+    - source: "rad_six"
+      lean: "CarmichaelChallenge.rad_six"
+      module: "Challenge"
+      status: proved
+    - source: "nine_dvd_counterexample"
+      lean: "CarmichaelChallenge.nine_dvd_counterexample"
+      module: "Challenge"
+      status: proved
+    - source: "fortynine_dvd_counterexample"
+      lean: "CarmichaelChallenge.fortynine_dvd_counterexample"
+      module: "Challenge"
+      status: proved
+    - source: "fortythree_sq_dvd_counterexample"
+      lean: "CarmichaelChallenge.fortythree_sq_dvd_counterexample"
+      module: "Challenge"
+      status: proved
+    - source: "d_one_chain_closed"
+      lean: "CarmichaelChallenge.d_one_chain_closed"
+      module: "Challenge"
+      status: proved
+    - source: "step_6k_plus_1"
+      lean: "CarmichaelChallenge.step_6k_plus_1"
+      module: "Challenge"
+      status: proved
+    - source: "step_case1_12k_plus_1"
+      lean: "CarmichaelChallenge.step_case1_12k_plus_1"
+      module: "Challenge"
+      status: proved
+    - source: "step_case2_18k_plus_1"
+      lean: "CarmichaelChallenge.step_case2_18k_plus_1"
+      module: "Challenge"
+      status: proved
+    - source: "thirteen_sq_dvd_case1"
+      lean: "CarmichaelChallenge.thirteen_sq_dvd_case1"
+      module: "Challenge"
+      status: proved
+    - source: "carmichael_case_split"
+      lean: "CarmichaelChallenge.carmichael_case_split"
+      module: "Challenge"
+      status: proved
+    - source: "forcedCase1_sound"
+      lean: "CarmichaelChallenge.forcedCase1_sound"
+      module: "Challenge"
+      status: proved
+    - source: "forcedCase2_sound"
+      lean: "CarmichaelChallenge.forcedCase2_sound"
+      module: "Challenge"
+      status: proved
+    - source: "base_mul_prod_sq_dvd_case1"
+      lean: "CarmichaelChallenge.base_mul_prod_sq_dvd_case1"
+      module: "Challenge"
+      status: proved
+    - source: "base_mul_prod_sq_dvd_case2"
+      lean: "CarmichaelChallenge.base_mul_prod_sq_dvd_case2"
+      module: "Challenge"
+      status: proved
+    - source: "base_mul_prod_sq_dvd"
+      lean: "CarmichaelChallenge.base_mul_prod_sq_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "digit_bound_of_bit_sum"
+      lean: "CarmichaelChallenge.digit_bound_of_bit_sum"
+      module: "Challenge"
+      status: proved
+    - source: "digit_bound_strict_of_bit_sum"
+      lean: "CarmichaelChallenge.digit_bound_strict_of_bit_sum"
+      module: "Challenge"
+      status: proved
+    - source: "prime_of_lucas_witnesses"
+      lean: "CarmichaelChallenge.prime_of_lucas_witnesses"
+      module: "Challenge"
+      status: proved
+    - source: "case1_bound_from_certificate"
+      lean: "CarmichaelChallenge.case1_bound_from_certificate"
+      module: "Challenge"
+      status: proved
+    - source: "case2_bound_from_certificate"
+      lean: "CarmichaelChallenge.case2_bound_from_certificate"
+      module: "Challenge"
+      status: proved
+    - source: "carmichael_bound_from_certificate"
+      lean: "CarmichaelChallenge.carmichael_bound_from_certificate"
+      module: "Challenge"
+      status: proved
+    - source: "Certificate soundness theorem for large external Lucas certificates"
+      lean: "CarmichaelChallenge.carmichael_bound_strict_from_certificate"
+      module: "Challenge"
+      status: proved
+      note: "Transfers any verified Case I + Case II prime certificate to x > 10^D."
+    - source: "carmichael_case1_exact_dvd"
+      lean: "CarmichaelChallenge.carmichael_case1_exact_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "carmichael_case1_ge_10_pow_37"
+      lean: "CarmichaelChallenge.carmichael_case1_ge_10_pow_37"
+      module: "Challenge"
+      status: proved
+    - source: "carmichael_case2_exact_dvd"
+      lean: "CarmichaelChallenge.carmichael_case2_exact_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "carmichael_case2_ge_10_pow_41"
+      lean: "CarmichaelChallenge.carmichael_case2_ge_10_pow_41"
+      module: "Challenge"
+      status: proved
+    - source: "carmichael_counterexample_ge_10_pow_37"
+      lean: "CarmichaelChallenge.carmichael_counterexample_ge_10_pow_37"
+      module: "Challenge"
+      status: proved
+    - source: "carmichael_counterexample_gt_10_pow_37"
+      lean: "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_37"
+      module: "Challenge"
+      status: proved
+    - source: "totient_factorization_eq"
+      lean: "CarmichaelChallenge.totient_factorization_eq"
+      module: "Challenge"
+      status: proved
+    - source: "prime_dvd_totient_iff"
+      lean: "CarmichaelChallenge.prime_dvd_totient_iff"
+      module: "Challenge"
+      status: proved
+    - source: "Pomerance's (1974) sufficient condition"
+      lean: "CarmichaelChallenge.pomerance_sufficient_condition"
+      module: "Challenge"
+      status: proved
+      note: "If p^2 | x for every prime p with (p - 1) | phi(x), then x is a counterexample."
+    - source: "pomerance_conjecture_excludes_pomerance_numbers"
+      lean: "CarmichaelChallenge.pomerance_conjecture_excludes_pomerance_numbers"
+      module: "Challenge"
+      status: proved
+    - source: "isReduced_of_isMinimal"
+      lean: "CarmichaelChallenge.isReduced_of_isMinimal"
+      module: "Challenge"
+      status: proved
+    - source: "exists_minimal_counterexample"
+      lean: "CarmichaelChallenge.exists_minimal_counterexample"
+      module: "Challenge"
+      status: proved
+    - source: "exists_reduced_counterexample_dvd"
+      lean: "CarmichaelChallenge.exists_reduced_counterexample_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "not_eight_dvd_of_reduced"
+      lean: "CarmichaelChallenge.not_eight_dvd_of_reduced"
+      module: "Challenge"
+      status: proved
+    - source: "exact_four_dvd_of_reduced"
+      lean: "CarmichaelChallenge.exact_four_dvd_of_reduced"
+      module: "Challenge"
+      status: proved
+    - source: "not_fermat_prime_dvd_of_reduced"
+      lean: "CarmichaelChallenge.not_fermat_prime_dvd_of_reduced"
+      module: "Challenge"
+      status: proved
+    - source: "fermat_primes_not_dvd_of_reduced"
+      lean: "CarmichaelChallenge.fermat_primes_not_dvd_of_reduced"
+      module: "Challenge"
+      status: proved
+    - source: "Klee's (1947) minimal counterexample structure"
+      lean: "CarmichaelChallenge.minimal_counterexample_structure"
+      module: "Challenge"
+      status: proved
+      note: "Proves 4 | x0, not 8 | x0, and none of 5, 17, 257, 65537 divides x0."
+    - source: "erdos_mul_prime_counterexample_iff"
+      lean: "CarmichaelChallenge.erdos_mul_prime_counterexample_iff"
+      module: "Challenge"
+      status: proved
+    - source: "erdos_1958_totient_fiber_eq"
+      lean: "CarmichaelChallenge.erdos_1958_totient_fiber_eq"
+      module: "Challenge"
+      status: proved
+    - source: "Grounding witness for Euler's totient (phi(y) = 10)"
+      lean: "CarmichaelChallenge.totient_eq_ten_iff"
+      module: "Challenge"
+      status: proved
+      note: "Verifies Nat.totient y = 10 <-> y = 11 or y = 22."
+    - source: "erdos_1958_counterexample_step"
+      lean: "CarmichaelChallenge.erdos_1958_counterexample_step"
+      module: "Challenge"
+      status: proved
+    - source: "erdos_1958_infinitude_from_sieve"
+      lean: "CarmichaelChallenge.erdos_1958_infinitude_from_sieve"
+      module: "Challenge"
+      status: proved
+    - source: "exactPowDvd_or_succ_pow_dvd"
+      lean: "CarmichaelChallenge.exactPowDvd_or_succ_pow_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "exactPowDvd_factorization"
+      lean: "CarmichaelChallenge.exactPowDvd_factorization"
+      module: "Challenge"
+      status: proved
+    - source: "coprime_div_of_exactPowDvd"
+      lean: "CarmichaelChallenge.coprime_div_of_exactPowDvd"
+      module: "Challenge"
+      status: proved
+    - source: "unitary_of_exactPowDvd_finset"
+      lean: "CarmichaelChallenge.unitary_of_exactPowDvd_finset"
+      module: "Challenge"
+      status: proved
+    - source: "totient_prod_primes"
+      lean: "CarmichaelChallenge.totient_prod_primes"
+      module: "Challenge"
+      status: proved
+    - source: "ford_product_split_counterexample"
+      lean: "CarmichaelChallenge.ford_product_split_counterexample"
+      module: "Challenge"
+      status: proved
+    - source: "nineteen_sq_dvd_case2"
+      lean: "CarmichaelChallenge.nineteen_sq_dvd_case2"
+      module: "Challenge"
+      status: proved
+    - source: "step_case2b_54k_plus_1"
+      lean: "CarmichaelChallenge.step_case2b_54k_plus_1"
+      module: "Challenge"
+      status: proved
+    - source: "klee_three_way_case_split"
+      lean: "CarmichaelChallenge.klee_three_way_case_split"
+      module: "Challenge"
+      status: proved
+    - source: "Ford's (1998, Section 7.3) reduction to k = 6"
+      lean: "CarmichaelChallenge.no_k6_witness_implies_carmichael"
+      module: "Challenge"
+      status: proved
+      note: "Non-existence of a 6-divisible totient witness implies Carmichael's conjecture."
+    - source: "not_totient_odd_gt_one"
+      lean: "CarmichaelChallenge.not_totient_odd_gt_one"
+      module: "Challenge"
+      status: proved
+    - source: "Grounding witness for divisible-preimage predicate (k = 11, m = 110)"
+      lean: "CarmichaelChallenge.k11_witness_110"
+      module: "Challenge"
+      status: proved
+      note: "Verifies IsDivisibleTotientWitness 11 110 (non-vacuity check)."
+    - source: "k9_witness_54"
+      lean: "CarmichaelChallenge.k9_witness_54"
+      module: "Challenge"
+      status: proved
+    - source: "k3_witness_54"
+      lean: "CarmichaelChallenge.k3_witness_54"
+      module: "Challenge"
+      status: proved
+    - source: "k10_witness_iff"
+      lean: "CarmichaelChallenge.k10_witness_iff"
+      module: "Challenge"
+      status: proved
+    - source: "k10_lemma_A"
+      lean: "CarmichaelChallenge.k10_lemma_A"
+      module: "Challenge"
+      status: proved
+    - source: "k10_lemma_C_five"
+      lean: "CarmichaelChallenge.k10_lemma_C_five"
+      module: "Challenge"
+      status: proved
+    - source: "k10_lemma_C_two"
+      lean: "CarmichaelChallenge.k10_lemma_C_two"
+      module: "Challenge"
+      status: proved
+    - source: "k10_lemma_B"
+      lean: "CarmichaelChallenge.k10_lemma_B"
+      module: "Challenge"
+      status: proved
+    - source: "k10_lemma_B2"
+      lean: "CarmichaelChallenge.k10_lemma_B2"
+      module: "Challenge"
+      status: proved
+    - source: "k10_round1_five_force"
+      lean: "CarmichaelChallenge.k10_round1_five_force"
+      module: "Challenge"
+      status: proved
+    - source: "k10_round1_two_force"
+      lean: "CarmichaelChallenge.k10_round1_two_force"
+      module: "Challenge"
+      status: proved
+    - source: "Unconditional k = 10 divisible-preimage bound (32,000 <= m)"
+      lean: "CarmichaelChallenge.k10_witness_ge_32000"
+      module: "Challenge"
+      status: proved
+      note: "Round-1 unconditional bound for every k = 10 divisible-preimage witness."
+    - source: "k10_nonroot_closed"
+      lean: "CarmichaelChallenge.k10_nonroot_closed"
+      module: "Challenge"
+      status: proved
+    - source: "k10DescentTree_sound"
+      lean: "CarmichaelChallenge.k10DescentTree_sound"
+      module: "Challenge"
+      status: proved
+    - source: "k10_bound_from_rung_certificate"
+      lean: "CarmichaelChallenge.k10_bound_from_rung_certificate"
+      module: "Challenge"
+      status: proved
+    - source: "k10RungCertificate_4"
+      lean: "CarmichaelChallenge.k10RungCertificate_4"
+      module: "Challenge"
+      status: proved
     - source: "Unconditional Case I bound (10^10,240 < x)"
       lean: "CarmichaelChallenge.carmichael_case1_gt_10_pow_10240"
       module: "Challenge"
@@ -144,66 +508,208 @@ alignment:
       lean: "CarmichaelChallenge.carmichael_case2_gt_10_pow_10117"
       module: "Challenge"
       status: proved
-      note: "Unconditional over N when 27 | x, via 80 kernel-checked Lucas ladders."
+      note: "Preserved v1.0.0 Case II bound; strengthened to x > 10^10,119 and phi(x) > 10^10,118."
     - source: "Unconditional Carmichael counterexample bound (10^10,117 < x)"
       lean: "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10117"
       module: "Challenge"
       status: proved
-      note: "Combines Case I and Case II unconditionally; surpasses Masai-Valette (1982)."
-    - source: "Ford's Lemma 7.2 prime-square forcing rule"
-      lean: "CarmichaelChallenge.ford_lemma_7_2"
+      note: "Preserved v1.0.0 bound; sharpened to 10^10,119 < x."
+    - source: "carmichael_counterexample_gt_10_pow_10000"
+      lean: "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10000"
       module: "Challenge"
       status: proved
-      note: "Every prime P = 1 + e*phi(d) under unitary divisor conditions satisfies P^2 | x."
-    - source: "Klee's (1947) minimal counterexample structure"
-      lean: "CarmichaelChallenge.minimal_counterexample_structure"
+    - source: "carmichael_counterexample_gt_10_pow_1000"
+      lean: "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_1000"
       module: "Challenge"
       status: proved
-      note: "Proves 4 | x0, not 8 | x0, and none of 5, 17, 257, 65537 divides x0."
-    - source: "Pomerance's (1974) sufficient condition"
-      lean: "CarmichaelChallenge.pomerance_sufficient_condition"
+    - source: "carmichael_counterexample_gt_10_pow_400"
+      lean: "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_400"
       module: "Challenge"
       status: proved
-      note: "If p^2 | x for every prime p with (p - 1) | phi(x), then x is a counterexample."
-    - source: "Ford's (1998, Section 7.3) reduction to k = 6"
-      lean: "CarmichaelChallenge.no_k6_witness_implies_carmichael"
+    - source: "one_sub_sum_le_prod_one_sub"
+      lean: "CarmichaelChallenge.one_sub_sum_le_prod_one_sub"
       module: "Challenge"
       status: proved
-      note: "Non-existence of a 6-divisible totient witness implies Carmichael's conjecture."
-    - source: "Unconditional k = 10 divisible-preimage bound (32,000 <= m)"
-      lean: "CarmichaelChallenge.k10_witness_ge_32000"
+    - source: "totient_forcedDivisor_eq_real"
+      lean: "CarmichaelChallenge.totient_forcedDivisor_eq_real"
       module: "Challenge"
       status: proved
-      note: "Any totient m whose positive preimages are all divisible by 10 satisfies m >= 32,000."
-    - source: "Grounding witness for Euler's totient (phi(y) = 10)"
-      lean: "CarmichaelChallenge.totient_eq_ten_iff"
-      module: "Challenge"
-      status: proved
-      note: "Verifies Nat.totient y = 10 <-> y = 11 or y = 22."
-    - source: "Grounding witness for divisible-preimage predicate (k = 11, m = 110)"
-      lean: "CarmichaelChallenge.k11_witness_110"
-      module: "Challenge"
-      status: proved
-      note: "Verifies IsDivisibleTotientWitness 11 110 (non-vacuity check)."
-    - source: "Reciprocal-sum totient-value transfer (d >= 6 * 10^D and sum 1/p < 1/2 => 10^D < phi(x))"
+    - source: "Reciprocal-sum totient-value transfer"
       lean: "CarmichaelChallenge.totient_value_gt_of_forced_primes"
       module: "Challenge"
       status: proved
       note: "Transfers forced prime-square divisor bounds to the totient value m = phi(x)."
+    - source: "totient_mul_of_prime_dvd"
+      lean: "CarmichaelChallenge.totient_mul_of_prime_dvd"
+      module: "Challenge"
+      status: proved
+    - source: "totient_pow_mul_eq"
+      lean: "CarmichaelChallenge.totient_pow_mul_eq"
+      module: "Challenge"
+      status: proved
+    - source: "exists_max_pow_dvd"
+      lean: "CarmichaelChallenge.exists_max_pow_dvd"
+      module: "Challenge"
+      status: proved
     - source: "Ford's (1998) Lemmas 7.4-7.5 square-divisor totient injection"
       lean: "CarmichaelChallenge.ford_lemma_7_4_7_5"
       module: "Challenge"
       status: proved
       note: "Proves VDiv X a <= V (X / a) for all a >= 2 via integer-quotient injection."
+    - source: "V_mono"
+      lean: "CarmichaelChallenge.V_mono"
+      module: "Challenge"
+      status: proved
+    - source: "primeCounting_le_V"
+      lean: "CarmichaelChallenge.primeCounting_le_V"
+      module: "Challenge"
+      status: proved
+    - source: "V_pos"
+      lean: "CarmichaelChallenge.V_pos"
+      module: "Challenge"
+      status: proved
+    - source: "V1_le_two_mul_V_div"
+      lean: "CarmichaelChallenge.V1_le_two_mul_V_div"
+      module: "Challenge"
+      status: proved
+    - source: "frequently_V1_div_V_lt"
+      lean: "CarmichaelChallenge.frequently_V1_div_V_lt"
+      module: "Challenge"
+      status: proved
     - source: "Limiting singleton density bound (liminf V1(X)/V(X) <= 2 / min a1 a2)"
       lean: "CarmichaelChallenge.liminf_V1_div_V_le_two_div_min"
       module: "Challenge"
       status: proved
       note: "Proves liminf V1(X)/V(X) <= 2 / min a1 a2 via Ford Lemmas 7.4-7.5 and Chebyshev's lower bound."
-    - source: "Unconditional pure-kernel limiting singleton density bound (< 10^-5057)"
+    - source: "corollary_value_and_density_transfer"
+      lean: "CarmichaelChallenge.corollary_value_and_density_transfer"
+      module: "Challenge"
+      status: proved
+    - source: "Unconditional pure-kernel limiting singleton density bound (< 10^-5,057)"
       lean: "CarmichaelChallenge.carmichael_liminf_density_lt_10_pow_neg_5057"
       module: "Challenge"
       status: proved
-      note: "Unconditionally proves liminf V1(X)/V(X) < 1 / 10^5057 inside Lean 4."
+      note: "Preserved v1.0.0 density bound; sharpened to < 10^-5,059."
+    - source: "inv_le_ceilDiv_div"
+      lean: "CarmichaelChallenge.inv_le_ceilDiv_div"
+      module: "Challenge"
+      status: proved
+    - source: "sum_inv_le_ceilDiv_sum"
+      lean: "CarmichaelChallenge.sum_inv_le_ceilDiv_sum"
+      module: "Challenge"
+      status: proved
+    - source: "finset_ceilSum_eq_listCeilSum"
+      lean: "CarmichaelChallenge.finset_ceilSum_eq_listCeilSum"
+      module: "Challenge"
+      status: proved
+    - source: "sum_inv_toFinset_lt_of_listCeilSum"
+      lean: "CarmichaelChallenge.sum_inv_toFinset_lt_of_listCeilSum"
+      module: "Challenge"
+      status: proved
+    - source: "sum_inv_le_card_div_min"
+      lean: "CarmichaelChallenge.sum_inv_le_card_div_min"
+      module: "Challenge"
+      status: proved
+    - source: "sum_powersetCard_prod_le_pow"
+      lean: "CarmichaelChallenge.sum_powersetCard_prod_le_pow"
+      module: "Challenge"
+      status: proved
+    - source: "sum_Icc_pow_le_div_one_sub"
+      lean: "CarmichaelChallenge.sum_Icc_pow_le_div_one_sub"
+      module: "Challenge"
+      status: proved
+    - source: "sum_inv_additional_primes_le"
+      lean: "CarmichaelChallenge.sum_inv_additional_primes_le"
+      module: "Challenge"
+      status: proved
+    - source: "reciprocal_sum_le_of_seed_decomposition"
+      lean: "CarmichaelChallenge.reciprocal_sum_le_of_seed_decomposition"
+      module: "Challenge"
+      status: proved
+    - source: "reciprocal_sum_lt_half_of_seed_batch"
+      lean: "CarmichaelChallenge.reciprocal_sum_lt_half_of_seed_batch"
+      module: "Challenge"
+      status: proved
+    - source: "atanhPoly_le_log_ratio"
+      lean: "CarmichaelChallenge.atanhPoly_le_log_ratio"
+      module: "Challenge"
+      status: proved
+    - source: "log_ratio_le_atanhPoly_add"
+      lean: "CarmichaelChallenge.log_ratio_le_atanhPoly_add"
+      module: "Challenge"
+      status: proved
+    - source: "ten_pow_1936274_lt_two_pow_6432163"
+      lean: "CarmichaelChallenge.ten_pow_1936274_lt_two_pow_6432163"
+      module: "Challenge"
+      status: proved
+    - source: "six_mul_ten_pow_lt_two_pow_of_margin"
+      lean: "CarmichaelChallenge.six_mul_ten_pow_lt_two_pow_of_margin"
+      module: "Challenge"
+      status: proved
+    - source: "twelve_mul_ten_pow_lt_two_pow_of_margin"
+      lean: "CarmichaelChallenge.twelve_mul_ten_pow_lt_two_pow_of_margin"
+      module: "Challenge"
+      status: proved
+    - source: "case1_100b_bit_transfer"
+      lean: "CarmichaelChallenge.case1_100b_bit_transfer"
+      module: "Challenge"
+      status: proved
+    - source: "case2_100b_bit_transfer"
+      lean: "CarmichaelChallenge.case2_100b_bit_transfer"
+      module: "Challenge"
+      status: proved
+    - source: "Zero-written-gap 100-billion-digit value and density transfer theorem"
+      lean: "CarmichaelChallenge.hundred_billion_value_and_density_from_seed_batches"
+      module: "Challenge"
+      status: proved
+      note: "Pairs Lean-verified 2,000-seed ceiling sums and 10^1,936,274 < 2^6,432,163 with external Lucas batches."
+    - source: "ten_pow_59_lt_two_pow_196"
+      lean: "CarmichaelChallenge.ten_pow_59_lt_two_pow_196"
+      module: "Challenge"
+      status: proved
+    - source: "Unconditional Case I totient bound (10^10,240 < phi(x))"
+      lean: "CarmichaelChallenge.carmichael_case1_totient_gt_10_pow_10240"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional pure-kernel totient value bound in Case I."
+    - source: "Unconditional Case II totient bound (10^10,118 < phi(x))"
+      lean: "CarmichaelChallenge.carmichael_case2_totient_gt_10_pow_10118"
+      module: "Challenge"
+      status: proved
+      note: "Unconditional pure-kernel totient value bound when 27 | x."
+    - source: "Unconditional pure-kernel totient value (> 10^10,118) and density (< 10^-5,059)"
+      lean: "CarmichaelChallenge.carmichael_in_kernel_value_and_density_10118"
+      module: "Challenge"
+      status: proved
+      note: "Joint pure-kernel corollary proving phi(x) > 10^10,118 and liminf V1(X)/V(X) < 10^-5,059."
+    - source: "Unconditional pure-kernel totient value bound (10^10,118 < phi(x))"
+      lean: "CarmichaelChallenge.carmichael_totient_gt_10_pow_10118"
+      module: "Challenge"
+      status: proved
+      note: "Holds unconditionally for every Carmichael counterexample x."
+    - source: "carmichael_totient_gt_10_pow_10117"
+      lean: "CarmichaelChallenge.carmichael_totient_gt_10_pow_10117"
+      module: "Challenge"
+      status: proved
+    - source: "Unconditional pure-kernel limiting singleton density bound (< 10^-5,059)"
+      lean: "CarmichaelChallenge.carmichael_liminf_density_lt_10_pow_neg_5059"
+      module: "Challenge"
+      status: proved
+      note: "Unconditionally proves liminf V1(X)/V(X) < 1 / 10^5059 inside Lean 4."
+    - source: "Unconditional Carmichael counterexample bound (10^10,119 < x)"
+      lean: "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10119"
+      module: "Challenge"
+      status: proved
+      note: "Combines Case I and Case II via 161 certified Lucas ladder entries and 10^59 < 2^196."
+    - source: "Pure-kernel K = 60 rung certificate for Ford's k = 10 problem"
+      lean: "CarmichaelChallenge.k10RungCertificate_60"
+      module: "Challenge"
+      status: proved
+      note: "Instantiates K10RungCertificate 60 unconditionally inside the Lean 4 kernel."
+    - source: "Pure-kernel k = 10 divisible-preimage bound (10^60 <= m)"
+      lean: "CarmichaelChallenge.k10_divisible_totient_ge_10_pow_60"
+      module: "Challenge"
+      status: proved
+      note: "Proves m >= 10^60 across all 8,243 admissible roots via 1,327 compressed trees and 3,154 Lucas primes."
 
 acknowledgements: "Built on Lean 4 and Mathlib."

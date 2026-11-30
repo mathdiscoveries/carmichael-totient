@@ -1,3 +1,7 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import CarmichaelTotient.Carmichael1922
@@ -342,7 +346,7 @@ theorem exists_reduced_counterexample_dvd :
       obtain ⟨r, hr_dvd, hr_red⟩ := ih d hd_lt hd_ce
       exact ⟨r, dvd_trans hr_dvd hd_dvd, hr_red⟩
 
-/-- **Klee (1947), Theorem 2(a)**: `8` does not divide any reduced Carmichael counterexample. -/
+/-- **Klee (1947)**: `8` does not divide any reduced Carmichael counterexample. -/
 theorem not_eight_dvd_of_reduced {x : ℕ} (hx : IsReducedCounterexample x) : ¬ (8 ∣ x) := by
   rcases hx with ⟨hx_ce, hred⟩
   rintro ⟨k, hk⟩
@@ -388,7 +392,7 @@ theorem exact_four_dvd_of_reduced {x : ℕ} (hx : IsReducedCounterexample x) :
     4 ∣ x ∧ ¬ (8 ∣ x) :=
   ⟨four_dvd_counterexample hx.1, not_eight_dvd_of_reduced hx⟩
 
-/-- **Klee (1947), Corollary 2.1**: No prime of the form `F = 2 ^ m + 1` with `2 ≤ m` (in
+/-- **Klee (1947)**: No prime of the form `F = 2 ^ m + 1` with `2 ≤ m` (in
 particular, no Fermat prime greater than `3`) divides a reduced Carmichael counterexample. -/
 theorem not_fermat_prime_dvd_of_reduced {x m : ℕ} (hx : IsReducedCounterexample x)
     (hm : 2 ≤ m) (hF : Nat.Prime (2 ^ m + 1)) :

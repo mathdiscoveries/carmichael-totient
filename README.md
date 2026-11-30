@@ -1,21 +1,24 @@
-# Carmichael's Totient Conjecture: Kernel-Verified `10^10,117 < x`, Structural Theory, and Ford's `k = 10` Lower Bound
+# Carmichael's Totient Conjecture: Kernel-Verified 10^10,119 Lower Bound, 10^-5,059 Density Bound, 10^60 k = 10 Descent, and Structural Theory
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24490744.svg)](https://doi.org/10.5281/zenodo.24490744)
 
-Unconditional Lean 4 (`v4.35.0`) + Mathlib formalization proving:
+Pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization covering **8 of 10 proved preprint claims (80%)** with **zero written-only theorems or analytic gaps** (`134` compared theorems in `Challenge.lean` / `Solution.lean`; `413` axiom-audited declarations across `78` source files in the companion version 5 verification archive at mathdiscoveries.org, zero `sorry`, zero `native_decide`, standard axioms `propext`, `Quot.sound`, and `Classical.choice` only).
 
-- **`10^10,117 < x`** unconditionally for every counterexample `x` to Carmichael's totient conjecture (`10^10,240 < x` in Case I, `10^10,117 < x` in Case II) via 161 kernel-checked Lucas primality ladders (surpassing Masai and Valette's 1982 bound `10^10,000` purely inside the Lean 4 kernel).
-- **Ford's Lemma 7.2** prime-square forcing rule, **Klee's (1947)** minimal-counterexample structure (`4 ∣ x₀`, `¬ 8 ∣ x₀`, exclusion of Fermat primes `5, 17, 257, 65537`), and **Pomerance's (1974)** sufficient condition.
-- **Ford's (§7.3) divisible-preimage problem**: reduction of Carmichael's conjecture to `k = 6` and the unconditional lower bound **`32,000 ≤ m`** when every positive preimage of `m` is divisible by `10`.
-- **Totient value & singleton density transfer**: reciprocal-sum transfer (`totient_value_gt_of_forced_primes`), Ford's Lemmas 7.4–7.5 (`ford_lemma_7_4_7_5`), general limiting density bound (`liminf_V1_div_V_le_two_div_min`), and the unconditional pure-kernel bound **`liminf V₁(X)/V(X) < 10^(-5,057)`** (`carmichael_liminf_density_lt_10_pow_neg_5057`).
-- **Concrete grounding witnesses**: `φ(y) = 10 ↔ y ∈ {11, 22}` and `IsDivisibleTotientWitness 11 110`.
+- **Companion preprint, interactive Lean 4 Proof Blueprint, and verification archive:** https://mathdiscoveries.org/results/carmichael-totient
+- **Author:** Tyler B. Hughes (AI-assisted mathematical research and formalization; unrefereed)
 
-All proofs use only Lean's three standard axioms (`propext`, `Quot.sound`, `Classical.choice`), with zero `sorry` and zero `native_decide`. The library also formalizes the certificate soundness bridges (`CarmichaelBoundCertificate`, `K10RungCertificate`) used by the companion manuscript's larger external exact-integer bounds (`10^100,000,160,994` and `10^60`), documented at https://mathdiscoveries.org/results/carmichael-totient.
+## Highlights
+
+- **Unconditional kernel lower bounds (`carmichael_counterexample_gt_10_pow_10119`, `carmichael_case1_gt_10_pow_10240`, `carmichael_totient_gt_10_pow_10118`):** Every counterexample `x` to Carmichael's totient conjecture satisfies **`x > 10^10,119`** and **`φ(x) > 10^10,118`** (`x, φ(x) > 10^10,240` when `27 ∤ x`; `x > 10^10,119` and `φ(x) > 10^10,118` when `27 ∣ x`) via two certified Lucas primality ladders totaling `161` prime entries (`159` distinct primes across cases) and `10^59 < 2^196`.
+- **Unconditional pure-kernel limiting singleton density (`carmichael_in_kernel_value_and_density_10118`, `carmichael_liminf_density_lt_10_pow_neg_5059`):** Proves **`liminf V₁(X)/V(X) < 10^(-5,059)`** purely inside Lean 4 via reciprocal-sum transfer, Ford's Lemmas 7.4–7.5 (`ford_lemma_7_4_7_5`), and Chebyshev's prime lower bound.
+- **Pure-kernel Ford `k = 10` divisible-preimage descent (`k10_divisible_totient_ge_10_pow_60`, `k10RungCertificate_60`):** Any totient `m` whose positive preimages are all divisible by `10` satisfies **`m ≥ 10^60`**, proved purely inside the Lean 4 kernel across all `8,243` admissible roots using `1,327` compressed descent trees (`54` horizontal rays, `104` vertical rays, `1,169` point roots) and `3,154` Lucas-certified primes (alongside the Round-1 bound `k10_witness_ge_32000`).
+- **Zero-written-gap external certificate transfer (`carmichael_bound_strict_from_certificate`, `hundred_billion_value_and_density_from_seed_batches`, `ten_pow_1936274_lt_two_pow_6432163`):** Formalizes the certificate soundness, `2,000`-seed reciprocal-sum ceiling-sum bound, and rational bit-to-decimal transfer theorems bridging the external `1.965`-billion-prime Lucas certificate (`x, φ(x) > 10^100,000,160,994` and `liminf V₁(X)/V(X) < 10^(-50,000,080,497)`).
+- **Classical structural theory & grounding witnesses:** Ford's Lemma 7.2 (`ford_lemma_7_2`), Klee's (1947) minimal-counterexample structure (`minimal_counterexample_structure`), Pomerance's (1974) sufficient condition (`pomerance_sufficient_condition`), Erdős's (1958) sieve-implication theorem (`erdos_1958_infinitude_from_sieve`), Ford's `k = 6` reduction (`no_k6_witness_implies_carmichael`), and concrete non-vacuity witnesses (`totient_eq_ten_iff`, `k11_witness_110`).
 
 ## Build & Verify
 
-```bash
-lake build Challenge Solution CarmichaelTotient
-lake env lean CarmichaelTotient/Verify.lean
-lake comparator --paranoid --inadvisably-no-sandbox
+```sh
+lake build Challenge Solution
 ```
+
+Carmichael's totient conjecture remains open. No human mathematician has yet refereed the proof.
