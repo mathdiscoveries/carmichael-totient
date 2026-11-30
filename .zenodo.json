@@ -6,7 +6,7 @@
     }
   ],
   "title": "Carmichael's Totient Conjecture: Kernel-Verified 10^10,119 Lower Bound, 10^-5,059 Density Bound, 10^60 k = 10 Descent, and Structural Theory",
-  "description": "Proves unconditionally in Lean 4.35 + Mathlib that every counterexample x to Carmichael's totient conjecture satisfies x > 10^10,119 (x, phi(x) > 10^10,240 when 27 does not divide x; x > 10^10,119 and phi(x) > 10^10,118 when 27 divides x) via two certified Lucas primality ladders totaling 161 prime entries, that its totient satisfies m > 10^10,118 with limiting singleton density liminf V1(X)/V(X) < 10^-5,059, and that every totient m whose positive preimages are all divisible by 10 satisfies m >= 10^60 via an 8,243-root certified descent forest (1,327 compressed trees, 3,154 Lucas primes). Formalizes Ford's Lemma 7.2, Lemmas 7.4-7.5, k = 6 reduction, Klee's (1947) structure, Pomerance's (1974) criterion, and zero-written-gap soundness, reciprocal-sum, and bit-transfer theorems for the 10^100,000,160,994 external Lucas certificate. Covers 8 of 10 proved preprint claims in pure-kernel Lean 4 (134 compared theorems, 413 audited declarations, zero sorry, zero native_decide, standard axioms only). Carmichael's conjecture stays open. Companion paper and verification archive: https://mathdiscoveries.org/results/carmichael-totient",
+  "description": "Proves unconditionally in Lean 4.35 + Mathlib that every counterexample x to Carmichael's totient conjecture satisfies x > 10^10,119 (x, phi(x) > 10^10,240 when 27 does not divide x; x > 10^10,119 and phi(x) > 10^10,118 when 27 divides x) via two certified Lucas primality ladders totaling 161 prime entries, that its totient satisfies m > 10^10,118 with limiting singleton density liminf V1(X)/V(X) < 10^-5,059, and that every totient m whose positive preimages are all divisible by 10 satisfies m >= 10^60 via an 8,243-root certified descent forest (1,327 compressed trees, 3,154 Lucas primes). Formalizes Ford's Lemma 7.2, Lemmas 7.4-7.5, k = 6 reduction, Klee's (1947) structure, Pomerance's (1974) criterion, and zero-written-gap soundness, reciprocal-sum, and bit-transfer theorems for the 10^100,000,160,994 external Lucas certificate. Covers 8 of 10 proved preprint claims in pure-kernel Lean 4 (134 compared theorems, 413 audited declarations, zero sorry, zero native_decide, standard axioms only). Carmichael's conjecture stays open. Companion paper and verification archive:. Companion page and verification archive: https://mathdiscoveries.org/results/carmichael-totient",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -22,6 +22,11 @@
     "MSC 2020: 11Y11"
   ],
   "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24673258",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
     {
       "identifier": "https://mathdiscoveries.org/results/carmichael-totient",
       "relation": "isSupplementTo",
@@ -53,5 +58,5 @@
       "resource_type": "publication-article"
     }
   ],
-  "notes": "Unrefereed. Generated and checked by AI research agents built and directed by Tyler B. Hughes."
+  "notes": "Unrefereed AI-assisted Lean 4 formalization. No human mathematician has yet refereed the proof."
 }

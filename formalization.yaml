@@ -32,9 +32,9 @@ sources:
   - title: "Hundred-Billion-Digit Lower Bounds and Lean 4 Proofs for Carmichael's Totient Conjecture"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/carmichael-totient"
+    id: "https://doi.org/10.5281/zenodo.24673258"
     type: paper
-    location: "https://mathdiscoveries.org/results/carmichael-totient"
+    location: "https://doi.org/10.5281/zenodo.24673258"
     relationship: formalizes
     author_endorsement: participated
     note: >-
@@ -46,6 +46,7 @@ sources:
       1.965-billion-prime Lucas computation. Generated and checked by AI research agents
       built and directed by Tyler B. Hughes. No human mathematician has yet refereed the
       proof.
+      Companion page: https://mathdiscoveries.org/results/carmichael-totient.
   - title: "Note on Euler's phi-function"
     authors:
       - "Robert D. Carmichael"
