@@ -22,3 +22,11 @@ lake build Challenge Solution
 ```
 
 Carmichael's totient conjecture remains open. No human mathematician has yet refereed the proof.
+
+## Prior Work and Antecedents
+
+- **Robert D. Carmichael**, *"Note on Euler's phi-function"* (`https://doi.org/10.1090/S0002-9904-1922-03504-5`) — Poses Carmichael's totient conjecture and proves x > 10^37.
+- **Victor L. Klee Jr.**, *"On a conjecture of Carmichael"* (`https://doi.org/10.1090/S0002-9904-1947-08940-0`) — Proves minimal counterexample structure (4 || x and Fermat prime exclusions) and x > 10^400.
+- **Carl Pomerance**, *"On Carmichael's conjecture"* (`https://doi.org/10.1090/S0002-9939-1974-0340161-0`) — Establishes Pomerance's sufficient condition for a Carmichael counterexample.
+- **Pierre Masai and Alain Valette**, *"A lower bound for a counterexample to Carmichael's conjecture"* (`https://zbmath.org/0484.10004`) — Establishes x > 10^10,000; this formalization proves x > 10^10,119 and m > 10^10,118 purely inside the Lean 4 kernel.
+- **Kevin Ford**, *"The distribution of totients"* (`https://doi.org/10.1023/A:1009761909132`) — Formulates Lemma 7.2, Lemmas 7.4-7.5, the k = 6 reduction, and the divisible-preimage problem in Section 7.3.
