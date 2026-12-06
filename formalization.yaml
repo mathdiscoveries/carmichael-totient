@@ -12,9 +12,10 @@ project:
     every totient m whose positive preimages are all divisible by 10 satisfies m >= 10^60
     via an 8,243-root certified descent forest (1,327 compressed trees, 3,154 Lucas primes).
     Formalizes Ford's Lemma 7.2, Lemmas 7.4-7.5, k = 6 reduction, Klee's (1947) structure,
-    Pomerance's (1974) criterion, and zero-written-gap soundness, reciprocal-sum, and
+    Pomerance's (1974) criterion, Erdos's (1958) algebraic fiber-bijection steps and
+    conditional sieve implication, and zero-written-gap soundness, reciprocal-sum, and
     bit-transfer theorems for the 10^100,000,160,994 external Lucas certificate. Covers 8 of
-    10 proved preprint claims in pure-kernel Lean 4 (134 compared theorems, 413 audited
+    10 proved preprint claims in pure-kernel Lean 4 (130 compared theorems, 413 audited
     declarations, zero sorry, zero native_decide, standard axioms only). Carmichael's
     conjecture stays open. Companion paper and verification archive:
     https://mathdiscoveries.org/results/carmichael-totient
@@ -39,12 +40,11 @@ sources:
     author_endorsement: participated
     note: >-
       Companion version 5 preprint. Covers 8 of 10 proved claims (80%) in pure-kernel Lean 4
-      with zero written-only theorems or analytic gaps (134 compared theorems in this
-      repository; 413 axiom-audited declarations in the companion verification archive's
-      CarmichaelTotient/VerifyDraft5.lean). Only the 2 hundred-billion-digit bounds pair
-      Lean-proved soundness, reciprocal-sum, and bit-transfer theorems with the external
-      1.965-billion-prime Lucas computation. Generated and checked by AI research agents
-      built and directed by Tyler B. Hughes. No human mathematician has yet refereed the
+      with zero written-only theorems or analytic gaps (130 compared theorems in this
+      repository; 413 axiom-audited declarations in CarmichaelTotient/VerifyDraft5.lean).
+      Only the 2 hundred-billion-digit bounds pair Lean-proved soundness, reciprocal-sum,
+      and bit-transfer theorems with the external 1.965-billion-prime Lucas computation.
+      Generated and checked by AI systems. No human mathematician has yet refereed the
       proof.
       Companion page: https://mathdiscoveries.org/results/carmichael-totient.
   - title: "Note on Euler's phi-function"
@@ -63,6 +63,21 @@ sources:
     location: "Bull. Amer. Math. Soc. 53 (1947), 1183-1186"
     relationship: formalizes
     note: "Proves minimal counterexample structure (4 || x and Fermat prime exclusions) and x > 10^400."
+  - title: "Some remarks on Euler's phi function"
+    authors:
+      - "Paul Erdos"
+    id: "https://doi.org/10.4064/aa-4-1-10-19"
+    type: paper
+    location: "Acta Arith. 4 (1958), 10-19"
+    relationship: formalizes
+    note: >-
+      Full text read (Theorem 4). This repository formalizes unconditionally the algebraic
+      prime-shift fiber bijection (erdos_1958_totient_fiber_eq), prime-multiplication
+      criterion (erdos_mul_prime_counterexample_iff), and counterexample-multiplication step
+      (erdos_1958_counterexample_step), together with the conditional infinitude implication
+      (erdos_1958_infinitude_from_sieve). Erdos's analytic Brun-sieve proof that arbitrarily
+      large prime-shift multipliers (k, q) exist is not formalized in Lean and is instead
+      supplied as the explicit hypothesis hsieve to erdos_1958_infinitude_from_sieve.
   - title: "On Carmichael's conjecture"
     authors:
       - "Carl Pomerance"
@@ -91,21 +106,29 @@ sources:
 
 status:
   scope: >-
-    All 134 compared theorems in comparator.json (and all 78 CarmichaelTotient modules in
+    All 130 compared theorems in comparator.json (and all 78 CarmichaelTotient modules in
     this repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero
     sorry, zero native_decide, and only standard axioms [propext, Quot.sound,
     Classical.choice]; all 413 public declarations of the companion version 5 snapshot are
-    axiom-audited in the downloadable verification archive at mathdiscoveries.org.
+    axiom-audited in CarmichaelTotient/VerifyDraft5.lean.
     Unconditionally proved in pure-kernel Lean 4 (8 of 10 proved preprint claims, zero
     written gaps): 10^10,240 < x, phi(x) in Case I, 10^10,119 < x and 10^10,118 < phi(x)
     unconditionally, liminf V1(X)/V(X) < 10^-5,059, m >= 10^60 for Ford's k = 10
     divisible-preimage problem across all 8,243 admissible roots, Ford's Lemma 7.2,
     Lemmas 7.4-7.5, k = 6 reduction, Klee's minimal structure, Pomerance's criterion,
-    Erdos's 1958 sieve-implication theorem, and zero-written-gap soundness,
+    the algebraic prime-shift fiber bijection and counterexample-multiplication steps of
+    Erdos (1958, Acta Arith. 4, 10-19, Theorem 4), and zero-written-gap soundness,
     reciprocal-sum, and bit-transfer bridges for the external 1.965-billion-prime Lucas
     certificate (x, phi(x) > 10^100,000,160,994 and liminf V1(X)/V(X) <
-    10^-50,000,080,497). sorry_count does not count the sorry bodies of statements in
-    Challenge.lean, which Solution.lean proves.
+    10^-50,000,080,497). In addition, erdos_1958_infinitude_from_sieve proves infinitude
+    of counterexamples conditionally on the explicit prime-shift existence hypothesis hsieve
+    (proved by Brun's sieve in Erdos 1958 and not formalized in Lean), and
+    pomerance_conjecture_excludes_pomerance_numbers is conditional on Pomerance's open
+    conjecture hconj. Four closed numerical inequalities (10^1,936,274 < 2^6,432,163,
+    10^59 < 2^196, and the two 100-billion-digit bit-transfer inequalities) remain proved
+    inside the CarmichaelTotient library and are used by the compared bounds without being
+    listed as standalone compared theorems. sorry_count does not count the sorry bodies of
+    statements in Challenge.lean, which Solution.lean proves.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -114,20 +137,32 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
+      framework: "AI systems"
       tool_setup: >-
-        AI research agents built and directed by Tyler B. Hughes developed and
-        checked the Lean 4.35 formalization, Lucas primality ladders, and
-        k = 10 descent forest compression.
+        Human-directed automated research and Lean 4 formalization workflow using AI
+        systems paired with the Lean 4 kernel (lake build,
+        CarmichaelTotient/VerifyDraft5.lean) and Palomar Comparator; individual AI model
+        versions and session logs are unrecorded in this archive.
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Statement-first pure-kernel formalization."
+      prompting_notes: >-
+        The human author selected the problem scope, built and operated the automated
+        workflow, and curated the published repository; automated AI systems carried out
+        mathematical discovery, Lucas ladder and k = 10 descent certificate generation,
+        proof drafting, and Lean 4 formalization, while mechanical verification was
+        performed by the Lean 4 kernel and Palomar Comparator.
   spend_usd: "not tracked"
   notes: >-
-    Generated and checked by AI research agents built and directed by Tyler B.
-    Hughes. No human mathematician has yet refereed the proof.
+    Generated and checked by AI systems. Role split: the human author defined the problem
+    scope, operated the automated workflow, and curated the release without manually
+    authoring or refereeing the proofs; automated AI systems handled mathematical
+    discovery, finite certificate generation, and Lean 4 formalization, while the Lean 4
+    kernel (lake build and CarmichaelTotient/VerifyDraft5.lean axiom checks) and Palomar
+    Comparator performed mechanical proof checking. Specific AI model names, versions, and
+    prompt transcripts are unrecorded in this repository (models: []). No human
+    mathematician has yet refereed the proof.
 
 fidelity:
   divergences: >-
@@ -137,17 +172,25 @@ fidelity:
     10^100,000,160,994 and liminf V1(X)/V(X) < 10^-50,000,080,497) remain conditioned on
     the external 1.965-billion-prime Lucas certificate; their soundness, 2,000-seed
     reciprocal-sum bound, and rational bit-to-decimal transfer theorems are proved
-    unconditionally in Challenge.lean / Solution.lean with zero written gaps.
+    unconditionally in Challenge.lean / Solution.lean with zero written gaps. For the
+    background theorem erdos_1958_infinitude_from_sieve, Erdos's (1958, Acta Arith. 4,
+    10-19, Theorem 4) analytic Brun-sieve proof supplying arbitrarily large prime-shift
+    multipliers (k, q) is not formalized in Lean and is passed as the explicit hypothesis
+    hsieve; only the algebraic fiber bijection (erdos_1958_totient_fiber_eq),
+    multiplication step (erdos_1958_counterexample_step), and implication from hsieve are
+    proved in Lean.
 
 review:
-  status: agent-reviewed
-  reviewers:
-    - "AI review agents directed by Tyler B. Hughes"
+  status: unchecked
+  reviewers: []
   notes: >-
-    Audited by independent cross-family AI review agents for statement fidelity and
-    verified for standard axioms only across all 413 declarations in the companion
-    verification archive plus comparator replay on all 134 theorems in comparator.json.
-    No human mathematician has yet refereed the proof.
+    Checked mechanically via CarmichaelTotient/VerifyDraft5.lean (413/413 public
+    declarations across all 78 library modules, zero sorry, zero native_decide, standard
+    axioms [propext, Quot.sound, Classical.choice] only) and Palomar Comparator across all
+    130 compared theorems in comparator.json. No separate automated or human review is
+    claimed in this repository beyond mechanical Lean verification. Independent mechanical
+    Lean checking and automated editorial review take place in the Palomar submission
+    pipeline. No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "CarmichaelChallenge"
@@ -368,27 +411,31 @@ alignment:
       module: "Challenge"
       status: proved
       note: "Proves 4 | x0, not 8 | x0, and none of 5, 17, 257, 65537 divides x0."
-    - source: "erdos_mul_prime_counterexample_iff"
+    - source: "Erdos (1958, Acta Arith. 4, Theorem 4) prime-multiplication criterion"
       lean: "CarmichaelChallenge.erdos_mul_prime_counterexample_iff"
       module: "Challenge"
       status: proved
-    - source: "erdos_1958_totient_fiber_eq"
+      note: "Unconditional algebraic criterion: P * x is a counterexample iff every preimage of (P - 1) * phi(x) is divisible by P."
+    - source: "Erdos (1958, Acta Arith. 4, Theorem 4) valence-preserving prime-shift fiber bijection"
       lean: "CarmichaelChallenge.erdos_1958_totient_fiber_eq"
       module: "Challenge"
       status: proved
+      note: "Unconditional algebraic bijection between the totient fibers of m and k * q * m via z |-> (1 + k * q) * z."
     - source: "Grounding witness for Euler's totient (phi(y) = 10)"
       lean: "CarmichaelChallenge.totient_eq_ten_iff"
       module: "Challenge"
       status: proved
-      note: "Verifies Nat.totient y = 10 <-> y = 11 or y = 22."
-    - source: "erdos_1958_counterexample_step"
+      note: "Verifies Nat.totient y = 10 <-> y = 11 or y = 22 (non-vacuity witness for erdos_1958_totient_fiber_eq at (m, k, q, P) = (1, 2, 5, 11))."
+    - source: "Erdos (1958, Acta Arith. 4, Theorem 4) counterexample multiplication step"
       lean: "CarmichaelChallenge.erdos_1958_counterexample_step"
       module: "Challenge"
       status: proved
-    - source: "erdos_1958_infinitude_from_sieve"
+      note: "Unconditional algebraic step: given a prime-shift multiplier (k, q) for phi(x), (1 + k * q) * x is a strictly larger counterexample."
+    - source: "Erdos (1958, Acta Arith. 4, Theorem 4) conditional infinitude from sieve supply"
       lean: "CarmichaelChallenge.erdos_1958_infinitude_from_sieve"
       module: "Challenge"
       status: proved
+      note: "Conditional on the explicit prime-shift existence hypothesis hsieve (proved via Brun's sieve in Erdos 1958 and not formalized in Lean): one counterexample implies infinitely many."
     - source: "exactPowDvd_or_succ_pow_dvd"
       lean: "CarmichaelChallenge.exactPowDvd_or_succ_pow_dvd"
       module: "Challenge"
@@ -639,10 +686,6 @@ alignment:
       lean: "CarmichaelChallenge.log_ratio_le_atanhPoly_add"
       module: "Challenge"
       status: proved
-    - source: "ten_pow_1936274_lt_two_pow_6432163"
-      lean: "CarmichaelChallenge.ten_pow_1936274_lt_two_pow_6432163"
-      module: "Challenge"
-      status: proved
     - source: "six_mul_ten_pow_lt_two_pow_of_margin"
       lean: "CarmichaelChallenge.six_mul_ten_pow_lt_two_pow_of_margin"
       module: "Challenge"
@@ -651,23 +694,11 @@ alignment:
       lean: "CarmichaelChallenge.twelve_mul_ten_pow_lt_two_pow_of_margin"
       module: "Challenge"
       status: proved
-    - source: "case1_100b_bit_transfer"
-      lean: "CarmichaelChallenge.case1_100b_bit_transfer"
-      module: "Challenge"
-      status: proved
-    - source: "case2_100b_bit_transfer"
-      lean: "CarmichaelChallenge.case2_100b_bit_transfer"
-      module: "Challenge"
-      status: proved
     - source: "Zero-written-gap 100-billion-digit value and density transfer theorem"
       lean: "CarmichaelChallenge.hundred_billion_value_and_density_from_seed_batches"
       module: "Challenge"
       status: proved
-      note: "Pairs Lean-verified 2,000-seed ceiling sums and 10^1,936,274 < 2^6,432,163 with external Lucas batches."
-    - source: "ten_pow_59_lt_two_pow_196"
-      lean: "CarmichaelChallenge.ten_pow_59_lt_two_pow_196"
-      module: "Challenge"
-      status: proved
+      note: "Pairs Lean-verified 2,000-seed ceiling sums and the library bit-to-decimal inequality 10^1,936,274 < 2^6,432,163 with external Lucas batches."
     - source: "Unconditional Case I totient bound (10^10,240 < phi(x))"
       lean: "CarmichaelChallenge.carmichael_case1_totient_gt_10_pow_10240"
       module: "Challenge"

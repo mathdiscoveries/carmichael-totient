@@ -13,7 +13,7 @@ public import Mathlib.Data.Finset.Powerset
 public import Mathlib.Order.Interval.Finset.Nat
 public import Mathlib.NumberTheory.PrimeCounting
 
-/-! # Palomar Challenge: Carmichael's Totient Conjecture (134 Compared Theorems) -/
+/-! # Palomar Challenge: Carmichael's Totient Conjecture (130 Compared Theorems) -/
 
 @[expose] public section
 
@@ -280,13 +280,9 @@ theorem reciprocal_sum_le_of_seed_decomposition {S T B_tail A Cmult : Finset ℕ
 theorem reciprocal_sum_lt_half_of_seed_batch {S T B_tail A Cmult : Finset ℕ} {r : ℕ} (hcov : S ⊆ T ∪ B_tail ∪ A) (hT : ∀ s ∈ T, 0 < s) (hB_min : ∀ p ∈ B_tail, 10 ^ 8 ≤ p) (hB_card : B_tail.card ≤ 10 ^ 6) (hC : Cmult = {6, 12} ∨ Cmult = {6, 18}) (hA : ∀ P ∈ A, ∃ c ∈ Cmult, ∃ K ∈ T.powerset, 1 ≤ K.card ∧ K.card ≤ r ∧ P = c * (∏ s ∈ K, s) + 1) (ht_le : ∑ s ∈ T, (1 : ℝ) / (s : ℝ) ≤ 1 / 3) : ∑ p ∈ S, (1 : ℝ) / (p : ℝ) < 1 / 2 := by sorry
 theorem atanhPoly_le_log_ratio {x : ℝ} (hx0 : 0 ≤ x) (hx1 : x < 1) (N : ℕ) : atanhPoly N x ≤ Real.log ((1 + x) / (1 - x)) := by sorry
 theorem log_ratio_le_atanhPoly_add {x : ℝ} (hx0 : 0 ≤ x) (hx1 : x < 1) (N : ℕ) : Real.log ((1 + x) / (1 - x)) ≤ atanhPoly N x + 2 * x ^ (2 * N + 1) / (((2 * N + 1 : ℕ) : ℝ) * (1 - x ^ 2)) := by sorry
-theorem ten_pow_1936274_lt_two_pow_6432163 : 10 ^ 1936274 < 2 ^ 6432163 := by sorry
 theorem six_mul_ten_pow_lt_two_pow_of_margin {B D u v : ℕ} (hu : 0 < u) (hlog : 10 ^ u < 2 ^ v) (hmargin : (6 * D + 5) * v ≤ 6 * B * u) : 6 * 10 ^ D < 2 ^ B := by sorry
 theorem twelve_mul_ten_pow_lt_two_pow_of_margin {B D u v : ℕ} (hu : 0 < u) (hlog : 10 ^ u < 2 ^ v) (hmargin : (10 * D + 11) * v ≤ 10 * B * u) : 12 * 10 ^ D < 2 ^ B := by sorry
-theorem case1_100b_bit_transfer : 6 * 10 ^ 100000160994 < 2 ^ 332193344302 := by sorry
-theorem case2_100b_bit_transfer : 12 * 10 ^ 100000160994 < 2 ^ 332193676061 := by sorry
 theorem hundred_billion_value_and_density_from_seed_batches {S₁ T₁ B₁ A₁ S₂ T₂ B₂ A₂ : Finset ℕ} (hS₁ : ∀ p ∈ S₁, ForcedCase1 p) (hS₂ : ∀ p ∈ S₂, ForcedCase2 p) (hbits₁ : 2 ^ 332193344302 ≤ 36 * ∏ p ∈ S₁, p ^ 2) (hbits₂ : 2 ^ 332193676061 ≤ 108 * ∏ p ∈ S₂, p ^ 2) (hcov₁ : S₁ ⊆ T₁ ∪ B₁ ∪ A₁) (hT₁ : ∀ s ∈ T₁, 0 < s) (ht₁ : ∑ s ∈ T₁, (1 : ℝ) / (s : ℝ) ≤ 1 / 3) (hB₁_min : ∀ p ∈ B₁, 10 ^ 8 ≤ p) (hB₁_card : B₁.card ≤ 10 ^ 6) (hA₁ : ∀ P ∈ A₁, ∃ c ∈ ({6, 12} : Finset ℕ), ∃ K ∈ T₁.powerset, 1 ≤ K.card ∧ K.card ≤ 4 ∧ P = c * (∏ s ∈ K, s) + 1) (hcov₂ : S₂ ⊆ T₂ ∪ B₂ ∪ A₂) (hT₂ : ∀ s ∈ T₂, 0 < s) (ht₂ : ∑ s ∈ T₂, (1 : ℝ) / (s : ℝ) ≤ 1 / 3) (hB₂_min : ∀ p ∈ B₂, 10 ^ 8 ≤ p) (hB₂_card : B₂.card ≤ 10 ^ 6) (hA₂ : ∀ P ∈ A₂, ∃ c ∈ ({6, 18} : Finset ℕ), ∃ K ∈ T₂.powerset, 1 ≤ K.card ∧ K.card ≤ 4 ∧ P = c * (∏ s ∈ K, s) + 1) : (∀ x : ℕ, IsCarmichaelCounterexample x → 10 ^ 100000160994 < x ∧ 10 ^ 100000160994 < Nat.totient x) ∧ Filter.liminf (fun X : ℕ => ((V1 X : ℝ) / (V X : ℝ))) Filter.atTop < 1 / (10 : ℝ) ^ 50000080497 := by sorry
-theorem ten_pow_59_lt_two_pow_196 : 10 ^ 59 < 2 ^ 196 := by sorry
 theorem carmichael_case1_totient_gt_10_pow_10240 {x : ℕ} (hx : IsCarmichaelCounterexample x) (h27 : ¬ 27 ∣ x) : 10 ^ 10240 < Nat.totient x := by sorry
 theorem carmichael_case2_totient_gt_10_pow_10118 {x : ℕ} (hx : IsCarmichaelCounterexample x) (h27 : 27 ∣ x) : 10 ^ 10118 < Nat.totient x := by sorry
 theorem carmichael_in_kernel_value_and_density_10118 : (∀ x : ℕ, IsCarmichaelCounterexample x → 10 ^ 10118 < Nat.totient x) ∧ Filter.liminf (fun X : ℕ => ((V1 X : ℝ) / (V X : ℝ))) Filter.atTop < 1 / (10 : ℝ) ^ 5059 := by sorry
