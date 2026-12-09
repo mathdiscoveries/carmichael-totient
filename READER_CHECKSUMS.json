@@ -1,0 +1,93 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": "CarmichaelTotient/Carmichael1922.lean",
+      "source_sha256": "a5291e02b8d977dd1f37768fa8547cc8e8bc335df236a2ba066e1e5670c067c0",
+      "source_lines": 490,
+      "reader_sha256": "a5291e02b8d977dd1f37768fa8547cc8e8bc335df236a2ba066e1e5670c067c0",
+      "reader_lines": 490,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "74d0efe842025f1c7df8a5bab153023f495b91f2785c9eb45e885418b1110644"
+    },
+    {
+      "path": "CarmichaelTotient/CaseRules.lean",
+      "source_sha256": "b35b563b2fb21ebc05defb05b38081922854cbbbf9f5f3b12419267f6235d8c5",
+      "source_lines": 871,
+      "reader_sha256": "b35b563b2fb21ebc05defb05b38081922854cbbbf9f5f3b12419267f6235d8c5",
+      "reader_lines": 871,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f207e4603aeb5c55cf884c33317a141bdc051b9daa7768fd8837dff240d73d45"
+    },
+    {
+      "path": "CarmichaelTotient/Lemma72.lean",
+      "source_sha256": "7a3d2e7e3b258cf6ead6fb56859c932f88dda75212193fdbd38a39d8dd97462c",
+      "source_lines": 286,
+      "reader_sha256": "7a3d2e7e3b258cf6ead6fb56859c932f88dda75212193fdbd38a39d8dd97462c",
+      "reader_lines": 286,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "e3ed4a5d60e3cf6acc9ad2ded2437d5b5b995b7b1b4b036da82bf02dbfb56e0e"
+    },
+    {
+      "path": "CarmichaelTotient/StructuralAndPomerance.lean",
+      "source_sha256": "f1f9ec8c36a7dbec233089e29992e5b657e42f645bba3e4e51b61e0dc9936543",
+      "source_lines": 769,
+      "reader_sha256": "f1f9ec8c36a7dbec233089e29992e5b657e42f645bba3e4e51b61e0dc9936543",
+      "reader_lines": 769,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c28c4006c76ec18dc0fe84742fa652fb39c7f7966526a95a7e54793fb181c160"
+    },
+    {
+      "path": "CarmichaelTotient/TreeAndKleeBounds.lean",
+      "source_sha256": "9f6a66e5c669baf3f41facabb2bea361e7ada93a88c2c706e6c45795ce39d2ae",
+      "source_lines": 947,
+      "reader_sha256": "9f6a66e5c669baf3f41facabb2bea361e7ada93a88c2c706e6c45795ce39d2ae",
+      "reader_lines": 947,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f3b2524f5b366b4088e26c01cfb4fefaa5bc816826e4a4cc8b5ebe61da9d29e5"
+    },
+    {
+      "path": "CarmichaelTotient/ValuationTree.lean",
+      "source_sha256": "22426754658934380cfe70af08fa7c8fd2112d36b99b27eb16bc2f50289d9120",
+      "source_lines": 1565,
+      "reader_sha256": "22426754658934380cfe70af08fa7c8fd2112d36b99b27eb16bc2f50289d9120",
+      "reader_lines": 1565,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "48713626f38aa75af62b174c42bdb8f32091314d69741e1aeea624efeb9ffe2b"
+    },
+    {
+      "path": "CarmichaelTotient/ValueAndDensityTransfer.lean",
+      "source_sha256": "5ca1c66990a05df34960c5bff6bbc4f27a12ab2fe3ffa5534e02360a3f1a6283",
+      "source_lines": 896,
+      "reader_sha256": "5ca1c66990a05df34960c5bff6bbc4f27a12ab2fe3ffa5534e02360a3f1a6283",
+      "reader_lines": 896,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f8405fd609a3501325275dd6ce86e971494b33cf0893cd00e4654b1a55b7af1e"
+    },
+    {
+      "path": "CarmichaelTotient/fidelity.json",
+      "source_sha256": "514e7ef37cef70ca9a3f02919aa046174f1b5b38a8d03863016b6a49361ee804",
+      "source_lines": 2526,
+      "reader_sha256": "eb65d0aa7e8a3417e8203f22e3c653d2df0919c671fbdc5246e17cf435f06d80",
+      "reader_lines": 1807,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CarmichaelTotient/receipt.json",
+      "source_sha256": "c3afbf83df73c722f95f90a953f3aa81f1fbf5d562d7fe7bb9a2b4c0ae074684",
+      "source_lines": 9853,
+      "reader_sha256": "2c2f3ec475fa3a3df8c0480b73b4ca08b766bc2fa0a0109169250176f37b048e",
+      "reader_lines": 9717,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "c1aec99a57194994ad1ca8495dc61bc7b237887b16025cc48afee36cb29afcef",
+      "source_lines": 33,
+      "reader_sha256": "3a71eacb0f8e015f7f72a379a3e9206e70d7bd034a02b0977ba14adf28c4d603",
+      "reader_lines": 35,
+      "summary": "reader checksum note added"
+    }
+  ]
+}

@@ -1,0 +1,1807 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "8aa41c47efd90b0ce6bc309dbb22cd6f6f2c69ecdef3021c984051162a0bf434",
+  "open_problems": [
+    {
+      "lean_def": "CarmichaelChallenge.CarmichaelConjecture",
+      "source_quote": "**Carmichael's Totient Conjecture (Carmichael 1907, 1922):** No natural number $x$ is a Carmichael counterexample; that is, for every natural number $x$, it is not the case that $x > 0$ and $\\varphi(y) = \\varphi(x)$ implies $y = x$.",
+      "lean_statement_sha256": "6e645e62713eded24e707090d1de3db39fa0a7eb259896ff0160adba1e385f2e",
+      "open_citation": "Carmichael, On Euler’s φ-function (1907) and Note on Euler’s φ-function (1922). Ford, The distribution of totients (1998), §7.3, gives a lower bound on a possible singleton. Ford, IMRN (2014), pp. 2955–2957, states the conjecture explicitly."
+    },
+    {
+      "lean_def": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "source_quote": "**Case I of Carmichael's Conjecture ($27 \\nmid x$; Carmichael 1922, Klee 1947, Ford 1998):** No Carmichael counterexample $x$ fails to be divisible by $27$.",
+      "lean_statement_sha256": "9f32490443fdf362a4d59d21a0638512322bdf9eef9bc6a26b0f9c6c6f72f68b",
+      "open_citation": "Klee, On a conjecture of Carmichael (1947), and Ford, The distribution of totients (1998), §7.3. Every singleton has 9 ∣ x, making 27 ∤ x the exact-9 branch. Ford, IMRN (2014), describes the unresolved infinitude route for its forced primes."
+    },
+    {
+      "lean_def": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "source_quote": "**Case II of Carmichael's Conjecture ($27 \\mid x$; Carmichael 1922, Klee 1947, Ford 1998):** No Carmichael counterexample $x$ is divisible by $27$.",
+      "lean_statement_sha256": "ed6381099991df0e2904c07f22d3ef4dd73a3b33bc1ddd50e3dbc7829f07e461",
+      "open_citation": "Ford, The distribution of totients (1998), §7.3, treats 27 ∣ x as the second branch of Carmichael’s 1922 argument. Ford, IMRN (2014), discusses the associated forced-prime set and the conditional implication from infinitude."
+    },
+    {
+      "lean_def": "CarmichaelChallenge.NoCase2bCarmichaelCounterexample",
+      "source_quote": "**Case IIb of Carmichael's Conjecture ($81 \\mid x$; Klee 1947):** No Carmichael counterexample $x$ is divisible by $81$.",
+      "lean_statement_sha256": "4ae18d411d4bf4a97c535cb3a218a1bc0a57b38aa93225bdf34c2ed80bad275d",
+      "open_citation": "Klee, On a conjecture of Carmichael, Bull. Amer. Math. Soc. 53 (1947), 1183–1186. The 81 ∣ x subcase lies within Ford’s Case II (The distribution of totients, 1998, §7.3). The divisibility restrictions leave a hypothetical singleton in this subcase subject to lower bounds."
+    },
+    {
+      "lean_def": "CarmichaelChallenge.NoPomeranceNumber",
+      "source_quote": "**Non-existence of Pomerance Numbers (Pomerance 1974):** No positive integer $x$ satisfies the Pomerance property that $p^2 \\mid x$ for every prime $p$ with $(p - 1) \\mid \\varphi(x)$.",
+      "lean_statement_sha256": "68f13ff579afb3b8b0fdd6abcd1d61bf2793beaa0763fb3da918d0b7e64d459a",
+      "open_citation": "Pomerance, On Carmichael’s conjecture, Proc. Amer. Math. Soc. 43 (1974), 297–298. Ford, Sieving Very Thin Sets of Primes, and Pratt Trees with Missing Primes, IMRN (2014), p. 2956, identifies nonexistence of these integers as heuristic and the sufficient condition as proved."
+    },
+    {
+      "lean_def": "CarmichaelChallenge.PomeranceConjectureFails",
+      "source_quote": "**Negation of Pomerance's Prime-Set Conjecture (Pomerance 1974):** It is not the case that for every nonempty finite set $S$ of primes there exists a prime $p \\notin S$ with $(p - 1) \\mid \\prod_{q \\in S} q(q - 1)$.",
+      "lean_statement_sha256": "1658351dd6b656fc7bd76881ab8730d0029f33ee57787c88e7d136b57e26cf2b",
+      "open_citation": "Pomerance, On Carmichael’s conjecture, Proc. Amer. Math. Soc. 43 (1974), 297–298. The open finite-prime-set assertion supplies a sufficient route to exclusion of Pomerance numbers. The registered proposition takes its negation, so a failure would be a finite obstructing set."
+    },
+    {
+      "lean_def": "CarmichaelChallenge.ExistsK6DivisibleTotientWitness",
+      "source_quote": "**Ford's $k = 6$ Divisible-Preimage Problem (Ford 1998, Section 7.3):** Whether there exists a totient value $m$ whose positive preimages are all divisible by $6$ remains open.",
+      "lean_statement_sha256": "4ec0716e27807642938c82f64264dcb26d643bf90e59faaad539842db63bc1f0",
+      "open_citation": "Ford, The distribution of totients, Ramanujan J. 2 (1998), 67–151, §7.3. Ford asks which divisors can divide every preimage of an attained value, singles out 6 and 10 in the small search, and derives Carmichael’s conjecture from nonexistence at 6."
+    },
+    {
+      "lean_def": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+      "source_quote": "**Ford's $k = 10$ Divisible-Preimage Problem (Ford 1998, Section 7.3):** No natural number $m$ is a $10$-divisible totient witness; whether any totient value has all positive preimages divisible by $10$ remains open above $10^{60}$.",
+      "lean_statement_sha256": "b6c5e762f7e151af4856d7bd7befdaed549751d04054f42f2f04624c34a676d7",
+      "open_citation": "Ford, The distribution of totients, Ramanujan J. 2 (1998), 67–151, §7.3, leaves 10 among the two exceptions to the examples for k ≤ 11. The ledger’s threshold restricts a possible witness to m ≥ 10⁶⁰ and leaves the unrestricted existence question open."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim-001-totient_even_of_ge_three",
+      "informal_statement": "For every natural number $n \\ge 3$, $\\varphi(n)$ is even.",
+      "lean_theorem": "CarmichaelChallenge.totient_even_of_ge_three",
+      "lean_statement_sha256": "0472599d92060ccbfa1e95516eac2e30106901fa2d446587fe8e5b745729fd1f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_even_of_ge_three_nonvacuous"
+    },
+    {
+      "claim_id": "claim-002-totient_two_mul_odd",
+      "informal_statement": "For every odd natural number $n$, $\\varphi(2n) = \\varphi(n)$.",
+      "lean_theorem": "CarmichaelChallenge.totient_two_mul_odd",
+      "lean_statement_sha256": "125b19f94ca787c04f3daf50a18938c1a088fae12e7c7c993952c45e4b79a7b2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_two_mul_odd_nonvacuous"
+    },
+    {
+      "claim_id": "claim-003-four_dvd_counterexample",
+      "informal_statement": "Every Carmichael counterexample $x$ is divisible by $4$.",
+      "lean_theorem": "CarmichaelChallenge.four_dvd_counterexample",
+      "lean_statement_sha256": "1f28a367c51081dd8d8f0b19b9f27b3c539e460049d7c84d6d1583aca724784a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.four_dvd_counterexample_cond"
+    },
+    {
+      "claim_id": "claim-004-rad_pos",
+      "informal_statement": "For every natural number $n$ (including $n = 0$, where $\\operatorname{rad}(0) = 1$), $\\operatorname{rad}(n) > 0$.",
+      "lean_theorem": "CarmichaelChallenge.rad_pos",
+      "lean_statement_sha256": "e5f1eae25e7e3f9f357459a09f91ba46d0f3d4be42b6438107f8f85d14d895f6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.k10_witness_iff_nonvacuous"
+    },
+    {
+      "claim_id": "claim-005-dvd_rad_of_mem_primeFactors",
+      "informal_statement": "If $p \\in \\operatorname{primeFactors}(n)$ (equivalently $n > 0$ and $p$ is a prime dividing $n$), then $p \\mid \\operatorname{rad}(n)$.",
+      "lean_theorem": "CarmichaelChallenge.dvd_rad_of_mem_primeFactors",
+      "lean_statement_sha256": "13740a4c9a0f8bb4118a61141fc164b385a9f47939f2abb81459776bfc116463",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.dvd_rad_of_mem_primeFactors_nonvacuous"
+    },
+    {
+      "claim_id": "claim-006-rad_dvd_self",
+      "informal_statement": "For every natural number $w$, $\\operatorname{rad}(w) \\mid w$.",
+      "lean_theorem": "CarmichaelChallenge.rad_dvd_self",
+      "lean_statement_sha256": "bd428855e09efa693e38aa5c692ecb3b484ea07250fd45ff95b52d8de9020bb9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.k10_witness_iff_nonvacuous"
+    },
+    {
+      "claim_id": "claim-007-totient_mul_of_primes_dvd",
+      "informal_statement": "For all natural numbers $m$ and $z$, if every prime dividing $m$ also divides $z$, then $\\varphi(z m) = \\varphi(z) m$.",
+      "lean_theorem": "CarmichaelChallenge.totient_mul_of_primes_dvd",
+      "lean_statement_sha256": "098ba58c2ae6fa5ac0a4fda22785ae64105d1475092c8fb67c2885280e7eee8e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_mul_of_primes_dvd_nonvacuous"
+    },
+    {
+      "claim_id": "claim-008-totient_div_of_dvd_div_rad",
+      "informal_statement": "If $w > 0$ and $e \\mid w / \\operatorname{rad}(w)$, then $e \\mid w$, every prime dividing $e$ divides $w$, and $\\varphi(w / e) \\cdot e = \\varphi(w)$.",
+      "lean_theorem": "CarmichaelChallenge.totient_div_of_dvd_div_rad",
+      "lean_statement_sha256": "24d836e2083e814d56dd8beb238d456b68a3e9902e5797f04c2b0ad36fbd44e4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_div_of_dvd_div_rad_nonvacuous"
+    },
+    {
+      "claim_id": "claim-009-prime_dvd_of_ford_7_2",
+      "informal_statement": "Let $x$ be a Carmichael counterexample with $d \\mid x$, $\\gcd(d, x / d) = 1$, and $e \\mid (x / d) / \\operatorname{rad}(x / d)$. If $P = 1 + e\\varphi(d)$ is prime, then $P \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.prime_dvd_of_ford_7_2",
+      "lean_statement_sha256": "d2dc3aadb67efd48c8059302d9dfb7a16bc422320100124d3431e92812134796",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.prime_dvd_of_ford_7_2_cond"
+    },
+    {
+      "claim_id": "claim-010-prime_sq_dvd_of_pred_primes_dvd",
+      "informal_statement": "Let $x$ be a Carmichael counterexample and $P$ a prime dividing $x$. If every prime $q$ dividing $P - 1$ divides $x$, then $P^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.prime_sq_dvd_of_pred_primes_dvd",
+      "lean_statement_sha256": "028899c9e298f5499706ddbca7b0179fc46312aa760975582c94a146f33e7d18",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.prime_sq_dvd_of_pred_primes_dvd_cond"
+    },
+    {
+      "claim_id": "claim-011-prime_sq_dvd_of_ford_7_2",
+      "informal_statement": "Let $x$ be a Carmichael counterexample with $d \\mid x$, $\\operatorname{rad}(\\varphi(d)) \\mid x$, and $e \\mid (x / d) / \\operatorname{rad}(x / d)$. If $P = 1 + e\\varphi(d)$ is prime and divides $x$, then $P^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.prime_sq_dvd_of_ford_7_2",
+      "lean_statement_sha256": "1170d4a4fbd1f91f5f0359ec222dddd892db77644895ad2e8c7b3c6e325f7561",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.prime_sq_dvd_of_ford_7_2_cond"
+    },
+    {
+      "claim_id": "claim-012-ford_lemma_7_2",
+      "informal_statement": "**Ford's Switching Rule (Lemma 7.2):** Let $x$ be a Carmichael counterexample with $d \\mid x$, $\\gcd(d, x / d) = 1$, $\\operatorname{rad}(\\varphi(d)) \\mid x$, and $e \\mid (x / d) / \\operatorname{rad}(x / d)$. If $P = 1 + e\\varphi(d)$ is prime, then $P^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.ford_lemma_7_2",
+      "lean_statement_sha256": "f8ce7eea6491a1856e36cd5ec151a303101755ded5b745ee9086de0101260f03",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.ford_lemma_7_2_cond"
+    },
+    {
+      "claim_id": "claim-013-rad_one",
+      "informal_statement": "$\\operatorname{rad}(1) = 1$.",
+      "lean_theorem": "CarmichaelChallenge.rad_one",
+      "lean_statement_sha256": "a98c56df2620b0b7026abf604956a5ef2df69419d1429e4d9d41e238ad867521",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-014-rad_six",
+      "informal_statement": "$\\operatorname{rad}(6) = 6$.",
+      "lean_theorem": "CarmichaelChallenge.rad_six",
+      "lean_statement_sha256": "3236f1224bd522dfb5ae1b8044e54caa362920a63c1daa993f48762bbcbb4a6a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-015-nine_dvd_counterexample",
+      "informal_statement": "Every Carmichael counterexample $x$ is divisible by $9$.",
+      "lean_theorem": "CarmichaelChallenge.nine_dvd_counterexample",
+      "lean_statement_sha256": "7188961f167ff9caefc643a0dabd1a30f4eae229112df0d065e0bcfee92caf59",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.nine_dvd_counterexample_cond"
+    },
+    {
+      "claim_id": "claim-016-fortynine_dvd_counterexample",
+      "informal_statement": "Every Carmichael counterexample $x$ is divisible by $49$.",
+      "lean_theorem": "CarmichaelChallenge.fortynine_dvd_counterexample",
+      "lean_statement_sha256": "dd4ecdfb93dc4dfe62f65f44125f1a89dc028445271cbbfe58beda65c632118b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.fortynine_dvd_counterexample_cond"
+    },
+    {
+      "claim_id": "claim-017-fortythree_sq_dvd_counterexample",
+      "informal_statement": "Every Carmichael counterexample $x$ is divisible by $43^2$.",
+      "lean_theorem": "CarmichaelChallenge.fortythree_sq_dvd_counterexample",
+      "lean_statement_sha256": "b7cb24f29430cd7728bb890f271e9df7dcb4919a11a3ba3c3574e1a0d697297e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.fortythree_sq_dvd_counterexample_cond"
+    },
+    {
+      "claim_id": "claim-018-d_one_chain_closed",
+      "informal_statement": "The $d = 1$ initial chain closes at $1807 = 13 \\cdot 139$ (which is composite), and for every divisor $e$ of $2 \\cdot 3 \\cdot 7 \\cdot 43$, $1 + e$ is prime if and only if $e \\in \\{1, 2, 6, 42\\}$.",
+      "lean_theorem": "CarmichaelChallenge.d_one_chain_closed",
+      "lean_statement_sha256": "02e9135bdafb65fac59c96466c7db613651dea30ef4ce29de8a07a0018fb11ce",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-019-step_6k_plus_1",
+      "informal_statement": "Let $x$ be a Carmichael counterexample and $K$ a finite set of primes $p \\ge 5$ with $p^2 \\mid x$. If $6\\prod_{p \\in K} p + 1$ is prime, then $(6\\prod_{p \\in K} p + 1)^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.step_6k_plus_1",
+      "lean_statement_sha256": "71a76726d0b76322375a9510617071e3b68f3fa16c3c74d345b85183373af90b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.step_6k_plus_1_cond"
+    },
+    {
+      "claim_id": "claim-020-step_case1_12k_plus_1",
+      "informal_statement": "Let $x$ be a Carmichael counterexample with $27 \\nmid x$ and $K$ a finite set of primes $p \\ge 5$ with $p^2 \\mid x$. If $12\\prod_{p \\in K} p + 1$ is prime, then $(12\\prod_{p \\in K} p + 1)^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.step_case1_12k_plus_1",
+      "lean_statement_sha256": "7d7f904e81c91e6e7f25cf08a8cb96005495447a1db39470f3aca7c6076704b3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.step_case1_12k_plus_1_cond"
+    },
+    {
+      "claim_id": "claim-021-step_case2_18k_plus_1",
+      "informal_statement": "Let $x$ be a Carmichael counterexample with $27 \\mid x$ and $K$ a finite set of primes $p \\ge 5$ with $p^2 \\mid x$. If $18\\prod_{p \\in K} p + 1$ is prime, then $(18\\prod_{p \\in K} p + 1)^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.step_case2_18k_plus_1",
+      "lean_statement_sha256": "e2a9afce25b21dbda73286e1c6b8c64c3bc4492a01a3dcd10fb896dd183c3bf6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.step_case2_18k_plus_1_cond"
+    },
+    {
+      "claim_id": "claim-022-thirteen_sq_dvd_case1",
+      "informal_statement": "Every Case I Carmichael counterexample ($27 \\nmid x$) is divisible by $13^2$.",
+      "lean_theorem": "CarmichaelChallenge.thirteen_sq_dvd_case1",
+      "lean_statement_sha256": "669cd9404a45325171fd7125a2e4b5755631045b1b9ad225fce6123eb1d8179c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.thirteen_sq_dvd_case1_cond"
+    },
+    {
+      "claim_id": "claim-023-carmichael_case_split",
+      "informal_statement": "Every Carmichael counterexample satisfies either ($9 \\mid x$, $27 \\nmid x$, and $13^2 \\mid x$) or $27 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case_split",
+      "lean_statement_sha256": "0106d9c07571d03e7d58a8f66f38db38a05cf41feb2b7ca1447814b237306bd0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_case_split_cond"
+    },
+    {
+      "claim_id": "claim-024-forcedCase1_sound",
+      "informal_statement": "For every Case I Carmichael counterexample $x$ ($27 \\nmid x$) and every forced Case I prime $p$, $p$ is prime, $p \\ge 5$, and $p^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.forcedCase1_sound",
+      "lean_statement_sha256": "53e19ebeae216cd06c2c322c6c4ba4810718f8d6ea81c92e59bab92f54637645",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.forcedCase1_sound_cond"
+    },
+    {
+      "claim_id": "claim-025-forcedCase2_sound",
+      "informal_statement": "For every Case II Carmichael counterexample $x$ ($27 \\mid x$) and every forced Case II prime $p$, $p$ is prime, $p \\ge 5$, and $p^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.forcedCase2_sound",
+      "lean_statement_sha256": "43bf528fc838a0a117f1bbf0c8dde87834be919d0a5674306274c44c45c6b669",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.forcedCase2_sound_cond"
+    },
+    {
+      "claim_id": "claim-026-base_mul_prod_sq_dvd_case1",
+      "informal_statement": "For any Carmichael counterexample $x$ and finite set $S$ of primes $p \\ge 5$ with $p^2 \\mid x$, $(4 \\cdot 9)\\prod_{p \\in S} p^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd_case1",
+      "lean_statement_sha256": "3105345b4c6d7ac452cabb00c404a2aee1c6e7e66b1664592d4fcc62b3bcdc28",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_case1_cond"
+    },
+    {
+      "claim_id": "claim-027-base_mul_prod_sq_dvd_case2",
+      "informal_statement": "For any Case II Carmichael counterexample $x$ ($27 \\mid x$) and finite set $S$ of primes $p \\ge 5$ with $p^2 \\mid x$, $(4 \\cdot 27)\\prod_{p \\in S} p^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd_case2",
+      "lean_statement_sha256": "c1602567161f840346a31144e5bd7add43cf38c7d8572abf3bdc972d3a44cdc6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_case2_cond"
+    },
+    {
+      "claim_id": "claim-028-base_mul_prod_sq_dvd",
+      "informal_statement": "For any Carmichael counterexample $x$ and finite set $S$ of primes $p \\ge 5$ with $p^2 \\mid x$, $(4 \\cdot 9)\\prod_{p \\in S} p^2 \\mid x$, and whenever $27 \\mid x$, $(4 \\cdot 27)\\prod_{p \\in S} p^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd",
+      "lean_statement_sha256": "a353331dffa595fe79e78c2ae6644cb3f9e62d9bb49941ecf670377733493a65",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_cond"
+    },
+    {
+      "claim_id": "claim-029-digit_bound_of_bit_sum",
+      "informal_statement": "If $x > 0$, $B \\prod_{c \\in C} G(c)^2 \\mid x$, $2^{b_0} \\le B$, $2^{b_c} \\le G(c)^2$ for all $c \\in C$, $q_{10} > 0$, and $10^{p_{10}} < 2^{q_{10}}$, then $10^{\\lfloor p_{10}(b_0 + \\sum_{c\\in C} b_c)/q_{10}\\rfloor} \\le x$.",
+      "lean_theorem": "CarmichaelChallenge.digit_bound_of_bit_sum",
+      "lean_statement_sha256": "226b7f347ce208078fe105a084c69b8a0b4d4102eebff476479d05af9989752c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.digit_bound_of_bit_sum_nonvacuous"
+    },
+    {
+      "claim_id": "claim-030-digit_bound_strict_of_bit_sum",
+      "informal_statement": "Under the hypotheses of the preceding bit-sum digit bound together with positivity of the resulting exponent $\\lfloor p_{10}(b_0 + \\sum_{c\\in C} b_c)/q_{10}\\rfloor > 0$, the inequality is strict: $10^{\\lfloor p_{10}(b_0 + \\sum_{c\\in C} b_c)/q_{10}\\rfloor} < x$.",
+      "lean_theorem": "CarmichaelChallenge.digit_bound_strict_of_bit_sum",
+      "lean_statement_sha256": "1608ff7e677703d503d0d2a8ce696212a8e66aebd86f71995042a86c0db03788",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.digit_bound_strict_of_bit_sum_nonvacuous"
+    },
+    {
+      "claim_id": "claim-031-prime_of_lucas_witnesses",
+      "informal_statement": "**Lucas Primality Test:** If $p \\ge 2$ and for every prime $q \\mid p - 1$ there exists $a$ with $a^{p-1} \\equiv 1 \\pmod p$ and $a^{(p-1)/q} \\not\\equiv 1 \\pmod p$, then $p$ is prime.",
+      "lean_theorem": "CarmichaelChallenge.prime_of_lucas_witnesses",
+      "lean_statement_sha256": "7bc626d6343aa6f08a951195576bd16b32434c41065b384e029f99183770e8d5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.prime_of_lucas_witnesses_nonvacuous"
+    },
+    {
+      "claim_id": "claim-032-case1_bound_from_certificate",
+      "informal_statement": "Given any valid Case I certificate, every Case I Carmichael counterexample $x$ satisfies $10^{\\text{digits}} \\le x$.",
+      "lean_theorem": "CarmichaelChallenge.case1_bound_from_certificate",
+      "lean_statement_sha256": "6a6b5e3dee16483dfd244575595215eb7d427dbc2db1474d5bc730f551b57434",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.case1_bound_from_certificate_cond"
+    },
+    {
+      "claim_id": "claim-033-case2_bound_from_certificate",
+      "informal_statement": "Given any valid Case II certificate, every Case II Carmichael counterexample $x$ satisfies $10^{\\text{digits}} \\le x$.",
+      "lean_theorem": "CarmichaelChallenge.case2_bound_from_certificate",
+      "lean_statement_sha256": "03d0d50c82be412e62da864f6d00fee09dc83956b3f33a46abe2fb9781da95fe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.case2_bound_from_certificate_cond"
+    },
+    {
+      "claim_id": "claim-034-carmichael_bound_from_certificate",
+      "informal_statement": "Given any valid combined Carmichael bound certificate, every Carmichael counterexample $x$ satisfies $10^{\\text{digits}} \\le x$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_bound_from_certificate",
+      "lean_statement_sha256": "717ad60bbffb587408c9142af9706a3a34b0acbd5c78b05dea20ea7d1b59bd4e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_bound_from_certificate_cond"
+    },
+    {
+      "claim_id": "claim-035-carmichael_bound_strict_from_certificate",
+      "informal_statement": "Given any valid combined Carmichael bound certificate with positive digit count, every Carmichael counterexample $x$ satisfies the strict inequality $10^{\\text{digits}} < x$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_bound_strict_from_certificate",
+      "lean_statement_sha256": "2a81557d9c075c4533704f612edde15ce42c0bb51339e6bccc85369562f349dc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_bound_strict_from_certificate_cond"
+    },
+    {
+      "claim_id": "claim-036-carmichael_case1_exact_dvd",
+      "informal_statement": "Every Case I Carmichael counterexample is divisible by $39{,}006{,}985{,}068{,}987{,}641{,}549{,}082{,}746{,}726{,}712{,}092{,}964$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case1_exact_dvd",
+      "lean_statement_sha256": "409bf58af0ceb903b6f084a3a10dd18b18fa99ca10fd5dfa887d6a41ff566286",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case1_exact_dvd_cond"
+    },
+    {
+      "claim_id": "claim-037-carmichael_case1_ge_10_pow_37",
+      "informal_statement": "Every Case I Carmichael counterexample satisfies $10^{37} \\le x$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case1_ge_10_pow_37",
+      "lean_statement_sha256": "07881f352b4d56d5634d6bbcd3b17da55455352e9a9224d72c73e4d2be3e5f41",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case1_ge_10_pow_37_cond"
+    },
+    {
+      "claim_id": "claim-038-carmichael_case2_exact_dvd",
+      "informal_statement": "Every Case II Carmichael counterexample is divisible by $282{,}933{,}326{,}509{,}039{,}004{,}376{,}060{,}391{,}380{,}922{,}250{,}272{,}332$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case2_exact_dvd",
+      "lean_statement_sha256": "a5837794dfd78cef2a7b16ef752f73ece81af6a7c7ffce174930deffdc127c51",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case2_exact_dvd_cond"
+    },
+    {
+      "claim_id": "claim-039-carmichael_case2_ge_10_pow_41",
+      "informal_statement": "Every Case II Carmichael counterexample satisfies $10^{41} \\le x$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case2_ge_10_pow_41",
+      "lean_statement_sha256": "f9e52a0cb6996886427ba76f8d4965614e0b909401f2b6ec5ca3ccf8ef52b964",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case2_ge_10_pow_41_cond"
+    },
+    {
+      "claim_id": "claim-040-carmichael_counterexample_ge_10_pow_37",
+      "informal_statement": "Every Carmichael counterexample satisfies $10^{37} \\le x$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_ge_10_pow_37",
+      "lean_statement_sha256": "a00f80bfe78f95922b1af5884628d54964097dffa9ddb3cca05bdb0069f8fd2e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_counterexample_ge_10_pow_37_cond"
+    },
+    {
+      "claim_id": "claim-041-carmichael_counterexample_gt_10_pow_37",
+      "informal_statement": "Every Carmichael counterexample satisfies $10^{37} < x$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_37",
+      "lean_statement_sha256": "efefb29c72418cfdbe776d20ea6826f24f13f6fdebd214cd9819d497a13bcb23",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_37_cond"
+    },
+    {
+      "claim_id": "claim-042-totient_factorization_eq",
+      "informal_statement": "For $n \\neq 0$ and prime $p$, the $p$-adic valuation of $\\varphi(n)$ equals $\\max(\\nu_p(n) - 1, 0) + \\sum_{q \\in \\text{primeFactors}(n)\\setminus\\{p\\}} \\nu_p(q - 1)$ (using truncated natural-number subtraction $\\nu_p(n) \\dot{-} 1 = \\max(\\nu_p(n) - 1, 0)$).",
+      "lean_theorem": "CarmichaelChallenge.totient_factorization_eq",
+      "lean_statement_sha256": "599771d04323dfda6e16b1ecda954e648984e2a9bdf3dd4c10c6a93a90d39b4e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.prime_dvd_totient_iff_nonvacuous"
+    },
+    {
+      "claim_id": "claim-043-prime_dvd_totient_iff",
+      "informal_statement": "For $n \\neq 0$ and prime $p$, $p \\mid \\varphi(n)$ if and only if $p^2 \\mid n$ or there exists a prime factor $q$ of $n$ with $p \\mid q - 1$.",
+      "lean_theorem": "CarmichaelChallenge.prime_dvd_totient_iff",
+      "lean_statement_sha256": "21e28da27ba431cc9aaf2f45af3c257ea6a9be1fe5afdd11b41fdeb66db1ac58",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.prime_dvd_totient_iff_nonvacuous"
+    },
+    {
+      "claim_id": "claim-044-pomerance_sufficient_condition",
+      "informal_statement": "**Pomerance's Sufficient Condition (1974):** If $x > 0$ and $p^2 \\mid x$ for every prime $p$ with $(p - 1) \\mid \\varphi(x)$, then $x$ is a Carmichael counterexample.",
+      "lean_theorem": "CarmichaelChallenge.pomerance_sufficient_condition",
+      "lean_statement_sha256": "786a81832a78691c570708749eb9be04669a5bd991b43aaa6c709f960ca17c41",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoPomeranceNumber",
+      "conditional_witness": "CarmichaelSanity.pomerance_sufficient_condition_cond"
+    },
+    {
+      "claim_id": "claim-045-pomerance_conjecture_excludes_pomerance_numbers",
+      "informal_statement": "**Pomerance's Conjecture Excludes Pomerance Numbers (1974):** If for every nonempty finite set $S$ of primes there exists a prime $p \\notin S$ with $(p - 1) \\mid \\prod_{q\\in S} q(q-1)$, then no positive integer $x$ can satisfy $p^2 \\mid x$ for all primes $p$ with $(p - 1) \\mid \\varphi(x)$.",
+      "lean_theorem": "CarmichaelChallenge.pomerance_conjecture_excludes_pomerance_numbers",
+      "lean_statement_sha256": "e9aafabb99ece39f12e2517db8a4fadf1dbad556efc078b55ee38c2da7754af1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.PomeranceConjectureFails",
+      "conditional_witness": "CarmichaelSanity.pomerance_conjecture_excludes_pomerance_numbers_cond"
+    },
+    {
+      "claim_id": "claim-046-isReduced_of_isMinimal",
+      "informal_statement": "Every minimal Carmichael counterexample is a reduced Carmichael counterexample.",
+      "lean_theorem": "CarmichaelChallenge.isReduced_of_isMinimal",
+      "lean_statement_sha256": "e4f8cbf830329771bc27a792ce648dd07905a4b61004441e6f0ce9b0effe1907",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.isReduced_of_isMinimal_cond"
+    },
+    {
+      "claim_id": "claim-047-exists_minimal_counterexample",
+      "informal_statement": "If a Carmichael counterexample exists, then a minimal Carmichael counterexample exists.",
+      "lean_theorem": "CarmichaelChallenge.exists_minimal_counterexample",
+      "lean_statement_sha256": "2bef465192f1727ae933f4fe883518cbde29904d49e3a437d73466cd9e9a8b29",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.exists_minimal_counterexample_cond"
+    },
+    {
+      "claim_id": "claim-048-exists_reduced_counterexample_dvd",
+      "informal_statement": "Every Carmichael counterexample $x$ has a divisor $d \\mid x$ that is a reduced Carmichael counterexample.",
+      "lean_theorem": "CarmichaelChallenge.exists_reduced_counterexample_dvd",
+      "lean_statement_sha256": "d028d5dbe74f8539bf72c6bca7dc2839db4ef864bf70f1d875838c9c47bb85b7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.exists_reduced_counterexample_dvd_cond"
+    },
+    {
+      "claim_id": "claim-049-not_eight_dvd_of_reduced",
+      "informal_statement": "No reduced Carmichael counterexample is divisible by $8$.",
+      "lean_theorem": "CarmichaelChallenge.not_eight_dvd_of_reduced",
+      "lean_statement_sha256": "ced65d139f88844ad2db26d1e2bf861395bcfc3bdc29ca6110bc6e036bd01afc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.not_eight_dvd_of_reduced_cond"
+    },
+    {
+      "claim_id": "claim-050-exact_four_dvd_of_reduced",
+      "informal_statement": "Every reduced Carmichael counterexample satisfies $4 \\mid x$ and $8 \\nmid x$.",
+      "lean_theorem": "CarmichaelChallenge.exact_four_dvd_of_reduced",
+      "lean_statement_sha256": "5bfed300ff9f57b9eda26d4b65bd3843d5b0d2504340abb9b7918a1ef0b8f24b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.exact_four_dvd_of_reduced_cond"
+    },
+    {
+      "claim_id": "claim-051-not_fermat_prime_dvd_of_reduced",
+      "informal_statement": "For every reduced Carmichael counterexample $x$ and $m \\ge 2$ with $2^m + 1$ prime, $2^m + 1 \\nmid x$.",
+      "lean_theorem": "CarmichaelChallenge.not_fermat_prime_dvd_of_reduced",
+      "lean_statement_sha256": "32dd04f97d412e6eafad2a98db3e26e3b8901f8ec01de8007d4c779d39bb37b5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.not_fermat_prime_dvd_of_reduced_cond"
+    },
+    {
+      "claim_id": "claim-052-fermat_primes_not_dvd_of_reduced",
+      "informal_statement": "No reduced Carmichael counterexample is divisible by any of the Fermat primes $5, 17, 257, 65537$.",
+      "lean_theorem": "CarmichaelChallenge.fermat_primes_not_dvd_of_reduced",
+      "lean_statement_sha256": "4ae4bceb9b8f4ff172ee979045332ac4487705184c155f30e64fd612844a4f02",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.fermat_primes_not_dvd_of_reduced_cond"
+    },
+    {
+      "claim_id": "claim-053-minimal_counterexample_structure",
+      "informal_statement": "**Klee's Minimal-Counterexample Structure (1947):** Every minimal Carmichael counterexample $x_0$ satisfies $4 \\mid x_0$, $8 \\nmid x_0$, and none of $5, 17, 257, 65537$ divides $x_0$.",
+      "lean_theorem": "CarmichaelChallenge.minimal_counterexample_structure",
+      "lean_statement_sha256": "7df145a632d8b5efcfb193a6281fc72e2b23a78b408e2714e9f4e024d7e74eab",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.minimal_counterexample_structure_cond"
+    },
+    {
+      "claim_id": "claim-054-erdos_mul_prime_counterexample_iff",
+      "informal_statement": "**Erdős Prime-Multiplication Criterion (1958):** Let $x$ be a Carmichael counterexample and $P$ a prime dividing neither $x$ nor $\\varphi(x)$. Then $Px$ is a Carmichael counterexample if and only if every $y$ with $\\varphi(y) = (P - 1)\\varphi(x)$ is divisible by $P$.",
+      "lean_theorem": "CarmichaelChallenge.erdos_mul_prime_counterexample_iff",
+      "lean_statement_sha256": "b444f989a75589b719df5e04c1bd5c0597b3bf23e6b36cc3aab6b060aee02a3b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.erdos_mul_prime_counterexample_iff_cond"
+    },
+    {
+      "claim_id": "claim-055-erdos_1958_totient_fiber_eq",
+      "informal_statement": "**Erdős Fiber Bijection (1958, Theorem 4):** For $m > 0$, $k > 0$, prime $q > km + 1$ with $1 + kq$ prime and $1 + jq$ composite for all divisors $j \\mid km$ with $j \\neq k$, $\\varphi(y) = kqm$ holds if and only if there exists $z$ with $\\varphi(z) = m$ and $y = (1 + kq)z$.",
+      "lean_theorem": "CarmichaelChallenge.erdos_1958_totient_fiber_eq",
+      "lean_statement_sha256": "eb31b3a0749e8d0bc3c90fa7411929e90c58176131a2505edf1052c8f3b54477",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.erdos_1958_totient_fiber_eq_nonvacuous"
+    },
+    {
+      "claim_id": "claim-056-totient_eq_ten_iff",
+      "informal_statement": "**Totient-10 Grounding Witness:** For any natural number $y$, $\\varphi(y) = 10$ if and only if $y = 11$ or $y = 22$.",
+      "lean_theorem": "CarmichaelChallenge.totient_eq_ten_iff",
+      "lean_statement_sha256": "aaebdc91cd57b161f967c25bfc19e471543f402ea1b4e2bd016e82dc301d6021",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.k10_witness_iff_nonvacuous"
+    },
+    {
+      "claim_id": "claim-057-exactPowDvd_or_succ_pow_dvd",
+      "informal_statement": "If $p^a \\mid x$, then either $p^a \\parallel x$ or $p^{a+1} \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.exactPowDvd_or_succ_pow_dvd",
+      "lean_statement_sha256": "14aac54c49629f745c5ba858bca09ae609e0605f79d5efcaf52bb6c7b91aa3e8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.exactPowDvd_or_succ_pow_dvd_nonvacuous"
+    },
+    {
+      "claim_id": "claim-058-exactPowDvd_factorization",
+      "informal_statement": "For prime $p$ and $x > 0$, $p^{\\nu_p(x)} \\parallel x$.",
+      "lean_theorem": "CarmichaelChallenge.exactPowDvd_factorization",
+      "lean_statement_sha256": "3dfcffde8b41e09207f0e7cd2e3276f5c99a6eaaddeeb1f219abd1230ee70f1e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.exactPowDvd_factorization_nonvacuous"
+    },
+    {
+      "claim_id": "claim-059-coprime_div_of_exactPowDvd",
+      "informal_statement": "For prime $p$ and $p^a \\parallel x$, $\\gcd(p^a, x / p^a) = 1$.",
+      "lean_theorem": "CarmichaelChallenge.coprime_div_of_exactPowDvd",
+      "lean_statement_sha256": "5585eb1ef973361e842d62e8999fce617d7f65fe15867f6b808f282bd0d7cc23",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.coprime_div_of_exactPowDvd_nonvacuous"
+    },
+    {
+      "claim_id": "claim-060-unitary_of_exactPowDvd_finset",
+      "informal_statement": "If $D$ is a finite set of primes with $p^{\\operatorname{exp}(p)} \\parallel x$ for every $p \\in D$, then $\\prod_{p \\in D} p^{\\operatorname{exp}(p)}$ is a unitary divisor of $x$.",
+      "lean_theorem": "CarmichaelChallenge.unitary_of_exactPowDvd_finset",
+      "lean_statement_sha256": "b7d16982e67e18eb64736d9fb017d1d18f3786d2e196ab8fa2d8f4384e29ce38",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.unitary_of_exactPowDvd_finset_nonvacuous"
+    },
+    {
+      "claim_id": "claim-061-totient_prod_primes",
+      "informal_statement": "For any finite set $S$ of primes, $\\varphi(\\prod_{P \\in S} P) = \\prod_{P \\in S} (P - 1)$.",
+      "lean_theorem": "CarmichaelChallenge.totient_prod_primes",
+      "lean_statement_sha256": "286600e5af123312c5358430a232b141622082a182138e7014c69443e3e49f16",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_prod_primes_nonvacuous"
+    },
+    {
+      "claim_id": "claim-062-ford_product_split_counterexample",
+      "informal_statement": "**Ford Product-Split Counterexample Rule:** Let $x$ be a Carmichael counterexample, $d$ a unitary divisor of $x$, $e \\mid (x / d)/\\operatorname{rad}(x / d)$, and $S$ a nonempty finite set of primes satisfying $\\prod_{P \\in S} (P - 1) = e\\varphi(d)$. Then some $P \\in S$ divides $x$.",
+      "lean_theorem": "CarmichaelChallenge.ford_product_split_counterexample",
+      "lean_statement_sha256": "efe8297fec70bffcb5c1e9e2b211411927602f15cd04d8d38a4391c78ed8b16e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.ford_product_split_counterexample_cond"
+    },
+    {
+      "claim_id": "claim-063-nineteen_sq_dvd_case2",
+      "informal_statement": "Every Case II Carmichael counterexample ($27 \\mid x$) is divisible by $19^2$.",
+      "lean_theorem": "CarmichaelChallenge.nineteen_sq_dvd_case2",
+      "lean_statement_sha256": "264365bebc1b29c3bc0c16b7586cd95519bbe44aa75f3284b723d54acda003ed",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.nineteen_sq_dvd_case2_cond"
+    },
+    {
+      "claim_id": "claim-064-step_case2b_54k_plus_1",
+      "informal_statement": "Let $x$ be a Case IIb Carmichael counterexample ($81 \\mid x$) and $K$ a finite set of primes $p \\ge 5$ with $p^2 \\mid x$. If $54\\prod_{p \\in K} p + 1$ is prime, then $(54\\prod_{p \\in K} p + 1)^2 \\mid x$.",
+      "lean_theorem": "CarmichaelChallenge.step_case2b_54k_plus_1",
+      "lean_statement_sha256": "e4d3621fd79c3919fe7e780afd6e3c0778f232ef872af39bd20c0562c5cf06d5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2bCarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.step_case2b_54k_plus_1_cond"
+    },
+    {
+      "claim_id": "claim-065-klee_three_way_case_split",
+      "informal_statement": "**Klee Three-Way Case Split:** Every Carmichael counterexample satisfies ($3^2 \\parallel x$ and $13^2 \\mid x$), or ($3^3 \\parallel x$ and $19^2 \\mid x$), or ($81 \\mid x$ and $19^2 \\mid x$).",
+      "lean_theorem": "CarmichaelChallenge.klee_three_way_case_split",
+      "lean_statement_sha256": "bb4514cceff86ca5612f7672cfad7727fb6479c8539847c4c0c8e2cffcd79073",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.klee_three_way_case_split_cond"
+    },
+    {
+      "claim_id": "claim-066-no_k6_witness_implies_carmichael",
+      "informal_statement": "**Ford's $k = 6$ Reduction:** If no $6$-divisible totient witness exists, then no Carmichael counterexample exists.",
+      "lean_theorem": "CarmichaelChallenge.no_k6_witness_implies_carmichael",
+      "lean_statement_sha256": "df6f166441cf3fff667d89413e47ea84807e6a2e2eed19b14efb60c4acdeda1e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.ExistsK6DivisibleTotientWitness",
+      "conditional_witness": "CarmichaelSanity.no_k6_witness_implies_carmichael_cond"
+    },
+    {
+      "claim_id": "claim-067-not_totient_odd_gt_one",
+      "informal_statement": "No odd integer $m > 1$ is a totient value.",
+      "lean_theorem": "CarmichaelChallenge.not_totient_odd_gt_one",
+      "lean_statement_sha256": "672a30befe3184ca9d08af765ba68d66348d106b41d3e2215baec9dabd78114a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.not_totient_odd_gt_one_nonvacuous"
+    },
+    {
+      "claim_id": "claim-068-k11_witness_110",
+      "informal_statement": "$m = 110$ is an $11$-divisible totient witness.",
+      "lean_theorem": "CarmichaelChallenge.k11_witness_110",
+      "lean_statement_sha256": "1930b829663233b13a4af6d45bf37e4408fef5242664cd473d27604e5c0ca891",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-069-k9_witness_54",
+      "informal_statement": "$m = 54$ is a $9$-divisible totient witness.",
+      "lean_theorem": "CarmichaelChallenge.k9_witness_54",
+      "lean_statement_sha256": "e04209273b4a663b5afeee829b3654af0641ba18f7d956ced2ea7e4672e64d52",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-070-k3_witness_54",
+      "informal_statement": "$m = 54$ is a $3$-divisible totient witness.",
+      "lean_theorem": "CarmichaelChallenge.k3_witness_54",
+      "lean_statement_sha256": "8152092d4653742040e7b6daa05725d905de3a53651605a0694101fd1835c0b1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-071-k10_witness_iff",
+      "informal_statement": "A natural number $m$ is a $10$-divisible totient witness if and only if $m$ is a totient value and every positive preimage $y$ of $m$ satisfies $2 \\mid y$ and $5 \\mid y$.",
+      "lean_theorem": "CarmichaelChallenge.k10_witness_iff",
+      "lean_statement_sha256": "842676d759f5d3a41c7cbef7ec4943b83d3daf48128cf616a194f1cb2abc27af",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.k10_witness_iff_nonvacuous"
+    },
+    {
+      "claim_id": "claim-072-k10_lemma_A",
+      "informal_statement": "**Ford $k = 10$ Lemma A:** If $m$ is a $10$-divisible totient witness and $x > 0$ has $\\varphi(x) = m$, then $4 \\mid x$, $25 \\mid x$, $100 \\mid x$, and $40 \\mid m$.",
+      "lean_theorem": "CarmichaelChallenge.k10_lemma_A",
+      "lean_statement_sha256": "fc72b84aa3daa441cfaa1278d6a1dbe0a16de6ef5846ec1fcd7ff61a92543be6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+      "conditional_witness": "CarmichaelSanity.k10_lemma_A_cond"
+    },
+    {
+      "claim_id": "claim-073-k10_witness_ge_32000",
+      "informal_statement": "**Unconditional First-Step $k = 10$ Bound:** Every $10$-divisible totient witness $m$ satisfies $m \\ge 32{,}000$.",
+      "lean_theorem": "CarmichaelChallenge.k10_witness_ge_32000",
+      "lean_statement_sha256": "10a2262f78f265092c0be88a0176c8b49cc91697f6b123048a0d75e4b5431aa4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+      "conditional_witness": "CarmichaelSanity.k10_witness_ge_32000_cond"
+    },
+    {
+      "claim_id": "claim-074-k10_nonroot_closed",
+      "informal_statement": "If $x > 0$, $a \\ge 2$, $b \\ge 2$, $2^a \\mid x$, $5^b \\mid x$, and $(a, b)$ is not a $k = 10$ root for threshold $K$, then $10^K \\le \\varphi(x)$.",
+      "lean_theorem": "CarmichaelChallenge.k10_nonroot_closed",
+      "lean_statement_sha256": "7dead97dc6dca435088b2a7d01b5fb576024998d8965ca161694f3774fbcda43",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.k10_nonroot_closed_nonvacuous"
+    },
+    {
+      "claim_id": "claim-075-k10DescentTree_sound",
+      "informal_statement": "**Soundness of $k = 10$ Descent Trees:** If $m$ is a $10$-divisible totient witness with positive preimage $x$, a valid $k = 10$ descent tree closes state $st$ at threshold $K$, and $x$ satisfies every valuation constraint in $st$, then $10^K \\le m$.",
+      "lean_theorem": "CarmichaelChallenge.k10DescentTree_sound",
+      "lean_statement_sha256": "fdc0299b8aa97ac9a8df0bc68c02b9d4d121886c2ca108d87373930128abf11d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+      "conditional_witness": "CarmichaelSanity.k10DescentTree_sound_cond"
+    },
+    {
+      "claim_id": "claim-076-k10_bound_from_rung_certificate",
+      "informal_statement": "**Soundness of $k = 10$ Rung Certificates:** Given any valid $k = 10$ rung certificate at threshold $K$, every $10$-divisible totient witness $m$ satisfies $10^K \\le m$.",
+      "lean_theorem": "CarmichaelChallenge.k10_bound_from_rung_certificate",
+      "lean_statement_sha256": "a2d0683a23f876366de93611fd0f0d233bd551308af134ec29913524472fdb95",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+      "conditional_witness": "CarmichaelSanity.k10_bound_from_rung_certificate_cond"
+    },
+    {
+      "claim_id": "claim-077-k10RungCertificate_4",
+      "informal_statement": "A valid $k = 10$ rung certificate exists at threshold $K = 4$.",
+      "lean_theorem": "CarmichaelChallenge.k10RungCertificate_4",
+      "lean_statement_sha256": "cbc52aad85e40dab8a30e56de91e521323eeac1a785747fe488401963bea64e9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-078-carmichael_case1_gt_10_pow_10240",
+      "informal_statement": "Every Case I Carmichael counterexample ($27 \\nmid x$) satisfies $x > 10^{10{,}240}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case1_gt_10_pow_10240",
+      "lean_statement_sha256": "ebb110a6ee41b40da95e16b3a13101eeb93a1e6106033a31a831f537afc6acf1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case1_gt_10_pow_10240_cond"
+    },
+    {
+      "claim_id": "claim-079-carmichael_case2_gt_10_pow_10117",
+      "informal_statement": "Every Case II Carmichael counterexample ($27 \\mid x$) satisfies $x > 10^{10{,}117}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case2_gt_10_pow_10117",
+      "lean_statement_sha256": "b1964f1ddb7f45c8578c8335f82cc271a5ab3667d8bcaa649eda8dd18a33aa80",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case2_gt_10_pow_10117_cond"
+    },
+    {
+      "claim_id": "claim-080-carmichael_counterexample_gt_10_pow_10117",
+      "informal_statement": "Every Carmichael counterexample satisfies $x > 10^{10{,}117}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10117",
+      "lean_statement_sha256": "cf44062a9a41a43b03e2f6a9e6f70837cabfdd2cfc2fc57c040b56078a6a0e32",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10117_cond"
+    },
+    {
+      "claim_id": "claim-081-carmichael_counterexample_gt_10_pow_10000",
+      "informal_statement": "Every Carmichael counterexample satisfies $x > 10^{10{,}000}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10000",
+      "lean_statement_sha256": "c0bcad8dd307770aebf73daaf06b63d483aca7e4cb149903220a518578d8ff29",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10000_cond"
+    },
+    {
+      "claim_id": "claim-082-carmichael_counterexample_gt_10_pow_1000",
+      "informal_statement": "Every Carmichael counterexample satisfies $x > 10^{1{,}000}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_1000",
+      "lean_statement_sha256": "3ee5869477c5376dcb82e1c0f80b6220deb2a42121a11b09c13197017eb28cd3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_1000_cond"
+    },
+    {
+      "claim_id": "claim-083-carmichael_counterexample_gt_10_pow_400",
+      "informal_statement": "Every Carmichael counterexample satisfies $x > 10^{400}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_400",
+      "lean_statement_sha256": "7219a21f16970eea56cf24fc76768f444320e40ecfcd7e18ebdee92bcd6b095f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_400_cond"
+    },
+    {
+      "claim_id": "claim-084-one_sub_sum_le_prod_one_sub",
+      "informal_statement": "**Weierstrass Product Inequality:** For any finite set $S$ and real values $u_i \\in [0, 1]$ on $S$, $1 - \\sum_{i \\in S} u_i \\le \\prod_{i \\in S} (1 - u_i)$.",
+      "lean_theorem": "CarmichaelChallenge.one_sub_sum_le_prod_one_sub",
+      "lean_statement_sha256": "dfa64905ef03c02e5006bd914e0a1ab756b85484665ad50f668bd5edc9d3d1da",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.one_sub_sum_le_prod_one_sub_nonvacuous"
+    },
+    {
+      "claim_id": "claim-085-totient_forcedDivisor_eq_real",
+      "informal_statement": "For $b \\in \\{36, 108\\}$ and a finite set $S$ of primes $p \\ge 5$, $\\varphi(b \\prod_{p \\in S} p^2) = (b \\prod_{p \\in S} p^2) \\cdot \\frac{1}{3} \\prod_{p \\in S} (1 - 1/p)$ as real numbers.",
+      "lean_theorem": "CarmichaelChallenge.totient_forcedDivisor_eq_real",
+      "lean_statement_sha256": "a32e20d9afb672718fa3ea554af78e85668a8b1fb6ee4d7cc6bc89bad5fef0fb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_forcedDivisor_eq_real_nonvacuous"
+    },
+    {
+      "claim_id": "claim-086-totient_value_gt_of_forced_primes",
+      "informal_statement": "If $x > 0$, $b \\in \\{36, 108\\}$, $S$ is a finite set of primes $p \\ge 5$ with $b\\prod_{p\\in S} p^2 \\mid x$, $6 \\cdot 10^D \\le b\\prod_{p\\in S} p^2$, and $\\sum_{p\\in S} 1/p < 1/2$, then $10^D < \\varphi(x)$.",
+      "lean_theorem": "CarmichaelChallenge.totient_value_gt_of_forced_primes",
+      "lean_statement_sha256": "717aa7aa9ff91495463dd0045f2f7f24b72b87da97dd572ef4e846ca480fa428",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_value_gt_of_forced_primes_nonvacuous"
+    },
+    {
+      "claim_id": "claim-087-totient_mul_of_prime_dvd",
+      "informal_statement": "If $u > 0$, $z > 0$, and every prime dividing $u$ divides $z$, then $\\varphi(u z) = u \\varphi(z)$.",
+      "lean_theorem": "CarmichaelChallenge.totient_mul_of_prime_dvd",
+      "lean_statement_sha256": "257b8fa50b2e44701808d432860a596de765560cb236b90b4bb6fe3051768ef0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_mul_of_prime_dvd_nonvacuous"
+    },
+    {
+      "claim_id": "claim-088-totient_pow_mul_eq",
+      "informal_statement": "If $a > 0$, $t \\ge 1$, and $r > 0$, then $\\varphi(a^t r) = a^{t-1} \\varphi(a r)$.",
+      "lean_theorem": "CarmichaelChallenge.totient_pow_mul_eq",
+      "lean_statement_sha256": "b74a9aef226964c4917ff641defb68762a145569434417237ebc9774d817b73b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.totient_pow_mul_eq_nonvacuous"
+    },
+    {
+      "claim_id": "claim-089-exists_max_pow_dvd",
+      "informal_statement": "If $a \\ge 2$, $y > 0$, and $a^2 \\mid y$, then there exist $t \\ge 2$ and $r > 0$ with $a \\nmid r$ and $y = a^t r$.",
+      "lean_theorem": "CarmichaelChallenge.exists_max_pow_dvd",
+      "lean_statement_sha256": "49f55429c8c1f55e11fe91849276aeb9705a00600821a1121285303f7d04cc06",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.exists_max_pow_dvd_nonvacuous"
+    },
+    {
+      "claim_id": "claim-090-ford_lemma_7_4_7_5",
+      "informal_statement": "**Ford's Lemmas 7.4–7.5:** For every $X \\in \\mathbb{N}$ and $a \\ge 2$, $V(X; a^2) \\le V(\\lfloor X / a \\rfloor)$.",
+      "lean_theorem": "CarmichaelChallenge.ford_lemma_7_4_7_5",
+      "lean_statement_sha256": "7a56bfb94befcf2e75f799820875e4307be1b17b40dad015505375afd35a9e50",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.ford_lemma_7_4_7_5_nonvacuous"
+    },
+    {
+      "claim_id": "claim-091-V_mono",
+      "informal_statement": "The totient counting function $V$ is monotone nondecreasing.",
+      "lean_theorem": "CarmichaelChallenge.V_mono",
+      "lean_statement_sha256": "0e89d119665ee3d9c54debe2fc07ff934a8427ea31610ae094a0ad85d11c980b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-092-primeCounting_le_V",
+      "informal_statement": "For every $X \\in \\mathbb{N}$, $\\pi(X + 1) \\le V(X)$.",
+      "lean_theorem": "CarmichaelChallenge.primeCounting_le_V",
+      "lean_statement_sha256": "a8cd9fb2945765952a44eb0540a6486146dcf9709a56e93a423b8879161b5275",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.k10_witness_iff_nonvacuous"
+    },
+    {
+      "claim_id": "claim-093-V_pos",
+      "informal_statement": "For every $X \\ge 1$, $V(X) > 0$.",
+      "lean_theorem": "CarmichaelChallenge.V_pos",
+      "lean_statement_sha256": "9b4f588c83e9a398e51e9fb3e9d6259ee13c0cd514d613c25b5a6bfc6f119598",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.V_pos_nonvacuous"
+    },
+    {
+      "claim_id": "claim-094-V1_le_two_mul_V_div",
+      "informal_statement": "If $a_1, a_2 \\ge 2$ and every Carmichael counterexample $x$ satisfies $a_1^2 \\mid x$ or $a_2^2 \\mid x$, then $V_1(X) \\le 2 V(\\lfloor X / \\min(a_1, a_2) \\rfloor)$ for every $X$.",
+      "lean_theorem": "CarmichaelChallenge.V1_le_two_mul_V_div",
+      "lean_statement_sha256": "f07466f96e14e611b6524a973d945c0f92e0b31612b4a5be010a19730026418d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.V1_le_two_mul_V_div_nonvacuous"
+    },
+    {
+      "claim_id": "claim-095-frequently_V1_div_V_lt",
+      "informal_statement": "Under the preceding two-case square-divisor coverage, for every real $c > 2 / \\min(a_1, a_2)$, $V_1(X) / V(X) < c$ holds for arbitrarily large $X$.",
+      "lean_theorem": "CarmichaelChallenge.frequently_V1_div_V_lt",
+      "lean_statement_sha256": "9ab1c57f11f2b3ffaa7c37d00b44d8411a1813467d737c73259217234b3f42f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.frequently_V1_div_V_lt_nonvacuous"
+    },
+    {
+      "claim_id": "claim-096-liminf_V1_div_V_le_two_div_min",
+      "informal_statement": "Under the preceding two-case square-divisor coverage, $\\liminf_{X \\to \\infty} V_1(X) / V(X) \\le 2 / \\min(a_1, a_2)$.",
+      "lean_theorem": "CarmichaelChallenge.liminf_V1_div_V_le_two_div_min",
+      "lean_statement_sha256": "ceb67c6291dcd590a9d8992a615e627ff1317d8b5a7d4064895e066893c0ccb3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.liminf_V1_div_V_le_two_div_min_nonvacuous"
+    },
+    {
+      "claim_id": "claim-097-corollary_value_and_density_transfer",
+      "informal_statement": "**Value and Density Transfer Corollary:** If $S_1$ consists of forced Case I primes and $S_2$ consists of forced Case II primes satisfying $6 \\cdot 10^{2H} < 36 \\prod_{p\\in S_1} p^2$, $12 \\cdot 10^{2H} < 108 \\prod_{p\\in S_2} p^2$, $\\sum_{p\\in S_1} 1/p < 1/2$, and $\\sum_{p\\in S_2} 1/p < 1/2$, then every Carmichael counterexample $x$ satisfies $10^{2H} < \\varphi(x)$ and $\\liminf_{X \\to \\infty} V_1(X) / V(X) < 1 / 10^H$.",
+      "lean_theorem": "CarmichaelChallenge.corollary_value_and_density_transfer",
+      "lean_statement_sha256": "58e54a18a012f76e8927c8649c29176e140f1dd752b8d7848e19902670a84404",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.corollary_value_and_density_transfer_nonvacuous"
+    },
+    {
+      "claim_id": "claim-098-carmichael_liminf_density_lt_10_pow_neg_5057",
+      "informal_statement": "Unconditionally, $\\liminf_{X \\to \\infty} V_1(X) / V(X) < 1 / 10^{5{,}057}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_liminf_density_lt_10_pow_neg_5057",
+      "lean_statement_sha256": "f96bbac09ce27628656603b8192d9bfce031a1e314a1dc71c45287a9cb6ca2de",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-099-inv_le_ceilDiv_div",
+      "informal_statement": "For $M > 0$ and $p > 0$, $1 / p \\le \\operatorname{ceilDiv}(M, p) / M$ in $\\mathbb{R}$.",
+      "lean_theorem": "CarmichaelChallenge.inv_le_ceilDiv_div",
+      "lean_statement_sha256": "d950d71784f807998c3b07ed52037f4015c562474c994ebba6743966ab0bff1f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.inv_le_ceilDiv_div_nonvacuous"
+    },
+    {
+      "claim_id": "claim-100-sum_inv_le_ceilDiv_sum",
+      "informal_statement": "For $M > 0$ and a finite set $S$ of positive integers, $\\sum_{p \\in S} 1/p \\le (\\sum_{p \\in S} \\operatorname{ceilDiv}(M, p)) / M$.",
+      "lean_theorem": "CarmichaelChallenge.sum_inv_le_ceilDiv_sum",
+      "lean_statement_sha256": "32b57932479de27d88d923c2147f36ec5f0528ebda346237ae8addb817f182d9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.sum_inv_le_ceilDiv_sum_nonvacuous"
+    },
+    {
+      "claim_id": "claim-101-finset_ceilSum_eq_listCeilSum",
+      "informal_statement": "For any natural number $M$ and any duplicate-free list $ps$ of natural numbers, summing $\\operatorname{ceilDiv}(M, p)$ over the finite set of elements of $ps$ equals the list sum $\\operatorname{listCeilSum}(M, ps)$ (with $\\operatorname{ceilDiv}(M, 0) = 0$ under total natural-number division).",
+      "lean_theorem": "CarmichaelChallenge.finset_ceilSum_eq_listCeilSum",
+      "lean_statement_sha256": "8751db2530d9cd0bd7c7f11013531f92b26d962259d9186fbfd61b28ce82c967",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.finset_ceilSum_eq_listCeilSum_nonvacuous"
+    },
+    {
+      "claim_id": "claim-102-sum_inv_toFinset_lt_of_listCeilSum",
+      "informal_statement": "For $M > 0$, a duplicate-free list $ps$ of positive integers whose list ceiling sum is strictly below $C$, $\\sum_{p \\in ps} 1/p < C / M$.",
+      "lean_theorem": "CarmichaelChallenge.sum_inv_toFinset_lt_of_listCeilSum",
+      "lean_statement_sha256": "735ed1129c5a861d493f2c733413fb9cc093f0c7c511b4f5d22c24373845e2ef",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.sum_inv_toFinset_lt_of_listCeilSum_nonvacuous"
+    },
+    {
+      "claim_id": "claim-103-sum_inv_le_card_div_min",
+      "informal_statement": "For $L > 0$ and a finite set $B$ of natural numbers all at least $L$, $\\sum_{p \\in B} 1/p \\le |B| / L$.",
+      "lean_theorem": "CarmichaelChallenge.sum_inv_le_card_div_min",
+      "lean_statement_sha256": "5fc442a47937ad228bc6425bd98991202bb5300244066ab0205b0ad6758acdae",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.sum_inv_le_card_div_min_nonvacuous"
+    },
+    {
+      "claim_id": "claim-104-sum_powersetCard_prod_le_pow",
+      "informal_statement": "For a finite set $T$ and nonnegative $u$ on $T$, $\\sum_{K \\subseteq T,\\ |K| = j} \\prod_{s \\in K} u(s) \\le (\\sum_{s \\in T} u(s))^j$ for every $j \\in \\mathbb{N}$.",
+      "lean_theorem": "CarmichaelChallenge.sum_powersetCard_prod_le_pow",
+      "lean_statement_sha256": "ff52cc2820f980646c31c4f1a1279019a85852c9dca5a320c5ab48cbcc66255e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.sum_powersetCard_prod_le_pow_nonvacuous"
+    },
+    {
+      "claim_id": "claim-105-sum_Icc_pow_le_div_one_sub",
+      "informal_statement": "For $0 \\le t < 1$ and $r \\in \\mathbb{N}$, $\\sum_{j=1}^r t^j \\le t / (1 - t)$.",
+      "lean_theorem": "CarmichaelChallenge.sum_Icc_pow_le_div_one_sub",
+      "lean_statement_sha256": "55d6e1b9fe419cd602ba2f676955e9b63202db0ab72a2b9c517acb6cc5c3c678",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.atanhPoly_le_log_ratio_nonvacuous"
+    },
+    {
+      "claim_id": "claim-106-sum_inv_additional_primes_le",
+      "informal_statement": "If $T, C_{\\text{mult}}$ are finite sets of positive integers with $\\sum_{s\\in T} 1/s < 1$, and every $P \\in A$ has the form $c\\prod_{s\\in K} s + 1$ for some $c \\in C_{\\text{mult}}$ and $K \\subseteq T$ with $1 \\le |K| \\le r$, then $\\sum_{P \\in A} 1/P \\le (\\sum_{c \\in C_{\\text{mult}}} 1/c) \\cdot \\frac{\\sum_{s\\in T} 1/s}{1 - \\sum_{s\\in T} 1/s}$.",
+      "lean_theorem": "CarmichaelChallenge.sum_inv_additional_primes_le",
+      "lean_statement_sha256": "3f0ba322e48cd3d90996eb901a1059361b5302a9bb8acdae0cb0391d14b721b1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.sum_inv_additional_primes_le_nonvacuous"
+    },
+    {
+      "claim_id": "claim-107-reciprocal_sum_le_of_seed_decomposition",
+      "informal_statement": "**General Seed-Decomposition Reciprocal-Sum Bound:** If $S \\subseteq T \\cup B_{\\text{tail}} \\cup A$, $T$ and $C_{\\text{mult}}$ consist of positive integers, every $p \\in B_{\\text{tail}}$ satisfies $p \\ge L > 0$, every $P \\in A$ has the $r$-factor form $c\\prod_{s\\in K} s + 1$, and $\\sum_{s\\in T} 1/s \\le t_{\\text{hi}} < 1$, then $\\sum_{p\\in S} 1/p \\le t_{\\text{hi}} + |B_{\\text{tail}}| / L + (\\sum_{c\\in C_{\\text{mult}}} 1/c) \\cdot t_{\\text{hi}} / (1 - t_{\\text{hi}})$.",
+      "lean_theorem": "CarmichaelChallenge.reciprocal_sum_le_of_seed_decomposition",
+      "lean_statement_sha256": "484f28f407cf2ab19b3a31fac7693aac1e2d323aa645aca867e47249804cce85",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.reciprocal_sum_le_of_seed_decomposition_nonvacuous"
+    },
+    {
+      "claim_id": "claim-108-reciprocal_sum_lt_half_of_seed_batch",
+      "informal_statement": "**Seed-Batch Reciprocal-Sum $< 1/2$ Criterion:** Under the seed decomposition with $p \\ge 10^8$ on $B_{\\text{tail}}$, $|B_{\\text{tail}}| \\le 10^6$, $C_{\\text{mult}} \\in \\{\\{6, 12\\}, \\{6, 18\\}\\}$, and $\\sum_{s\\in T} 1/s \\le 1/3$, one has $\\sum_{p\\in S} 1/p < 1/2$.",
+      "lean_theorem": "CarmichaelChallenge.reciprocal_sum_lt_half_of_seed_batch",
+      "lean_statement_sha256": "34862886ac5689c6f4476d9ac3193f1df0114282f896b76080a35ccc894ce302",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.reciprocal_sum_lt_half_of_seed_batch_nonvacuous"
+    },
+    {
+      "claim_id": "claim-109-atanhPoly_le_log_ratio",
+      "informal_statement": "For $0 \\le x < 1$ and $N \\in \\mathbb{N}$, $P_N(x) \\le \\log((1 + x)/(1 - x))$.",
+      "lean_theorem": "CarmichaelChallenge.atanhPoly_le_log_ratio",
+      "lean_statement_sha256": "fa0edea267c9ea54238e87ce8912b0e3fa83a809fd6049bfef2be137b164c4a5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.atanhPoly_le_log_ratio_nonvacuous"
+    },
+    {
+      "claim_id": "claim-110-log_ratio_le_atanhPoly_add",
+      "informal_statement": "For $0 \\le x < 1$ and $N \\in \\mathbb{N}$, $\\log((1 + x)/(1 - x)) \\le P_N(x) + 2 x^{2N+1} / ((2N + 1)(1 - x^2))$.",
+      "lean_theorem": "CarmichaelChallenge.log_ratio_le_atanhPoly_add",
+      "lean_statement_sha256": "ad8ea037df8ea3a85ca1b0d7eb73cff46139af46bfeb6a729d2103ee6c7e913b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.atanhPoly_le_log_ratio_nonvacuous"
+    },
+    {
+      "claim_id": "claim-111-six_mul_ten_pow_lt_two_pow_of_margin",
+      "informal_statement": "If $u > 0$, $10^u < 2^v$, and $(6D + 5)v \\le 6Bu$, then $6 \\cdot 10^D < 2^B$.",
+      "lean_theorem": "CarmichaelChallenge.six_mul_ten_pow_lt_two_pow_of_margin",
+      "lean_statement_sha256": "8b340bce1f89c954aa3ef42c08a2274f2113fed694fcde3e865c72751b9f223d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.six_mul_ten_pow_lt_two_pow_of_margin_nonvacuous"
+    },
+    {
+      "claim_id": "claim-112-twelve_mul_ten_pow_lt_two_pow_of_margin",
+      "informal_statement": "If $u > 0$, $10^u < 2^v$, and $(10D + 11)v \\le 10Bu$, then $12 \\cdot 10^D < 2^B$.",
+      "lean_theorem": "CarmichaelChallenge.twelve_mul_ten_pow_lt_two_pow_of_margin",
+      "lean_statement_sha256": "5bc6baa8939453a9989a5df3821c5edac0bff1595013ac45b89e0306610818c8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "CarmichaelSanity.twelve_mul_ten_pow_lt_two_pow_of_margin_nonvacuous"
+    },
+    {
+      "claim_id": "claim-113-carmichael_case1_totient_gt_10_pow_10240",
+      "informal_statement": "Every Case I Carmichael counterexample ($27 \\nmid x$) satisfies $\\varphi(x) > 10^{10{,}240}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case1_totient_gt_10_pow_10240",
+      "lean_statement_sha256": "0c2938881ee2bd68574e528b52a697d39240f703b650089c7c0ec94771520cc8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case1_totient_gt_10_pow_10240_cond"
+    },
+    {
+      "claim_id": "claim-114-carmichael_case2_totient_gt_10_pow_10118",
+      "informal_statement": "Every Case II Carmichael counterexample ($27 \\mid x$) satisfies $\\varphi(x) > 10^{10{,}118}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_case2_totient_gt_10_pow_10118",
+      "lean_statement_sha256": "c82c330341036613ba20d86bcc6ea24e09cc477a545040d134dcf8223531d598",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+      "conditional_witness": "CarmichaelSanity.carmichael_case2_totient_gt_10_pow_10118_cond"
+    },
+    {
+      "claim_id": "claim-115-carmichael_in_kernel_value_and_density_10118",
+      "informal_statement": "**Unconditional Lean 4 Value and Density Bound (Corollary 2):** Every Carmichael counterexample $x$ satisfies $\\varphi(x) > 10^{10{,}118}$, and $\\liminf_{X \\to \\infty} V_1(X) / V(X) < 1 / 10^{5{,}059}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_in_kernel_value_and_density_10118",
+      "lean_statement_sha256": "c63092ab49faa5587081667616ee3386ef5b261946a138d7ccabdff084b119c1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-116-carmichael_totient_gt_10_pow_10118",
+      "informal_statement": "Every Carmichael counterexample $x$ satisfies $\\varphi(x) > 10^{10{,}118}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_totient_gt_10_pow_10118",
+      "lean_statement_sha256": "58c64ba29c0fd900bf0124d517d9203b43671553e52a029519d89fe7873fa623",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_totient_gt_10_pow_10118_cond"
+    },
+    {
+      "claim_id": "claim-117-carmichael_totient_gt_10_pow_10117",
+      "informal_statement": "Every Carmichael counterexample $x$ satisfies $\\varphi(x) > 10^{10{,}117}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_totient_gt_10_pow_10117",
+      "lean_statement_sha256": "2d86547c34f307bdc11700c67b50ea54e6dbd5495f0c5d50e88ee76c0a8c662d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_totient_gt_10_pow_10117_cond"
+    },
+    {
+      "claim_id": "claim-118-carmichael_liminf_density_lt_10_pow_neg_5059",
+      "informal_statement": "Unconditionally, $\\liminf_{X \\to \\infty} V_1(X) / V(X) < 1 / 10^{5{,}059}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_liminf_density_lt_10_pow_neg_5059",
+      "lean_statement_sha256": "eec3f433ff9f53dea627f1be1b20810d12be8e20a258ade75aa42d98627974c8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-119-carmichael_counterexample_gt_10_pow_10119",
+      "informal_statement": "**Unconditional Lean 4 Kernel Bound (Theorem 1):** Every Carmichael counterexample $x$ satisfies $x > 10^{10{,}119}$.",
+      "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10119",
+      "lean_statement_sha256": "7962af62abc1f433867f57e14931d298f0731cc9db0524bc1020a966614662a9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+      "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10119_cond"
+    },
+    {
+      "claim_id": "claim-120-k10RungCertificate_60",
+      "informal_statement": "A valid $k = 10$ rung certificate exists at threshold $K = 60$, providing a closing descent tree for every admissible valuation-pair root $(a, b)$ with $a \\ge 2$, $b \\ge 2$, and $2^{a+1} 5^{b-1} < 10^{60}$.",
+      "lean_theorem": "CarmichaelChallenge.k10RungCertificate_60",
+      "lean_statement_sha256": "8057d9406c6ff7501b16cf11498cb53f1c1368be2f12ceb4191f710a538c5b41",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "claim-121-k10_divisible_totient_ge_10_pow_60",
+      "informal_statement": "**Unconditional Pure-Kernel $k = 10$ Bound to $10^{60}$ (Theorem 10):** Every $10$-divisible totient witness $m$ satisfies $m \\ge 10^{60}$.",
+      "lean_theorem": "CarmichaelChallenge.k10_divisible_totient_ge_10_pow_60",
+      "lean_statement_sha256": "e0c7008a2eaa5b7a0c4be9694dd91bd2421d04e2d75d33f04b006cfa63ebd022",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "",
+      "nonvacuity_class": "conditional-on-open-problem",
+      "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+      "conditional_witness": "CarmichaelSanity.k10_divisible_totient_ge_10_pow_60_cond"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "CarmichaelChallenge.Case1Certificate.digits",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The Case I record carries hq10 : 0 < q10. The numerator is the full scaled sum of base and chunk exponents. Natural division takes the decimal-exponent floor."
+    },
+    {
+      "declaration": "CarmichaelChallenge.Case2Certificate.digits",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The Case II record requires q10 > 0 even when chunks is empty. Dividing the scaled bit sum rounds the exponent down."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "At a closed leaf exp(p) ≥ 1 is explicit. For a state realized by x, its matching constraint implies p is prime. Even syntactically p=0 or 1 makes the factor p−1 zero and cannot satisfy the leaf’s positive 10^K threshold. Each single-prime rule requires Nat.Prime P before using P−1. In a set rule every P in S is explicitly prime, so each P−1 is positive. Empty S contributes the product one."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.closed",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "At a closed leaf exp(p) ≥ 1 is explicit. For a state realized by x, its matching constraint implies p is prime. Even syntactically p=0 or 1 makes the factor p−1 zero and cannot satisfy the leaf’s positive 10^K threshold. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.forceFive",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 5. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.forceFive",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Each single-prime rule requires Nat.Prime P before using P−1. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.forceTwo",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 2. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.forceTwo",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Each single-prime rule requires Nat.Prime P before using P−1. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.lemmaCFive",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 5. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.lemmaCFive",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "In a set rule every P in S is explicitly prime, so each P−1 is positive. Empty S contributes the product one. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.lemmaCTwo",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 2. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.lemmaCTwo",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "In a set rule every P in S is explicitly prime, so each P−1 is positive. Empty S contributes the product one. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.rec",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.below.rec",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "At a closed leaf exp(p) ≥ 1 is explicit. For a state realized by x, its matching constraint implies p is prime. Even syntactically p=0 or 1 makes the factor p−1 zero and cannot satisfy the leaf’s positive 10^K threshold. Each single-prime rule requires Nat.Prime P before using P−1. In a set rule every P in S is explicitly prime, so each P−1 is positive. Empty S contributes the product one. This generated below declaration repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.closed",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "At a closed leaf exp(p) ≥ 1 is explicit. For a state realized by x, its matching constraint implies p is prime. Even syntactically p=0 or 1 makes the factor p−1 zero and cannot satisfy the leaf’s positive 10^K threshold."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.forceFive",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 5."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.forceFive",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Each single-prime rule requires Nat.Prime P before using P−1."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.forceTwo",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 2."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.forceTwo",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Each single-prime rule requires Nat.Prime P before using P−1."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.lemmaCFive",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 5."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.lemmaCFive",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "In a set rule every P in S is explicitly prime, so each P−1 is positive. Empty S contributes the product one."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.lemmaCTwo",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. The selected set contains 2."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.lemmaCTwo",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "In a set rule every P in S is explicitly prime, so each P−1 is positive. Empty S contributes the product one."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.rec",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Under the universally tested positive preimage x satisfying st, each selected exact constraint gives a prime q and q^exp(q) ∣ x. Distinct prime powers combine to d ∣ x with d>0. Thus w=x/d is positive and rad(w) is a positive divisor of w, making both quotients exact. This generated recursor repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.K10DescentTree.rec",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "At a closed leaf exp(p) ≥ 1 is explicit. For a state realized by x, its matching constraint implies p is prime. Even syntactically p=0 or 1 makes the factor p−1 zero and cannot satisfy the leaf’s positive 10^K threshold. Each single-prime rule requires Nat.Prime P before using P−1. In a set rule every P in S is explicitly prime, so each P−1 is positive. Empty S contributes the product one. This generated recursor repeats the constructor premises."
+    },
+    {
+      "declaration": "CarmichaelChallenge.NoPomeranceNumber",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Only prime p enter the implication involving p−1. They are at least two, so their predecessor is an ordinary positive integer."
+    },
+    {
+      "declaration": "CarmichaelChallenge.PomeranceConjectureFails",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The set hypothesis gives q ≥ 2 for each product factor. The outside witness is prime as well, so its p−1 is positive. Outer negation preserves those guards."
+    },
+    {
+      "declaration": "CarmichaelChallenge.V1_le_two_mul_V_div",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Both candidate bases are at least two, hence so is their minimum. X/min is a counting cutoff and must use floor even when the minimum does not divide X."
+    },
+    {
+      "declaration": "CarmichaelChallenge.atanhPoly",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The k-th real denominator is 2k+1 for natural k and is at least one. N=0 gives an empty sum."
+    },
+    {
+      "declaration": "CarmichaelChallenge.atanhPoly_le_log_ratio",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The real denominator 1−x is positive for x<1. The numerator 1+x is at least one on the stated domain."
+    },
+    {
+      "declaration": "CarmichaelChallenge.atanhPoly_le_log_ratio",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "For 0 ≤ x < 1, 1+x ≥ 1−x > 0 gives a log argument at least one. At x=0 it is exactly one."
+    },
+    {
+      "declaration": "CarmichaelChallenge.atanhPoly_le_log_ratio",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The subtraction in 1−x has real type. The upper endpoint is excluded, so it yields a positive denominator throughout."
+    },
+    {
+      "declaration": "CarmichaelChallenge.carmichael_in_kernel_value_and_density_10118",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "10^5059 is positive in the reals. The density ratio has V(X) ≥ 1 for X ≥ 1 because φ(1)=1. The atTop liminf discards X=0."
+    },
+    {
+      "declaration": "CarmichaelChallenge.carmichael_liminf_density_lt_10_pow_neg_5057",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The count V is positive from X=1 onward. The single totalized ratio at X=0 cannot change the liminf, and 10^5057 is positive."
+    },
+    {
+      "declaration": "CarmichaelChallenge.carmichael_liminf_density_lt_10_pow_neg_5059",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The liminf depends only on the tail X ≥ 1 where 1 is counted by V. Its comparison denominator is the strictly positive real power 10^5059."
+    },
+    {
+      "declaration": "CarmichaelChallenge.ceilDiv",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The ledger explicitly defines the zero-denominator result as 0. For p>0 the natural quotient (M+p−1)/p computes the ceiling of M/p, including at M=0."
+    },
+    {
+      "declaration": "CarmichaelChallenge.ceilDiv",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "For p>0, M+p is at least one. The sole underflow is M=p=0, where the ledger already prescribes output zero."
+    },
+    {
+      "declaration": "CarmichaelChallenge.coprime_div_of_exactPowDvd",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Prime p implies p^a > 0 even at a=0. ExactPowDvd supplies p^a ∣ x, so the quotient used for coprimality is exact."
+    },
+    {
+      "declaration": "CarmichaelChallenge.corollary_value_and_density_transfer",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Inductively forced members are prime by their constructors, so the finite reciprocals have positive bases. The density denominator is positive for X ≥ 1, and 10^H > 0 even for H=0. Both reciprocal cutoffs use real halves."
+    },
+    {
+      "declaration": "CarmichaelChallenge.digit_bound_of_bit_sum",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "hq10 makes the floor division well-defined with positive denominator. Divisibility by q10 is unnecessary since the claimed exponent is the floor."
+    },
+    {
+      "declaration": "CarmichaelChallenge.digit_bound_strict_of_bit_sum",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The floor denominator is strictly positive by hq10. hDpos separately excludes floor zero before asserting strictness of the power bound."
+    },
+    {
+      "declaration": "CarmichaelChallenge.erdos_mul_prime_counterexample_iff",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The multiplier P is prime, hence P−1 is at least one in the target fiber value."
+    },
+    {
+      "declaration": "CarmichaelChallenge.ford_lemma_7_2",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Singleton x is positive and d ∣ x, so d and w=x/d are positive. rad(w) is positive and divides w. Both quotients are exact, with coprimality stated for d and w."
+    },
+    {
+      "declaration": "CarmichaelChallenge.ford_lemma_7_4_7_5",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "a ≥ 2 rules out zero. Counting natural values ≤ X/a is precisely counting through the integer floor, with no assumption a ∣ X."
+    },
+    {
+      "declaration": "CarmichaelChallenge.ford_product_split_counterexample",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The unitary divisor d divides positive x. Its complement w is positive and its radical divides it. Both natural divisions in the premise therefore give exact integers."
+    },
+    {
+      "declaration": "CarmichaelChallenge.ford_product_split_counterexample",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Every factor P−1 is indexed by P ∈ S, where hS_prime gives P prime and hence at least two."
+    },
+    {
+      "declaration": "CarmichaelChallenge.frequently_V1_div_V_lt",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The positive minimum of the two bases is at least two. On every tail starting at 1 the denominator V(X) counts at least the value 1. Frequently atTop ignores the isolated X=0 quotient."
+    },
+    {
+      "declaration": "CarmichaelChallenge.inv_le_ceilDiv_div",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "hM and hp guard both real denominators and the internal positive natural divisor p. The natural ceiling is cast to real before division by M."
+    },
+    {
+      "declaration": "CarmichaelChallenge.isK10Root",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The conjunction defining an admissible root requires b ≥ 2, so b−1 ≥ 1. A smaller b already fails the root test."
+    },
+    {
+      "declaration": "CarmichaelChallenge.liminf_V1_div_V_le_two_div_min",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The real minimum denominator is at least two. V(X)>0 whenever X≥1, which suffices for the atTop liminf of the real ratio."
+    },
+    {
+      "declaration": "CarmichaelChallenge.log_ratio_le_atanhPoly_add",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Both 1−x and 1−x² are positive for 0 ≤ x < 1. The other factor 2N+1 is a positive natural cast to real. Thus both displayed divisions have positive denominators."
+    },
+    {
+      "declaration": "CarmichaelChallenge.log_ratio_le_atanhPoly_add",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Since 1+x ≥ 1−x > 0, the log argument is at least 1. Its value at the allowed endpoint x=0 is log 1."
+    },
+    {
+      "declaration": "CarmichaelChallenge.log_ratio_le_atanhPoly_add",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The differences 1−x and 1−x² are real, with x,x² < 1. The natural expression 2N+1 uses only addition and multiplication."
+    },
+    {
+      "declaration": "CarmichaelChallenge.pomerance_conjecture_excludes_pomerance_numbers",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Each q in S is prime, the new p is prime, and only primes are tested in the condition on x. All three uses of a prime predecessor are therefore positive."
+    },
+    {
+      "declaration": "CarmichaelChallenge.pomerance_sufficient_condition",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Only primes p are tested against φ(x). This makes p−1 ≥ 1 even for the smallest prime p=2."
+    },
+    {
+      "declaration": "CarmichaelChallenge.prime_dvd_of_ford_7_2",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The hypothesis d ∣ x with singleton x>0 ensures d>0 and w=x/d is a positive exact quotient. rad(w)>0 divides w, so w/rad(w) is exact too."
+    },
+    {
+      "declaration": "CarmichaelChallenge.prime_dvd_totient_iff",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The q in q−1 comes from n.primeFactors, so q is prime and at least two. This holds independently of the alternative p² ∣ n."
+    },
+    {
+      "declaration": "CarmichaelChallenge.prime_of_lucas_witnesses",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Each q tested is a prime divisor of p−1. Its denominator is positive and (p−1)/q is exact, which gives the reduced Lucas exponent."
+    },
+    {
+      "declaration": "CarmichaelChallenge.prime_of_lucas_witnesses",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "justification": "The modulus is the unproved candidate p, guarded by 2 ≤ p. Consequently the residue 1 used in both modular tests is canonical."
+    },
+    {
+      "declaration": "CarmichaelChallenge.prime_of_lucas_witnesses",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The candidate need not already be prime. hp : 2 ≤ p suffices to make p−1 an exact positive predecessor in both exponents."
+    },
+    {
+      "declaration": "CarmichaelChallenge.prime_sq_dvd_of_ford_7_2",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "For positive singleton x, d ∣ x gives a positive exact complement w. Its positive radical divides w. This uses no extra coprimality hypothesis in this square step."
+    },
+    {
+      "declaration": "CarmichaelChallenge.prime_sq_dvd_of_pred_primes_dvd",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "hP gives primality of the divisor P of x. Thus P−1 is positive before the universal test over its prime factors."
+    },
+    {
+      "declaration": "CarmichaelChallenge.reciprocal_sum_le_of_seed_decomposition",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "T and Cmult have positive members, tail members are ≥ L > 0, and the representation P=c·product+1 makes members of A positive. Coverage guards S. The denominator 1−t_hi is positive by its strict upper bound."
+    },
+    {
+      "declaration": "CarmichaelChallenge.reciprocal_sum_le_of_seed_decomposition",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "t_hi is real, so 1−t_hi is real subtraction. The hypothesis t_hi<1 makes it strictly positive."
+    },
+    {
+      "declaration": "CarmichaelChallenge.reciprocal_sum_lt_half_of_seed_batch",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "T is positive, the tail starts at 10⁸, the two possible multiplier sets are positive, and generated elements have the form c·product+1. Coverage therefore guards the sum over S. The cutoffs use denominators 3 and 2 in the reals."
+    },
+    {
+      "declaration": "CarmichaelChallenge.sum_Icc_pow_le_div_one_sub",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "t < 1 gives the positive real denominator 1−t. When r=0 the interval contributes no terms."
+    },
+    {
+      "declaration": "CarmichaelChallenge.sum_Icc_pow_le_div_one_sub",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The operands of 1−t are real and the result is positive. The natural index range Icc 1 r uses no subtracted endpoint."
+    },
+    {
+      "declaration": "CarmichaelChallenge.sum_inv_additional_primes_le",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Seed and multiplier elements are positive. Every P in A is at least one by its product-plus-one representation. The strict seed-sum hypothesis gives 1−Σ(1/s)>0 in the reals."
+    },
+    {
+      "declaration": "CarmichaelChallenge.sum_inv_le_card_div_min",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "hL gives L>0 and every indexed p is ≥ L. Thus the real cardinality quotient and each individual reciprocal have positive denominators."
+    },
+    {
+      "declaration": "CarmichaelChallenge.sum_inv_le_ceilDiv_sum",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Every p in the finite set is positive and M>0. This guards the reciprocals, the natural ceilings, and finally the entire cast sum divided by real M."
+    },
+    {
+      "declaration": "CarmichaelChallenge.sum_inv_toFinset_lt_of_listCeilSum",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Every member of ps.toFinset occurs in ps and inherits hpos. Real division by M is guarded separately by hM. Nodup makes the comparison with the list sum multiplicity-correct."
+    },
+    {
+      "declaration": "CarmichaelChallenge.totient_div_of_dvd_div_rad",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Positive w has positive radical dividing w, so w/rad(w) is a positive integer. A divisor e of it is positive and divides w, making w/e exact as well."
+    },
+    {
+      "declaration": "CarmichaelChallenge.totient_factorization_eq",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The natural difference νₚ(n)−1 deliberately truncates when p is absent. The ledger explicitly uses max(νₚ(n)−1,0). Every q remaining in the sum is prime, so q−1 is positive."
+    },
+    {
+      "declaration": "CarmichaelChallenge.totient_forcedDivisor_eq_real",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "All p in S are primes ≥ 5. The factors 1/p and 1/3 are real fractions with positive denominators, applied after the totient has been cast."
+    },
+    {
+      "declaration": "CarmichaelChallenge.totient_forcedDivisor_eq_real",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The factor 1−1/p is an expression in real numbers. It is positive since p ≥ 5, and involves no natural subtraction."
+    },
+    {
+      "declaration": "CarmichaelChallenge.totient_pow_mul_eq",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The explicit hypothesis 1 ≤ t prevents truncation in t−1. At t=1 the intended remaining power is a^0."
+    },
+    {
+      "declaration": "CarmichaelChallenge.totient_prod_primes",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Each P in the product is prime and hence at least two. For an empty set the product has no predecessors to evaluate."
+    },
+    {
+      "declaration": "CarmichaelChallenge.totient_value_gt_of_forced_primes",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Every reciprocal in the finite sum has a prime denominator p ≥ 5. The strict comparison uses the real constant 1/2."
+    },
+    {
+      "declaration": "CarmichaelChallenge.unitary_of_exactPowDvd_finset",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Every prime power in the product is positive and divides x. Distinct prime bases make the powers pairwise coprime, so the whole product divides x. The empty product is 1, including when x=0."
+    }
+  ]
+}

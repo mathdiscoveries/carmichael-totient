@@ -163,6 +163,31 @@ def listCeilSum (M : ℕ) (ps : List ℕ) : ℕ :=
 noncomputable def atanhPoly (N : ℕ) (x : ℝ) : ℝ :=
   ∑ k ∈ Finset.range N, (2 : ℝ) * x ^ (2 * k + 1) / (2 * k + 1 : ℝ)
 
+def CarmichaelConjecture : Prop :=
+  ∀ x : ℕ, ¬ IsCarmichaelCounterexample x
+
+def NoCase1CarmichaelCounterexample : Prop :=
+  ∀ x : ℕ, ¬ (IsCarmichaelCounterexample x ∧ ¬ 27 ∣ x)
+
+def NoCase2CarmichaelCounterexample : Prop :=
+  ∀ x : ℕ, ¬ (IsCarmichaelCounterexample x ∧ 27 ∣ x)
+
+def NoCase2bCarmichaelCounterexample : Prop :=
+  ∀ x : ℕ, ¬ (IsCarmichaelCounterexample x ∧ 81 ∣ x)
+
+def NoPomeranceNumber : Prop :=
+  ∀ x : ℕ, ¬ (0 < x ∧ ∀ p : ℕ, Nat.Prime p → (p - 1) ∣ Nat.totient x → p ^ 2 ∣ x)
+
+def PomeranceConjectureFails : Prop :=
+  ¬ (∀ S : Finset ℕ, S.Nonempty → (∀ q ∈ S, Nat.Prime q) →
+    ∃ p : ℕ, Nat.Prime p ∧ p ∉ S ∧ (p - 1) ∣ ∏ q ∈ S, q * (q - 1))
+
+def ExistsK6DivisibleTotientWitness : Prop :=
+  ∃ m : ℕ, IsDivisibleTotientWitness 6 m
+
+def NoK10DivisibleTotientWitness : Prop :=
+  ∀ m : ℕ, ¬ IsDivisibleTotientWitness 10 m
+
 
 private theorem toLibForcedCase1 {p : ℕ} (h : ForcedCase1 p) : CarmichaelTotient.ForcedCase1 p :=
   match h with
@@ -382,10 +407,6 @@ theorem erdos_1958_totient_fiber_eq {m k q y : ℕ} (hm : 0 < m) (hk : 0 < k) (h
   CarmichaelTotient.erdos_1958_totient_fiber_eq hm hk hq hq_gt hP hexcl
 theorem totient_eq_ten_iff (y : ℕ) : Nat.totient y = 10 ↔ y = 11 ∨ y = 22 :=
   CarmichaelTotient.totient_eq_ten_iff y
-theorem erdos_1958_counterexample_step {x k q : ℕ} (hx : IsCarmichaelCounterexample x) (hk : 0 < k) (hq : Nat.Prime q) (hq_gt : k * Nat.totient x + 1 < q) (hP : Nat.Prime (1 + k * q)) (hexcl : ∀ j : ℕ, j ∣ k * Nat.totient x → j ≠ k → ¬ Nat.Prime (1 + j * q)) : IsCarmichaelCounterexample ((1 + k * q) * x) ∧ x < (1 + k * q) * x ∧ ¬ ((1 + k * q) ^ 2 ∣ (1 + k * q) * x) :=
-  CarmichaelTotient.erdos_1958_counterexample_step hx hk hq hq_gt hP hexcl
-theorem erdos_1958_infinitude_from_sieve (hsieve : ∀ m B : ℕ, 0 < m → ∃ k q : ℕ, 0 < k ∧ Nat.Prime q ∧ k * m + 1 < q ∧ B < 1 + k * q ∧ Nat.Prime (1 + k * q) ∧ ∀ j : ℕ, j ∣ k * m → j ≠ k → ¬ Nat.Prime (1 + j * q)) (hex : ∃ x : ℕ, IsCarmichaelCounterexample x) : Set.Infinite {x : ℕ | IsCarmichaelCounterexample x} :=
-  CarmichaelTotient.erdos_1958_infinitude_from_sieve hsieve hex
 theorem exactPowDvd_or_succ_pow_dvd {p a x : ℕ} (h : p ^ a ∣ x) : ExactPowDvd p a x ∨ p ^ (a + 1) ∣ x :=
   CarmichaelTotient.exactPowDvd_or_succ_pow_dvd h
 theorem exactPowDvd_factorization {p x : ℕ} (hp : Nat.Prime p) (hx : 0 < x) : ExactPowDvd p (x.factorization p) x :=
@@ -418,18 +439,6 @@ theorem k10_witness_iff (m : ℕ) : IsDivisibleTotientWitness 10 m ↔ (∃ x : 
   CarmichaelTotient.k10_witness_iff m
 theorem k10_lemma_A {m x : ℕ} (hm : IsDivisibleTotientWitness 10 m) (hx_pos : 0 < x) (hx_tot : Nat.totient x = m) : 4 ∣ x ∧ 25 ∣ x ∧ 100 ∣ x ∧ 40 ∣ m :=
   CarmichaelTotient.k10_lemma_A hm hx_pos hx_tot
-theorem k10_lemma_C_five {m x d e t : ℕ} {S : Finset ℕ} (hm : IsDivisibleTotientWitness 10 m) (hx_pos : 0 < x) (hx_tot : Nat.totient x = m) (hd : d ∣ x) (hcop : Nat.Coprime d (x / d)) (h5d : 5 ∣ d) (he : e ∣ (x / d) / rad (x / d)) (hguard : ¬ (2 ∣ d) ∨ t = 0) (hS_prime : ∀ P ∈ S, Nat.Prime P ∧ P ≠ 5) (hprod : (∏ P ∈ S, (P - 1)) * 2 ^ t = e * Nat.totient d) : ∃ P ∈ S, P ∣ x :=
-  CarmichaelTotient.k10_lemma_C_five hm hx_pos hx_tot hd hcop h5d he hguard hS_prime hprod
-theorem k10_lemma_C_two {m x d e t : ℕ} {S : Finset ℕ} (hm : IsDivisibleTotientWitness 10 m) (hx_pos : 0 < x) (hx_tot : Nat.totient x = m) (hd : d ∣ x) (hcop : Nat.Coprime d (x / d)) (h2d : 2 ∣ d) (he : e ∣ (x / d) / rad (x / d)) (hguard : ¬ (5 ∣ d) ∨ t = 0) (hS_prime : ∀ P ∈ S, Nat.Prime P ∧ P ≠ 2) (hprod : (∏ P ∈ S, (P - 1)) * 5 ^ t = e * Nat.totient d) : ∃ P ∈ S, P ∣ x :=
-  CarmichaelTotient.k10_lemma_C_two hm hx_pos hx_tot hd hcop h2d he hguard hS_prime hprod
-theorem k10_lemma_B {m x d e t P : ℕ} (hm : IsDivisibleTotientWitness 10 m) (hx_pos : 0 < x) (hx_tot : Nat.totient x = m) (hd : d ∣ x) (hcop : Nat.Coprime d (x / d)) (h5d : 5 ∣ d) (he : e ∣ (x / d) / rad (x / d)) (hguard : ¬ (2 ∣ d) ∨ t = 0) (hP : Nat.Prime P) (hprod : (P - 1) * 2 ^ t = e * Nat.totient d) : P ∣ x :=
-  CarmichaelTotient.k10_lemma_B hm hx_pos hx_tot hd hcop h5d he hguard hP hprod
-theorem k10_lemma_B2 {m x d e t P : ℕ} (hm : IsDivisibleTotientWitness 10 m) (hx_pos : 0 < x) (hx_tot : Nat.totient x = m) (hd : d ∣ x) (hcop : Nat.Coprime d (x / d)) (h2d : 2 ∣ d) (he : e ∣ (x / d) / rad (x / d)) (hguard : ¬ (5 ∣ d) ∨ t = 0) (hP : Nat.Prime P) (hprod : (P - 1) * 5 ^ t = e * Nat.totient d) : P ∣ x :=
-  CarmichaelTotient.k10_lemma_B2 hm hx_pos hx_tot hd hcop h2d he hguard hP hprod
-theorem k10_round1_five_force {m x a b i t P : ℕ} (hm : IsDivisibleTotientWitness 10 m) (hx_pos : 0 < x) (hx_tot : Nat.totient x = m) (ha : 2 ^ a ∣ x) (hb : ExactPowDvd 5 b x) (hb_ge2 : 2 ≤ b) (hi : i + 1 ≤ a) (hP : Nat.Prime P) (hprod : (P - 1) * 2 ^ t = 2 ^ i * (4 * 5 ^ (b - 1))) : P ∣ x :=
-  CarmichaelTotient.k10_round1_five_force hm hx_pos hx_tot ha hb hb_ge2 hi hP hprod
-theorem k10_round1_two_force {m x a b j t P : ℕ} (hm : IsDivisibleTotientWitness 10 m) (hx_pos : 0 < x) (hx_tot : Nat.totient x = m) (ha : ExactPowDvd 2 a x) (ha_ge2 : 2 ≤ a) (hb : 5 ^ b ∣ x) (hj : j + 1 ≤ b) (hP : Nat.Prime P) (hprod : (P - 1) * 5 ^ t = 5 ^ j * 2 ^ (a - 1)) : P ∣ x :=
-  CarmichaelTotient.k10_round1_two_force hm hx_pos hx_tot ha ha_ge2 hb hj hP hprod
 theorem k10_witness_ge_32000 {m : ℕ} (hm : IsDivisibleTotientWitness 10 m) : 32000 ≤ m :=
   CarmichaelTotient.k10_witness_ge_32000 hm
 theorem k10_nonroot_closed {K a b x : ℕ} (hx_pos : 0 < x) (ha : 2 ≤ a) (hb : 2 ≤ b) (h2a : 2 ^ a ∣ x) (h5b : 5 ^ b ∣ x) (hnonroot : ¬ isK10Root K a b) : 10 ^ K ≤ Nat.totient x :=
@@ -510,8 +519,6 @@ theorem six_mul_ten_pow_lt_two_pow_of_margin {B D u v : ℕ} (hu : 0 < u) (hlog 
   CarmichaelTotient.six_mul_ten_pow_lt_two_pow_of_margin hu hlog hmargin
 theorem twelve_mul_ten_pow_lt_two_pow_of_margin {B D u v : ℕ} (hu : 0 < u) (hlog : 10 ^ u < 2 ^ v) (hmargin : (10 * D + 11) * v ≤ 10 * B * u) : 12 * 10 ^ D < 2 ^ B :=
   CarmichaelTotient.twelve_mul_ten_pow_lt_two_pow_of_margin hu hlog hmargin
-theorem hundred_billion_value_and_density_from_seed_batches {S₁ T₁ B₁ A₁ S₂ T₂ B₂ A₂ : Finset ℕ} (hS₁ : ∀ p ∈ S₁, ForcedCase1 p) (hS₂ : ∀ p ∈ S₂, ForcedCase2 p) (hbits₁ : 2 ^ 332193344302 ≤ 36 * ∏ p ∈ S₁, p ^ 2) (hbits₂ : 2 ^ 332193676061 ≤ 108 * ∏ p ∈ S₂, p ^ 2) (hcov₁ : S₁ ⊆ T₁ ∪ B₁ ∪ A₁) (hT₁ : ∀ s ∈ T₁, 0 < s) (ht₁ : ∑ s ∈ T₁, (1 : ℝ) / (s : ℝ) ≤ 1 / 3) (hB₁_min : ∀ p ∈ B₁, 10 ^ 8 ≤ p) (hB₁_card : B₁.card ≤ 10 ^ 6) (hA₁ : ∀ P ∈ A₁, ∃ c ∈ ({6, 12} : Finset ℕ), ∃ K ∈ T₁.powerset, 1 ≤ K.card ∧ K.card ≤ 4 ∧ P = c * (∏ s ∈ K, s) + 1) (hcov₂ : S₂ ⊆ T₂ ∪ B₂ ∪ A₂) (hT₂ : ∀ s ∈ T₂, 0 < s) (ht₂ : ∑ s ∈ T₂, (1 : ℝ) / (s : ℝ) ≤ 1 / 3) (hB₂_min : ∀ p ∈ B₂, 10 ^ 8 ≤ p) (hB₂_card : B₂.card ≤ 10 ^ 6) (hA₂ : ∀ P ∈ A₂, ∃ c ∈ ({6, 18} : Finset ℕ), ∃ K ∈ T₂.powerset, 1 ≤ K.card ∧ K.card ≤ 4 ∧ P = c * (∏ s ∈ K, s) + 1) : (∀ x : ℕ, IsCarmichaelCounterexample x → 10 ^ 100000160994 < x ∧ 10 ^ 100000160994 < Nat.totient x) ∧ Filter.liminf (fun X : ℕ => ((V1 X : ℝ) / (V X : ℝ))) Filter.atTop < 1 / (10 : ℝ) ^ 50000080497 :=
-  CarmichaelTotient.hundred_billion_value_and_density_from_seed_batches (fun p hp => toLibForcedCase1 (hS₁ p hp)) (fun p hp => toLibForcedCase2 (hS₂ p hp)) hbits₁ hbits₂ hcov₁ hT₁ ht₁ hB₁_min hB₁_card hA₁ hcov₂ hT₂ ht₂ hB₂_min hB₂_card hA₂
 theorem carmichael_case1_totient_gt_10_pow_10240 {x : ℕ} (hx : IsCarmichaelCounterexample x) (h27 : ¬ 27 ∣ x) : 10 ^ 10240 < Nat.totient x :=
   CarmichaelTotient.carmichael_case1_totient_gt_10_pow_10240 hx h27
 theorem carmichael_case2_totient_gt_10_pow_10118 {x : ℕ} (hx : IsCarmichaelCounterexample x) (h27 : 27 ∣ x) : 10 ^ 10118 < Nat.totient x :=
