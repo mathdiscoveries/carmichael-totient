@@ -152,9 +152,11 @@ status:
     the explicit prime-shift existence hypothesis hsieve (proved by Brun's sieve in Erdos
     1958 and not formalized in Lean), and pomerance_conjecture_excludes_pomerance_numbers is
     conditional on Pomerance's open conjecture hconj. Four closed numerical inequalities
-    (10^1,936,274 < 2^6,432,163, 10^59 < 2^196, and the two 100-billion-digit bit-transfer
-    inequalities) remain proved inside the CarmichaelTotient library and are used by the
-    compared bounds without being listed as standalone compared theorems. sorry_count does
+    remain proved inside the CarmichaelTotient library without being listed as standalone
+    compared theorems: 10^59 < 2^196 supports the compared unconditional bounds, while
+    10^1,936,274 < 2^6,432,163 and the two 100-billion-digit bit-transfer inequalities
+    support only the non-compared conditional theorem
+    hundred_billion_value_and_density_from_seed_batches. sorry_count does
     not count the sorry bodies of statements in Challenge.lean, which Solution.lean proves.
   sorry_count: 0
   sorry_in_definitions: 0
