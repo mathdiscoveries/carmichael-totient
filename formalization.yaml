@@ -120,8 +120,8 @@ status:
     All 121 compared theorems in comparator.json (and all 78 CarmichaelTotient modules in
     this repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero
     sorry, zero native_decide, and only standard axioms [propext, Quot.sound,
-    Classical.choice]. Independently of Palomar's Comparator replay of the 121 selected
-    theorems, CarmichaelTotient/VerifyDraft5.lean runs #print axioms on the 413 declarations
+    Classical.choice]. Separately from the Palomar Comparator check that comparator.json
+    configures for the 121 selected theorems, CarmichaelTotient/VerifyDraft5.lean runs #print axioms on the 413 declarations
     explicitly listed in that audit script (not every public definition in the library, e.g.
     omitting direct entries for K10DescentTree and V1).
     Unconditionally proved in pure-kernel Lean 4 (8 of 10 proved preprint claims, zero
