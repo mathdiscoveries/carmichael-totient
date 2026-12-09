@@ -14,7 +14,7 @@ public import Mathlib.Order.Interval.Finset.Nat
 public import Mathlib.NumberTheory.PrimeCounting
 public import CarmichaelTotient.MaxLean
 
-/-! # Palomar Solution: Carmichael's Totient Conjecture (130 Compared Theorems) -/
+/-! # Palomar Solution: Carmichael's Totient Conjecture (121 Compared Theorems) -/
 
 @[expose] public section
 

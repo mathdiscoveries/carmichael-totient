@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "8aa41c47efd90b0ce6bc309dbb22cd6f6f2c69ecdef3021c984051162a0bf434",
+  "sources_sha256": "37867848dd15c0fbaa09ddd7d4e1f6110d3f1a32eb2bb1bacdf148038a72e57f",
   "open_problems": [
     {
       "lean_def": "CarmichaelChallenge.CarmichaelConjecture",
@@ -1803,5 +1803,6 @@
       "status": "safe",
       "justification": "Every prime power in the product is positive and divides x. Distinct prime bases make the powers pairwise coprime, so the whole product divides x. The empty product is 1, including when x=0."
     }
-  ]
+  ],
+  "shipped_source_files": 81
 }

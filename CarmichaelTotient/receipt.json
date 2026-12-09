@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "CarmichaelTotient/Verify.lean",
-  "declarations_verified": 176,
-  "axioms_stdout_sha256": "b00112f1039cc06fd3feccd5a4de578e204e391a837bdb16b30c45e003f122f1",
+  "print_axioms_statements": 176,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -1642,6 +1641,3289 @@
       "CarmichaelChallenge.NoK10DivisibleTotientWitness"
     ]
   },
+  "target": "CarmichaelTotient",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "CarmichaelTotient/Sanity.lean",
+  "source_files": 81,
+  "sources_sha256": "37867848dd15c0fbaa09ddd7d4e1f6110d3f1a32eb2bb1bacdf148038a72e57f",
+  "per_file_sha256": {
+    "CarmichaelTotient.lean": "79d36d4274e45e7ae595c0f968e3f63fa6d7297b3a347711fe8ff8aeb430ce79",
+    "CarmichaelTotient/Carmichael1922.lean": "a5291e02b8d977dd1f37768fa8547cc8e8bc335df236a2ba066e1e5670c067c0",
+    "CarmichaelTotient/CaseRules.lean": "b35b563b2fb21ebc05defb05b38081922854cbbbf9f5f3b12419267f6235d8c5",
+    "CarmichaelTotient/K10ForestCert01.lean": "7a3cf2487d04086f01287c43976c2d64a051fdb8ab7c2404c1307b3ab215d847",
+    "CarmichaelTotient/K10ForestCert02.lean": "2d19cffccb3906211126e0e22ecf3cd8392e6a5ec74407d92c8bdbdea69ba082",
+    "CarmichaelTotient/K10ForestCert03.lean": "a078bfda1934ea83b9c9fe6c7393d1f097bdd2ae8553f12c47a6b94e2445472c",
+    "CarmichaelTotient/K10ForestCert04.lean": "41da85e4ee00bfaae79c94bc4be3acd92b5101019a157f65461a060e15ce6157",
+    "CarmichaelTotient/K10ForestCert05.lean": "b32ec57e2bdd2faa9be405f32a04498eac4a2be9feb99df7e0d788d462d47e9e",
+    "CarmichaelTotient/K10ForestCert06.lean": "69537056b815de947e73e556ba6cdc1480fb9cad7db7968b4e52e3615962681a",
+    "CarmichaelTotient/K10ForestCert07.lean": "3e97ca4e1aba7c3d4b85dba6fe7ddd278ed91be529d385547b7678664433123d",
+    "CarmichaelTotient/K10ForestCert08.lean": "dd21acb62159c74a3fb60c31670e39445b3a04927bf85ff2c5d6734d5f73e90a",
+    "CarmichaelTotient/K10ForestCert09.lean": "cfe4d8189043d964c4806a6d4d060a6c103d19b81ade620e5fa8980c22d3991b",
+    "CarmichaelTotient/K10ForestCert10.lean": "78299679414256695a993f92c7a95eff1192d09894382063d5d63e0225937db8",
+    "CarmichaelTotient/K10ForestCert11.lean": "4d0d5d345a69913f4df5dc08e4981660b9840dd67a38ee6b27276bf26dd5f5a4",
+    "CarmichaelTotient/K10ForestCert12.lean": "993eff38e422f63a679350c9b4e2682e98e1f5fec3780547bd2cdd8932ca3e0f",
+    "CarmichaelTotient/K10ForestCert13.lean": "ca0842d133ebae37f529255fa66f47ee4229ad8cd80185df72ef52377ec7196a",
+    "CarmichaelTotient/K10ForestCert14.lean": "1293e06a69116067e54e3cbe4f0759d19bdc53908bb407a98da24f871ca77064",
+    "CarmichaelTotient/K10ForestCert15.lean": "258fc204be29b518f94feec8a5ce06bad1914002d79bd35d08e3ba82ba53f046",
+    "CarmichaelTotient/K10ForestCert16.lean": "56ccae15dcbaf06e391e6ba17cd2ae2ca37da81e91f27c6d30f3f4e6542fe001",
+    "CarmichaelTotient/K10ForestCert17.lean": "2c47e322412e1cedf26727aaa7755cd3e3550e7dec02fda18bfb7c521fd7b628",
+    "CarmichaelTotient/K10ForestCert18.lean": "39c402f9f9db8201db3297062d862d8400410149ecf5021a5d5651f2994da634",
+    "CarmichaelTotient/K10ForestCert19.lean": "7a78ca343d9b24aa6254e9d7a44fc4ba8c2cd25612e0491cb289d3e708b588da",
+    "CarmichaelTotient/K10ForestCert20.lean": "a58cd01618c042bfde837ef471c7d5a12af8595d3407ba8e882d0be41532bc90",
+    "CarmichaelTotient/K10ForestCert21.lean": "539252f19e0992d913274f1bbbcae4b1535d3b03656a3af32150e338f2837ea2",
+    "CarmichaelTotient/K10ForestCert22.lean": "499e2a11e5be662499430cea98045ec8654f45087398168b1794403f397f270d",
+    "CarmichaelTotient/K10ForestCert23.lean": "c970ba3abf129818265c9d8bb6f44294681f8f5b0f6d4c28aa5196a8cc4a742c",
+    "CarmichaelTotient/K10ForestCert24.lean": "b287e8c2d0db8aeac7f7d37e5e4c5fb41fd7bfa30c1e95a044ad26b106fcf8cd",
+    "CarmichaelTotient/K10ForestCert25.lean": "346d975ef6bc11ba3d2acf401f8ca86adb910b65d3e855e5f2d9cffff975f0a7",
+    "CarmichaelTotient/K10ForestCert26.lean": "ba0fe2f9daaa209a9a7b5c2f5e40301ccbf143d9a4937a1bc8dfb50f2fdca4c6",
+    "CarmichaelTotient/K10ForestCert27.lean": "327e6e7905a232b0c9f05fcaa033592eb5de2529e812f7ea64eef416a01c58f0",
+    "CarmichaelTotient/K10ForestCert28.lean": "a5ae4daedeb9dd99d25ed47d6707989883dca760d0c00262a11384c288005a42",
+    "CarmichaelTotient/K10ForestCert29.lean": "42b937313a06590f4285bc5ab3fe59a92c0d070ae2eb8c2f199f05f790fcef88",
+    "CarmichaelTotient/K10ForestCert30.lean": "c1d55f822a068511f9b5dd945e992b40577dcdeed77192bd4fc19252b6bc3839",
+    "CarmichaelTotient/K10ForestCert31.lean": "ed5c7561eeb7b8bb4a9b1c0080bbe3e4f38d31b343d7f1db32068b7aaf999113",
+    "CarmichaelTotient/K10ForestCert32.lean": "f1bb65d4496a6d407197920e69d95e3730830672d3b3a1befd1da4ed5445b673",
+    "CarmichaelTotient/K10ForestCert33.lean": "5afa9176eb63a691970bda7eaf3ffe1673db607ce679dec82653730da91799c1",
+    "CarmichaelTotient/K10ForestCert34.lean": "0920988d726d1dd541339e3f69e988c58976352ed6e5a667e71cb5d00c923dd5",
+    "CarmichaelTotient/K10ForestCert35.lean": "3a466a4d41ade78e04971115e098f1f016cb8536ee942c2a72422e618b92bc45",
+    "CarmichaelTotient/K10ForestCert36.lean": "969df99a9dfacd04bc60295642dc66f4e526669b7fe714ddf99033fb4ae4a494",
+    "CarmichaelTotient/K10ForestCert37.lean": "ef9a73c2fc9a0e5826cb49f8b345d581633d774db79bf07605c8ee9a7757f713",
+    "CarmichaelTotient/K10ForestCert38.lean": "4ce01a2105e5cea618d07b690fe8b236da45254307c595032f5dfb1d205b7f82",
+    "CarmichaelTotient/K10ForestCert39.lean": "c0a1cd8591cf238f15c7e98425ea1315fa0d4d0db1417be74532d65e098e6d00",
+    "CarmichaelTotient/K10ForestCert40.lean": "350d8945c91466c06a400b0156ba056f89faa31d9e65bcc243ff3913e678efbe",
+    "CarmichaelTotient/K10ForestCert41.lean": "000dd530c5954a36ef74d2566af0adf1e13fe4c1148cb18010e08759e347ee9a",
+    "CarmichaelTotient/K10ForestChecker.lean": "13cf372d6020de1fb2f01f73a74fd90ab0e8170cbee37e5eafb33196798f60c1",
+    "CarmichaelTotient/K10ForestCover.lean": "0870ce4a0b91fd33faf9a543d0b0704fa0692c4584113dd20632f50ed8ff1240",
+    "CarmichaelTotient/K10ForestCoverData.lean": "04e4f5d5ea5a37a52ec977ef4d265eec95b9204e3218d7673976ebbbdc3f0219",
+    "CarmichaelTotient/K10ForestKernel.lean": "525bc76b81a339db05a8a74ee76ce5d64a1596291fb1003767dbd38fcf58b501",
+    "CarmichaelTotient/K10ForestMain.lean": "2ee0c775d9fe58966d7f20e29ab8ef523d58990852cccf1348cbe27e65581196",
+    "CarmichaelTotient/K10ForestPrimeData1.lean": "26b0bfe829367211a6a03120bebac20738af143543122f4506e334c48cca4481",
+    "CarmichaelTotient/K10ForestPrimeData2.lean": "9ad3fd15902757402ddf4d57adb74cb303d2c6896f9af920db1c6327abb50af4",
+    "CarmichaelTotient/K10ForestPrimeData3.lean": "6e6cfa9d9264c9d1a8ca40e23e0dc9da782bb0aaee39e0955fab3e70ca0f79fd",
+    "CarmichaelTotient/K10ForestPrimeData4.lean": "fce53cd36ded3cffa5d209b5fde3157c06c9a917c29c737da5ca6960ed92eff7",
+    "CarmichaelTotient/K10ForestPrimeTable.lean": "7ae209b9fedd7d9812b68cff533709bff0d23ab70b20c56dfdb42977e1ba1405",
+    "CarmichaelTotient/K10ForestPrimes.lean": "64c1e338b3ae72780924d63ff22d2a4c7e5d9bfcb36424c510e81cdb0c2e3075",
+    "CarmichaelTotient/K10ForestPrimes01.lean": "4e38015b8a538efe25824c3820a525ad959646bfd2626f88c86a02b9c80319f5",
+    "CarmichaelTotient/K10ForestPrimes02.lean": "ab8a6b367b9a2dadd016a8ef13c85b9237946841499489e32c1c161f37b0cbf6",
+    "CarmichaelTotient/K10ForestPrimes03.lean": "006831e0f60696fd19e2706ca21cc47f00161b4fb9ee2a87915eb607e7a56336",
+    "CarmichaelTotient/K10ForestPrimes04.lean": "61a6a8840528c077807347fc998b4d25b352dc53f69ccd96f940ce56dac013e4",
+    "CarmichaelTotient/K10ForestPrimes05.lean": "bf571371f15b640f7d3e1578753dbc1724c90f18820bd1bf8f7ddf4d3f97b04c",
+    "CarmichaelTotient/K10ForestPrimes06.lean": "2f33ee8533a70f0a52321f93fdac7a80786523377e0812edb5cb68eef40471ba",
+    "CarmichaelTotient/K10ForestPrimes07.lean": "0ac2c3281017698a6c0f7825ed8afae4454de7ecf49c70aaa6693667f6ad0693",
+    "CarmichaelTotient/K10ForestPrimes08.lean": "154520d3f1745ff15d976cf3f192f0a21b861a7cfa7696d7a8956b81d99880da",
+    "CarmichaelTotient/K10ForestPrimes09.lean": "e3d99205996d78c0e2474d58b40eced218ff8c760e4abb0f15f908ac1a011375",
+    "CarmichaelTotient/K10ForestPrimes10.lean": "cf9cb08efec7e0b4fe466a2c9307096cf9159000f1582819bfd31d956601d19c",
+    "CarmichaelTotient/K10ForestPrimes11.lean": "c8dbe83a80cc1ce5d808a6c75126497c4ea848ed5fa857acb527782dab537532",
+    "CarmichaelTotient/K10ForestPrimes12.lean": "1c26ebb590bb7e2ad4767b8e78cb72924e69140186e9de8b370df3341337e71f",
+    "CarmichaelTotient/K10ForestPrimes13.lean": "73946fb867d39b4c29c7577612ccb24c8097b8f3b7afe3fb36879848c0aa23cb",
+    "CarmichaelTotient/K10ForestPrimes14.lean": "2834955cb791448e84ef9023043837bf7195a7e276973eb578c739e14a0937ff",
+    "CarmichaelTotient/K10ForestPrimes15.lean": "84c3f51c6004a6870b4776bd1bb67275e57cd868a6917ef10a1ade69830574bb",
+    "CarmichaelTotient/Lemma72.lean": "7a3d2e7e3b258cf6ead6fb56859c932f88dda75212193fdbd38a39d8dd97462c",
+    "CarmichaelTotient/MaxLean.lean": "d37707543caf83d90729f6182ca3851a65422b8227081a4292399e5b3276c0d5",
+    "CarmichaelTotient/ReciprocalSum.lean": "dd4951ab69683c4a1f5f3fe84edaef71f676a7c53afb79f30d7475d7ac8acb62",
+    "CarmichaelTotient/Sanity.lean": "1858e9693936cf452a182f3e1eef0751a96007b7d90b99a97d4cf7cafe577738",
+    "CarmichaelTotient/Seeds100B.lean": "9631d32f8e76b3ab2319caf3e4de1e50bb4208d2bc8cdf2cc120edb44fc7db39",
+    "CarmichaelTotient/StructuralAndPomerance.lean": "f1f9ec8c36a7dbec233089e29992e5b657e42f645bba3e4e51b61e0dc9936543",
+    "CarmichaelTotient/TreeAndKleeBounds.lean": "9f6a66e5c669baf3f41facabb2bea361e7ada93a88c2c706e6c45795ce39d2ae",
+    "CarmichaelTotient/ValuationTree.lean": "22426754658934380cfe70af08fa7c8fd2112d36b99b27eb16bc2f50289d9120",
+    "CarmichaelTotient/ValueAndDensityTransfer.lean": "5ca1c66990a05df34960c5bff6bbc4f27a12ab2fe3ffa5534e02360a3f1a6283",
+    "CarmichaelTotient/Verify.lean": "eb726bda9570ee961c1b6c115c15480333f5af2d2f11522fd0e31dfe3f0f197b",
+    "CarmichaelTotient/VerifyDraft5.lean": "c2d73ca18a18b5f0814330c32194b60e71b56fc85dc79e1126842526e23eb96f"
+  },
+  "inputs_sha256": {
+    "CarmichaelTotient/Verify.lean": "eb726bda9570ee961c1b6c115c15480333f5af2d2f11522fd0e31dfe3f0f197b",
+    "CarmichaelTotient.lean": "79d36d4274e45e7ae595c0f968e3f63fa6d7297b3a347711fe8ff8aeb430ce79",
+    "CarmichaelTotient/Carmichael1922.lean": "a5291e02b8d977dd1f37768fa8547cc8e8bc335df236a2ba066e1e5670c067c0",
+    "CarmichaelTotient/CaseRules.lean": "b35b563b2fb21ebc05defb05b38081922854cbbbf9f5f3b12419267f6235d8c5",
+    "CarmichaelTotient/Lemma72.lean": "7a3d2e7e3b258cf6ead6fb56859c932f88dda75212193fdbd38a39d8dd97462c",
+    "CarmichaelTotient/StructuralAndPomerance.lean": "f1f9ec8c36a7dbec233089e29992e5b657e42f645bba3e4e51b61e0dc9936543",
+    "CarmichaelTotient/TreeAndKleeBounds.lean": "9f6a66e5c669baf3f41facabb2bea361e7ada93a88c2c706e6c45795ce39d2ae",
+    "CarmichaelTotient/ValuationTree.lean": "22426754658934380cfe70af08fa7c8fd2112d36b99b27eb16bc2f50289d9120",
+    "CarmichaelTotient/ValueAndDensityTransfer.lean": "5ca1c66990a05df34960c5bff6bbc4f27a12ab2fe3ffa5534e02360a3f1a6283",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "9165534869bb0c76841f4bd33d3010956b1b0049e0483f4a868ca66e23512db3"
+  },
+  "per_file_code_signatures": {
+    "CarmichaelTotient.lean": {
+      "code_sha256": "5760ca4354e5cab4f096428fc8c3b163b56cd91b202f8dc39af2f65a39cf4f42",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/Carmichael1922.lean": {
+      "code_sha256": "61ac44ee46d7b5334044651acc4236299dbf6499d040245805cb714b5c6038ea",
+      "code_lines": 387,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "mod_doc"
+        ],
+        [
+          171,
+          false,
+          "mod_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          259,
+          false,
+          "mod_doc"
+        ],
+        [
+          259,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "mod_doc"
+        ],
+        [
+          338,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "mod_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/CaseRules.lean": {
+      "code_sha256": "7cf666c96a6c1931b0bf863dbd912251ed1c049daa7c60ad16704499d02c99c1",
+      "code_lines": 709,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "mod_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "mod_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          329,
+          false,
+          "mod_doc"
+        ],
+        [
+          329,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "decl_doc"
+        ],
+        [
+          347,
+          false,
+          "decl_doc"
+        ],
+        [
+          360,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "mod_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          399,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          428,
+          false,
+          "decl_doc"
+        ],
+        [
+          436,
+          false,
+          "mod_doc"
+        ],
+        [
+          436,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ],
+        [
+          446,
+          false,
+          "decl_doc"
+        ],
+        [
+          479,
+          false,
+          "decl_doc"
+        ],
+        [
+          514,
+          false,
+          "mod_doc"
+        ],
+        [
+          514,
+          false,
+          "decl_doc"
+        ],
+        [
+          605,
+          false,
+          "mod_doc"
+        ],
+        [
+          605,
+          false,
+          "decl_doc"
+        ],
+        [
+          621,
+          false,
+          "decl_doc"
+        ],
+        [
+          623,
+          false,
+          "decl_doc"
+        ],
+        [
+          639,
+          false,
+          "decl_doc"
+        ],
+        [
+          641,
+          false,
+          "decl_doc"
+        ],
+        [
+          644,
+          false,
+          "decl_doc"
+        ],
+        [
+          646,
+          false,
+          "decl_doc"
+        ],
+        [
+          657,
+          false,
+          "decl_doc"
+        ],
+        [
+          668,
+          false,
+          "decl_doc"
+        ],
+        [
+          676,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert01.lean": {
+      "code_sha256": "cbc0904648cf0c0fd0624e30d993bb50e631b79423cc25244452aa3e47729030",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert02.lean": {
+      "code_sha256": "e6a971457a2d4d4f318473e7b3d3f260b1f3fce424a89536ea1bd797ce5d06da",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert03.lean": {
+      "code_sha256": "0819e86a622028f85fa4a75410360d5ee4a9d137a2eea94abff1abcd47b54b13",
+      "code_lines": 57,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert04.lean": {
+      "code_sha256": "020eccfb7d10d4d7d9eda113a33a13b527412856dd33bf250ddc470b239647e4",
+      "code_lines": 10,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert05.lean": {
+      "code_sha256": "3869ecc08a716708d402f937fdd3d58edb41d753618cafb3f8fde9efe0ac58b8",
+      "code_lines": 10,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert06.lean": {
+      "code_sha256": "4432d6cdeb9e49b53d22da0e95d79d261a162f40e9e694859a18305355953b59",
+      "code_lines": 10,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert07.lean": {
+      "code_sha256": "2815f8b02d21ec5bf560f450c0c14a482272d8cb8590f6b323370f2ed2ade51a",
+      "code_lines": 12,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert08.lean": {
+      "code_sha256": "dcdf3b8da21f007e38d3247bf10f2a02baa9a7305b97ee8f44c1ad6eed6cf13e",
+      "code_lines": 17,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert09.lean": {
+      "code_sha256": "1e2408cd22184aa114f6bf0e0ad78502102f270038b12b59d2fb69802cfc02d9",
+      "code_lines": 25,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert10.lean": {
+      "code_sha256": "49e0109a0a59d5cd62c8b75bf5e3d89a87212d9e9cc1153000d553ea838a5343",
+      "code_lines": 13,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert11.lean": {
+      "code_sha256": "03c903f71b6f5037c47c40bb1ba4087c3a0c973db61932830dca40e5035d6c9c",
+      "code_lines": 24,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert12.lean": {
+      "code_sha256": "45f1d4ce028d7fede74416986ced7628c7b7a1f31895c64ca4fe72133a57d9b2",
+      "code_lines": 12,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert13.lean": {
+      "code_sha256": "75672c8c3157823f8ac128cdc989c04399fffe2832f3ded475150a7eba85e33b",
+      "code_lines": 20,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert14.lean": {
+      "code_sha256": "07beed8addee4553fd1df0308d86a41f9e12643da429a96fda35dbf14661d9b1",
+      "code_lines": 38,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert15.lean": {
+      "code_sha256": "257b56161eb7f2549086b2be90579439c1d6d979e65f0d1dd3b33b5439580c4b",
+      "code_lines": 13,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert16.lean": {
+      "code_sha256": "e1b7e3cbe6aa7997b7299a7239d5b244b8ff1f5941fa3c57ef22d6944f97b07e",
+      "code_lines": 27,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert17.lean": {
+      "code_sha256": "914cf497ec8ea9346eff75970e638dce88f4acbf8183428e3a4c9e8aaf858b24",
+      "code_lines": 28,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert18.lean": {
+      "code_sha256": "b9b36c07a2b0a6166b033936ceeeee6706884ab1847b6643de8fc22bf1ddf081",
+      "code_lines": 31,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert19.lean": {
+      "code_sha256": "a68517d1e32a9792fcd77e7bb80140bdaa1e93e96b93f1469d414db837aca8ae",
+      "code_lines": 41,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert20.lean": {
+      "code_sha256": "f68fcf2fa2fff48bbdf17ab5f5d8441c6117204be8d57953de7585ddee017501",
+      "code_lines": 37,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert21.lean": {
+      "code_sha256": "d12f6191dba23e37b18b968f7d3e5826ae362f8fe86295221cb7b6dc49b3d962",
+      "code_lines": 33,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert22.lean": {
+      "code_sha256": "e56f4695c582ed27f293e4aa0258c40ca79a19bf45dc32c99871555a34d0c91c",
+      "code_lines": 37,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert23.lean": {
+      "code_sha256": "1c4ba0351d45bee7ad262f5cad6e3c6b33c9e6bfdaac96359f4c40045b7b1c14",
+      "code_lines": 48,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert24.lean": {
+      "code_sha256": "5da8a6dfb5e7fe8adb8b5cc99675b683d32f23edde3a6c247c416b01ebe12833",
+      "code_lines": 36,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert25.lean": {
+      "code_sha256": "e8a9ea58e9bcf2f3b0866114f63d334f7ae7529508385bd42c14b657b14ca056",
+      "code_lines": 37,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert26.lean": {
+      "code_sha256": "e4681e205aa5b1f37519f18cb08ae21d6128483d5c93759547cd396e4ceb2e05",
+      "code_lines": 58,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert27.lean": {
+      "code_sha256": "05694473e5cfd3979f10e1b444bb5af7b13dce0ea704ddd96641666a0beaea9e",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert28.lean": {
+      "code_sha256": "5b51bbaa80e96c020f9060781919ed4b80bcf8188b9859135e272528a22a2cbc",
+      "code_lines": 60,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert29.lean": {
+      "code_sha256": "3d2c4b2dfef4eef57c59462d50120aa43cb168fda343352160f7cb7d1ed7e6af",
+      "code_lines": 56,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert30.lean": {
+      "code_sha256": "ad2eba56b6612709799e6442d472dde15cf9dabfe57e3396fe44325013ec54e1",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert31.lean": {
+      "code_sha256": "d7bbe3226b15866a8c5c47a7d73f1b06461a275ac22f9968b4fb13a04582d0cf",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert32.lean": {
+      "code_sha256": "a9ac05639328763610fc55828d96eb413ce9582f5760ed9d677d7764fa742d94",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert33.lean": {
+      "code_sha256": "f4155807bdaf01adbc87fd57ce9077713585cd9b569af40b55b569524c934ac5",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert34.lean": {
+      "code_sha256": "57029615d4dbbcf973986a7ff863e44d0bd6017e36635be336a91ea53f33ee56",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert35.lean": {
+      "code_sha256": "c62ec7593863cd20c6269c70e7c8096f2ebb5f35773f24f9420dd7fe4cf3c541",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert36.lean": {
+      "code_sha256": "abc20e78d7262094354028f877c181ba483c5b2d05e77fc3ecaa07417f7cf44f",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert37.lean": {
+      "code_sha256": "33c8bf5fe7ef984d3c2ed0b82eb1920f7139862b20761dea467ba9712b8e01f2",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert38.lean": {
+      "code_sha256": "ba0dcf169e9f075b200fcdde784bb245ab84cfbea00d00c6607c81cb42034f94",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert39.lean": {
+      "code_sha256": "58c685f8ec20026f5d857da803269b0014d68cdc2e9fd3cb28e04b156a62b2f2",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert40.lean": {
+      "code_sha256": "dd0ffe064f51c1e3520dbfb4a461ffca11aedef8511674a3c8346fd03c20173d",
+      "code_lines": 64,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCert41.lean": {
+      "code_sha256": "eb18f4bcfcff616b2e4e993945cb28be4a6d40e707c8cebe11d6a554d45ef43e",
+      "code_lines": 10,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestChecker.lean": {
+      "code_sha256": "a1984e022f0ebbf7664c25d666a3cffdf4d1bcccbc6a9fc95a82bb5279d9ad71",
+      "code_lines": 340,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "mod_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "mod_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          270,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          288,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCover.lean": {
+      "code_sha256": "089d1760fba46b53d1e76aa137ffe47da8883ad99aa728138eda04c5b9c6c1cf",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          43,
+          false,
+          "mod_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestCoverData.lean": {
+      "code_sha256": "24b68b441877fc565634345a09c174545e10e7ef84b38fc23fb2777187be9983",
+      "code_lines": 244,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestKernel.lean": {
+      "code_sha256": "487d20ad90064183eaa6328dc58e63574b83312451814838959610eab77b54f7",
+      "code_lines": 999,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          71,
+          false,
+          "mod_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "mod_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          673,
+          false,
+          "decl_doc"
+        ],
+        [
+          767,
+          false,
+          "mod_doc"
+        ],
+        [
+          767,
+          false,
+          "decl_doc"
+        ],
+        [
+          771,
+          false,
+          "decl_doc"
+        ],
+        [
+          955,
+          false,
+          "decl_doc"
+        ],
+        [
+          965,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestMain.lean": {
+      "code_sha256": "64c33b818ef8be6a131eacaa04d7367ed20489754ad0cd651c10f3ba7c01a976",
+      "code_lines": 33,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimeData1.lean": {
+      "code_sha256": "37074839c7ec325a3ac2088c99f21131e4c1415a6a38f879544b6c3a9b84add4",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimeData2.lean": {
+      "code_sha256": "54aa63769e90908c8b08bd53a659d225559b5d037a16b2035b061be758c641a9",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimeData3.lean": {
+      "code_sha256": "a6179e99ddb5c6dfa82d06d642e4849bf829ba766292c22dd6f5167a5b14f892",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimeData4.lean": {
+      "code_sha256": "b668f3ec56c2e7f385d70c8974977acea9b7366f269028b72b9e8474d7c20a52",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimeTable.lean": {
+      "code_sha256": "c24783f9e7e3eca121e8903ee51afc6fb1616efe21b381dfa3cbb396c83dd1db",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes.lean": {
+      "code_sha256": "a8da340e79fdea23a1bc8df4a62a02c8f98cef396250253a82ffe8a897c5e847",
+      "code_lines": 207,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes01.lean": {
+      "code_sha256": "20c930c6a77220e60a9648caba10a367a3e3a0806366c14f994070f3ebfa6bd8",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes02.lean": {
+      "code_sha256": "87c3264e969ddd57cc732ee3a9009c990cbd97473c64a9820519475180adeebd",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes03.lean": {
+      "code_sha256": "64dd827ef5db765ed299d33ea55c8755ab0ecbd4571f48dc7b304c79056b37ab",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes04.lean": {
+      "code_sha256": "f97b3efc4c3cf21101d06cf9f356baed6fced9f9ee6b2c57577f4431f6ebe192",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes05.lean": {
+      "code_sha256": "ac0f24b42e13fe056124a22daa32cdd1648faf380d2b94b35979188c9be05973",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes06.lean": {
+      "code_sha256": "0c13317684c5a6faf6f276dbc43d9ad37bb12a2ab8b9574b61beecbaef09dfad",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes07.lean": {
+      "code_sha256": "a127a304a007747df8a5748c27c9ef78d4de641c0e6a92b8a5ca240298e92f96",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes08.lean": {
+      "code_sha256": "197bd25a87e8ff4ff3c762184ffac37cdb237deee6c2ed6761e75b2af81e8d2b",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes09.lean": {
+      "code_sha256": "6a16eab48524160acb561d1e58702f5640fe2a0af505a8c9f24d80b46187dacd",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes10.lean": {
+      "code_sha256": "f59df8c40499783a6dce5c578c2f5f6fb5d30962e94c120cdc183f4868019fb2",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes11.lean": {
+      "code_sha256": "24ba042ceed7db7f1e81fd6f9731ffd5e0b0519dec63f9a7aec1edb7ab56fb7e",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes12.lean": {
+      "code_sha256": "5f31b9ab983fe99a9d68522d54eaaa3115a4f68896ccaa56234ede15ac245d62",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes13.lean": {
+      "code_sha256": "33a3ddf3af299992e15034109fda048ff7b33f1da2b79a129b1bbbbc41ad1838",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes14.lean": {
+      "code_sha256": "e049b281869ca848bdade37c7b033321bf9e34ea8a5fdb98247edd7633c29b3d",
+      "code_lines": 241,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/K10ForestPrimes15.lean": {
+      "code_sha256": "43819f2ef20c8821346ada4dd1a94bfedaafbc9c70fd2a3fe5bd9d6b66b7325f",
+      "code_lines": 87,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/Lemma72.lean": {
+      "code_sha256": "0d53a5910fab5417d9e4c0b67d7ae5a24243d167823ead469636d23b71fa8510",
+      "code_lines": 225,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          145,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/MaxLean.lean": {
+      "code_sha256": "eb98532c30255a7bde175a2a0af157de9d4cb455c4bbff268e1fdccbdc883ecb",
+      "code_lines": 5,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/ReciprocalSum.lean": {
+      "code_sha256": "ca12066d59527ba96b4bf12a07f1b4122c9f5372000f0e9aa1afd4b6e547a0d0",
+      "code_lines": 862,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "mod_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          472,
+          false,
+          "decl_doc"
+        ],
+        [
+          517,
+          false,
+          "decl_doc"
+        ],
+        [
+          537,
+          false,
+          "decl_doc"
+        ],
+        [
+          557,
+          false,
+          "decl_doc"
+        ],
+        [
+          559,
+          false,
+          "decl_doc"
+        ],
+        [
+          561,
+          false,
+          "decl_doc"
+        ],
+        [
+          598,
+          false,
+          "mod_doc"
+        ],
+        [
+          598,
+          false,
+          "decl_doc"
+        ],
+        [
+          602,
+          false,
+          "decl_doc"
+        ],
+        [
+          607,
+          false,
+          "decl_doc"
+        ],
+        [
+          655,
+          false,
+          "decl_doc"
+        ],
+        [
+          684,
+          false,
+          "decl_doc"
+        ],
+        [
+          718,
+          false,
+          "decl_doc"
+        ],
+        [
+          752,
+          false,
+          "decl_doc"
+        ],
+        [
+          753,
+          false,
+          "decl_doc"
+        ],
+        [
+          755,
+          false,
+          "decl_doc"
+        ],
+        [
+          757,
+          false,
+          "decl_doc"
+        ],
+        [
+          758,
+          false,
+          "decl_doc"
+        ],
+        [
+          759,
+          false,
+          "decl_doc"
+        ],
+        [
+          767,
+          false,
+          "decl_doc"
+        ],
+        [
+          775,
+          false,
+          "decl_doc"
+        ],
+        [
+          790,
+          false,
+          "decl_doc"
+        ],
+        [
+          805,
+          false,
+          "decl_doc"
+        ],
+        [
+          824,
+          false,
+          "decl_doc"
+        ],
+        [
+          827,
+          false,
+          "decl_doc"
+        ],
+        [
+          831,
+          false,
+          "decl_doc"
+        ],
+        [
+          835,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/Sanity.lean": {
+      "code_sha256": "9e1ef483d9182a5514f26d7fc812459a840ac63117f60e9e3768ef8f3e545979",
+      "code_lines": 953,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          342,
+          false,
+          "mod_doc"
+        ],
+        [
+          531,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/Seeds100B.lean": {
+      "code_sha256": "26ceb658159f9564ce56d2ded560c3a4ee04bba5c359b2685ae98fcdd92bf1ff",
+      "code_lines": 439,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          295,
+          false,
+          "mod_doc"
+        ],
+        [
+          418,
+          false,
+          "decl_doc"
+        ],
+        [
+          428,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/StructuralAndPomerance.lean": {
+      "code_sha256": "2dd70076657ed377be8a364bd95156752871c95cb1071f45fcdd08ee31b987fe",
+      "code_lines": 657,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "mod_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "mod_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          310,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ],
+        [
+          430,
+          false,
+          "decl_doc"
+        ],
+        [
+          444,
+          false,
+          "decl_doc"
+        ],
+        [
+          450,
+          false,
+          "mod_doc"
+        ],
+        [
+          450,
+          false,
+          "decl_doc"
+        ],
+        [
+          487,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          605,
+          false,
+          "decl_doc"
+        ],
+        [
+          641,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/TreeAndKleeBounds.lean": {
+      "code_sha256": "c873ca1f5d90ffef745c21deafd2cb4a39428db96ac22ab662a353bda18a3005",
+      "code_lines": 772,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          420,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "mod_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "decl_doc"
+        ],
+        [
+          437,
+          false,
+          "decl_doc"
+        ],
+        [
+          539,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          637,
+          false,
+          "mod_doc"
+        ],
+        [
+          637,
+          false,
+          "decl_doc"
+        ],
+        [
+          656,
+          false,
+          "decl_doc"
+        ],
+        [
+          659,
+          false,
+          "decl_doc"
+        ],
+        [
+          679,
+          false,
+          "decl_doc"
+        ],
+        [
+          685,
+          false,
+          "decl_doc"
+        ],
+        [
+          688,
+          false,
+          "decl_doc"
+        ],
+        [
+          692,
+          false,
+          "decl_doc"
+        ],
+        [
+          695,
+          false,
+          "decl_doc"
+        ],
+        [
+          698,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          706,
+          false,
+          "decl_doc"
+        ],
+        [
+          716,
+          false,
+          "decl_doc"
+        ],
+        [
+          732,
+          false,
+          "decl_doc"
+        ],
+        [
+          748,
+          false,
+          "decl_doc"
+        ],
+        [
+          756,
+          false,
+          "decl_doc"
+        ],
+        [
+          761,
+          false,
+          "decl_doc"
+        ],
+        [
+          766,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/ValuationTree.lean": {
+      "code_sha256": "8d09edbed3c667f5a7c96ab3a78b3d9a0d7bacbf30d129e392f5d2434efe4b23",
+      "code_lines": 1383,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "mod_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          277,
+          false,
+          "decl_doc"
+        ],
+        [
+          285,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          418,
+          false,
+          "mod_doc"
+        ],
+        [
+          418,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          496,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          682,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          722,
+          false,
+          "decl_doc"
+        ],
+        [
+          756,
+          false,
+          "decl_doc"
+        ],
+        [
+          847,
+          false,
+          "decl_doc"
+        ],
+        [
+          985,
+          false,
+          "mod_doc"
+        ],
+        [
+          985,
+          false,
+          "decl_doc"
+        ],
+        [
+          987,
+          false,
+          "decl_doc"
+        ],
+        [
+          1014,
+          false,
+          "decl_doc"
+        ],
+        [
+          1074,
+          false,
+          "decl_doc"
+        ],
+        [
+          1088,
+          false,
+          "decl_doc"
+        ],
+        [
+          1095,
+          false,
+          "decl_doc"
+        ],
+        [
+          1212,
+          false,
+          "decl_doc"
+        ],
+        [
+          1215,
+          false,
+          "decl_doc"
+        ],
+        [
+          1244,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/ValueAndDensityTransfer.lean": {
+      "code_sha256": "8dee81081ab1b461029e0b36a4df82f7e505d80ab47733fe18bc3a65ee6e21aa",
+      "code_lines": 773,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          343,
+          false,
+          "decl_doc"
+        ],
+        [
+          349,
+          false,
+          "decl_doc"
+        ],
+        [
+          387,
+          false,
+          "decl_doc"
+        ],
+        [
+          399,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          521,
+          false,
+          "decl_doc"
+        ],
+        [
+          574,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "mod_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          592,
+          false,
+          "decl_doc"
+        ],
+        [
+          600,
+          false,
+          "decl_doc"
+        ],
+        [
+          722,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/Verify.lean": {
+      "code_sha256": "539cfbb9319319b0258933ccf8fce841747b0a6de08743d15ca29997aa8f0f0b",
+      "code_lines": 178,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CarmichaelTotient/VerifyDraft5.lean": {
+      "code_sha256": "a8c8c312dbd8b82a5a5034a404b6bb7d90888bf963fdcfd5af366b6bbd0a9f8e",
+      "code_lines": 415,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "9165534869bb0c76841f4bd33d3010956b1b0049e0483f4a868ca66e23512db3",
+    "lakefile.toml": "9eac97b60b417d15dd1a2bf7cfb85cb85fdecc47a691a2688df43f1a199bdc5c"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CarmichaelSanity.four_dvd_of_cc",
+      "CarmichaelSanity.nine_dvd_of_cc",
+      "CarmichaelSanity.fortynine_dvd_of_cc",
+      "CarmichaelSanity.sampleBoundCert_digits",
+      "CarmichaelSanity.k10RungCert0",
+      "CarmichaelSanity.exists_minimal_of_exists_cc",
+      "CarmichaelSanity.reduced_of_minimal",
+      "CarmichaelSanity.IsCarmichaelCounterexample_pos",
+      "CarmichaelSanity.IsCarmichaelCounterexample_neg",
+      "CarmichaelSanity.IsReducedCounterexample_pos",
+      "CarmichaelSanity.IsReducedCounterexample_neg",
+      "CarmichaelSanity.IsMinimalCounterexample_pos",
+      "CarmichaelSanity.IsMinimalCounterexample_neg",
+      "CarmichaelSanity.rad_pos_test",
+      "CarmichaelSanity.rad_neg_test",
+      "CarmichaelSanity.IsDivisibleTotientWitness_pos",
+      "CarmichaelSanity.IsDivisibleTotientWitness_neg",
+      "CarmichaelSanity.IsTotientValue_pos",
+      "CarmichaelSanity.IsTotientValue_neg",
+      "CarmichaelSanity.V_pos_test",
+      "CarmichaelSanity.V_neg_test",
+      "CarmichaelSanity.V1_pos_test",
+      "CarmichaelSanity.V1_neg_test",
+      "CarmichaelSanity.VDiv_pos_test",
+      "CarmichaelSanity.VDiv_neg_test",
+      "CarmichaelSanity.ExactPowDvd_pos",
+      "CarmichaelSanity.ExactPowDvd_neg",
+      "CarmichaelSanity.ForcedCase1_pos",
+      "CarmichaelSanity.ForcedCase1_neg",
+      "CarmichaelSanity.ForcedCase2_pos",
+      "CarmichaelSanity.ForcedCase2_neg",
+      "CarmichaelSanity.Case1Certificate_pos",
+      "CarmichaelSanity.Case1Certificate_neg",
+      "CarmichaelSanity.Case1Certificate_digits_pos",
+      "CarmichaelSanity.Case1Certificate_digits_neg",
+      "CarmichaelSanity.Case2Certificate_pos",
+      "CarmichaelSanity.Case2Certificate_neg",
+      "CarmichaelSanity.Case2Certificate_digits_pos",
+      "CarmichaelSanity.Case2Certificate_digits_neg",
+      "CarmichaelSanity.CarmichaelBoundCertificate_pos",
+      "CarmichaelSanity.CarmichaelBoundCertificate_neg",
+      "CarmichaelSanity.CarmichaelBoundCertificate_digits_pos",
+      "CarmichaelSanity.CarmichaelBoundCertificate_digits_neg",
+      "CarmichaelSanity.ValConstraint_pos",
+      "CarmichaelSanity.ValConstraint_neg",
+      "CarmichaelSanity.ValConstraint_holds_pos",
+      "CarmichaelSanity.ValConstraint_holds_neg",
+      "CarmichaelSanity.isK10Root_pos",
+      "CarmichaelSanity.isK10Root_neg",
+      "CarmichaelSanity.K10DescentTree_pos",
+      "CarmichaelSanity.K10DescentTree_neg",
+      "CarmichaelSanity.K10RungCertificate_pos",
+      "CarmichaelSanity.K10RungCertificate_neg",
+      "CarmichaelSanity.ceilDiv_pos",
+      "CarmichaelSanity.ceilDiv_neg",
+      "CarmichaelSanity.listCeilSum_pos",
+      "CarmichaelSanity.listCeilSum_neg",
+      "CarmichaelSanity.atanhPoly_pos",
+      "CarmichaelSanity.atanhPoly_neg",
+      "CarmichaelSanity.CarmichaelConjecture_pos",
+      "CarmichaelSanity.CarmichaelConjecture_neg",
+      "CarmichaelSanity.NoCase1CarmichaelCounterexample_pos",
+      "CarmichaelSanity.NoCase1CarmichaelCounterexample_neg",
+      "CarmichaelSanity.NoCase2CarmichaelCounterexample_pos",
+      "CarmichaelSanity.NoCase2CarmichaelCounterexample_neg",
+      "CarmichaelSanity.NoCase2bCarmichaelCounterexample_pos",
+      "CarmichaelSanity.NoCase2bCarmichaelCounterexample_neg",
+      "CarmichaelSanity.NoPomeranceNumber_pos",
+      "CarmichaelSanity.NoPomeranceNumber_neg",
+      "CarmichaelSanity.PomeranceConjectureFails_pos",
+      "CarmichaelSanity.PomeranceConjectureFails_neg",
+      "CarmichaelSanity.ExistsK6DivisibleTotientWitness_pos",
+      "CarmichaelSanity.ExistsK6DivisibleTotientWitness_neg",
+      "CarmichaelSanity.NoK10DivisibleTotientWitness_pos",
+      "CarmichaelSanity.NoK10DivisibleTotientWitness_neg",
+      "CarmichaelSanity.totient_even_of_ge_three_nonvacuous",
+      "CarmichaelSanity.totient_two_mul_odd_nonvacuous",
+      "CarmichaelSanity.rad_pos_nonvacuous",
+      "CarmichaelSanity.dvd_rad_of_mem_primeFactors_nonvacuous",
+      "CarmichaelSanity.rad_dvd_self_nonvacuous",
+      "CarmichaelSanity.totient_mul_of_primes_dvd_nonvacuous",
+      "CarmichaelSanity.totient_div_of_dvd_div_rad_nonvacuous",
+      "CarmichaelSanity.digit_bound_of_bit_sum_nonvacuous",
+      "CarmichaelSanity.digit_bound_strict_of_bit_sum_nonvacuous",
+      "CarmichaelSanity.prime_of_lucas_witnesses_nonvacuous",
+      "CarmichaelSanity.totient_factorization_eq_nonvacuous",
+      "CarmichaelSanity.prime_dvd_totient_iff_nonvacuous",
+      "CarmichaelSanity.erdos_1958_totient_fiber_eq_nonvacuous",
+      "CarmichaelSanity.totient_eq_ten_iff_nonvacuous",
+      "CarmichaelSanity.exactPowDvd_or_succ_pow_dvd_nonvacuous",
+      "CarmichaelSanity.exactPowDvd_factorization_nonvacuous",
+      "CarmichaelSanity.coprime_div_of_exactPowDvd_nonvacuous",
+      "CarmichaelSanity.unitary_of_exactPowDvd_finset_nonvacuous",
+      "CarmichaelSanity.totient_prod_primes_nonvacuous",
+      "CarmichaelSanity.not_totient_odd_gt_one_nonvacuous",
+      "CarmichaelSanity.k10_witness_iff_nonvacuous",
+      "CarmichaelSanity.k10_nonroot_closed_nonvacuous",
+      "CarmichaelSanity.one_sub_sum_le_prod_one_sub_nonvacuous",
+      "CarmichaelSanity.totient_forcedDivisor_eq_real_nonvacuous",
+      "CarmichaelSanity.totient_value_gt_of_forced_primes_nonvacuous",
+      "CarmichaelSanity.totient_mul_of_prime_dvd_nonvacuous",
+      "CarmichaelSanity.totient_pow_mul_eq_nonvacuous",
+      "CarmichaelSanity.exists_max_pow_dvd_nonvacuous",
+      "CarmichaelSanity.ford_lemma_7_4_7_5_nonvacuous",
+      "CarmichaelSanity.primeCounting_le_V_nonvacuous",
+      "CarmichaelSanity.V_pos_nonvacuous",
+      "CarmichaelSanity.V1_le_two_mul_V_div_nonvacuous",
+      "CarmichaelSanity.frequently_V1_div_V_lt_nonvacuous",
+      "CarmichaelSanity.liminf_V1_div_V_le_two_div_min_nonvacuous",
+      "CarmichaelSanity.corollary_value_and_density_transfer_nonvacuous",
+      "CarmichaelSanity.inv_le_ceilDiv_div_nonvacuous",
+      "CarmichaelSanity.sum_inv_le_ceilDiv_sum_nonvacuous",
+      "CarmichaelSanity.finset_ceilSum_eq_listCeilSum_nonvacuous",
+      "CarmichaelSanity.sum_inv_toFinset_lt_of_listCeilSum_nonvacuous",
+      "CarmichaelSanity.sum_inv_le_card_div_min_nonvacuous",
+      "CarmichaelSanity.sum_powersetCard_prod_le_pow_nonvacuous",
+      "CarmichaelSanity.sum_Icc_pow_le_div_one_sub_nonvacuous",
+      "CarmichaelSanity.sum_inv_additional_primes_le_nonvacuous",
+      "CarmichaelSanity.reciprocal_sum_le_of_seed_decomposition_nonvacuous",
+      "CarmichaelSanity.reciprocal_sum_lt_half_of_seed_batch_nonvacuous",
+      "CarmichaelSanity.atanhPoly_le_log_ratio_nonvacuous",
+      "CarmichaelSanity.log_ratio_le_atanhPoly_add_nonvacuous",
+      "CarmichaelSanity.six_mul_ten_pow_lt_two_pow_of_margin_nonvacuous",
+      "CarmichaelSanity.twelve_mul_ten_pow_lt_two_pow_of_margin_nonvacuous",
+      "CarmichaelSanity.exists_cc_iff_not_conj",
+      "CarmichaelSanity.exists_case1_iff_not_noCase1",
+      "CarmichaelSanity.exists_case2_iff_not_noCase2",
+      "CarmichaelSanity.exists_k10_iff_not_noK10",
+      "CarmichaelSanity.four_dvd_counterexample_cond",
+      "CarmichaelSanity.nine_dvd_counterexample_cond",
+      "CarmichaelSanity.fortynine_dvd_counterexample_cond",
+      "CarmichaelSanity.fortythree_sq_dvd_counterexample_cond",
+      "CarmichaelSanity.carmichael_case_split_cond",
+      "CarmichaelSanity.carmichael_counterexample_ge_10_pow_37_cond",
+      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_37_cond",
+      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_400_cond",
+      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_1000_cond",
+      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10000_cond",
+      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10117_cond",
+      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10119_cond",
+      "CarmichaelSanity.carmichael_totient_gt_10_pow_10117_cond",
+      "CarmichaelSanity.carmichael_totient_gt_10_pow_10118_cond",
+      "CarmichaelSanity.exists_reduced_counterexample_dvd_cond",
+      "CarmichaelSanity.klee_three_way_case_split_cond",
+      "CarmichaelSanity.exists_minimal_counterexample_cond",
+      "CarmichaelSanity.isReduced_of_isMinimal_cond",
+      "CarmichaelSanity.minimal_counterexample_structure_cond",
+      "CarmichaelSanity.not_eight_dvd_of_reduced_cond",
+      "CarmichaelSanity.exact_four_dvd_of_reduced_cond",
+      "CarmichaelSanity.fermat_primes_not_dvd_of_reduced_cond",
+      "CarmichaelSanity.not_fermat_prime_dvd_of_reduced_cond",
+      "CarmichaelSanity.base_mul_prod_sq_dvd_cond",
+      "CarmichaelSanity.base_mul_prod_sq_dvd_case1_cond",
+      "CarmichaelSanity.carmichael_bound_from_certificate_cond",
+      "CarmichaelSanity.carmichael_bound_strict_from_certificate_cond",
+      "CarmichaelSanity.step_6k_plus_1_cond",
+      "CarmichaelSanity.prime_dvd_of_ford_7_2_cond",
+      "CarmichaelSanity.ford_lemma_7_2_cond",
+      "CarmichaelSanity.prime_sq_dvd_of_ford_7_2_cond",
+      "CarmichaelSanity.prime_sq_dvd_of_pred_primes_dvd_cond",
+      "CarmichaelSanity.ford_product_split_counterexample_cond",
+      "CarmichaelSanity.erdos_mul_prime_counterexample_iff_cond",
+      "CarmichaelSanity.carmichael_case1_exact_dvd_cond",
+      "CarmichaelSanity.carmichael_case1_ge_10_pow_37_cond",
+      "CarmichaelSanity.carmichael_case1_gt_10_pow_10240_cond",
+      "CarmichaelSanity.carmichael_case1_totient_gt_10_pow_10240_cond",
+      "CarmichaelSanity.thirteen_sq_dvd_case1_cond",
+      "CarmichaelSanity.case1_bound_from_certificate_cond",
+      "CarmichaelSanity.forcedCase1_sound_cond",
+      "CarmichaelSanity.step_case1_12k_plus_1_cond",
+      "CarmichaelSanity.carmichael_case2_exact_dvd_cond",
+      "CarmichaelSanity.carmichael_case2_ge_10_pow_41_cond",
+      "CarmichaelSanity.carmichael_case2_gt_10_pow_10117_cond",
+      "CarmichaelSanity.carmichael_case2_totient_gt_10_pow_10118_cond",
+      "CarmichaelSanity.nineteen_sq_dvd_case2_cond",
+      "CarmichaelSanity.base_mul_prod_sq_dvd_case2_cond",
+      "CarmichaelSanity.case2_bound_from_certificate_cond",
+      "CarmichaelSanity.forcedCase2_sound_cond",
+      "CarmichaelSanity.step_case2_18k_plus_1_cond",
+      "CarmichaelSanity.step_case2b_54k_plus_1_cond",
+      "CarmichaelSanity.pomerance_sufficient_condition_cond",
+      "CarmichaelSanity.pomerance_conjecture_excludes_pomerance_numbers_cond",
+      "CarmichaelSanity.no_k6_witness_implies_carmichael_cond",
+      "CarmichaelSanity.k10_witness_ge_32000_cond",
+      "CarmichaelSanity.k10_divisible_totient_ge_10_pow_60_cond",
+      "CarmichaelSanity.k10_lemma_A_cond",
+      "CarmichaelSanity.k10DescentTree_sound_cond",
+      "CarmichaelSanity.k10_bound_from_rung_certificate_cond"
+    ],
+    "nonvacuous_witnesses": 49,
+    "positive_tests": 32,
+    "negative_tests": 107,
+    "errors": []
+  },
+  "conditional_on_open_problem": {
+    "class": "conditional-on-open-problem",
+    "claims": [
+      {
+        "claim_id": "claim-003-four_dvd_counterexample",
+        "lean_theorem": "CarmichaelChallenge.four_dvd_counterexample",
+        "conditional_witness": "CarmichaelSanity.four_dvd_counterexample_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-009-prime_dvd_of_ford_7_2",
+        "lean_theorem": "CarmichaelChallenge.prime_dvd_of_ford_7_2",
+        "conditional_witness": "CarmichaelSanity.prime_dvd_of_ford_7_2_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-010-prime_sq_dvd_of_pred_primes_dvd",
+        "lean_theorem": "CarmichaelChallenge.prime_sq_dvd_of_pred_primes_dvd",
+        "conditional_witness": "CarmichaelSanity.prime_sq_dvd_of_pred_primes_dvd_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-011-prime_sq_dvd_of_ford_7_2",
+        "lean_theorem": "CarmichaelChallenge.prime_sq_dvd_of_ford_7_2",
+        "conditional_witness": "CarmichaelSanity.prime_sq_dvd_of_ford_7_2_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-012-ford_lemma_7_2",
+        "lean_theorem": "CarmichaelChallenge.ford_lemma_7_2",
+        "conditional_witness": "CarmichaelSanity.ford_lemma_7_2_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-015-nine_dvd_counterexample",
+        "lean_theorem": "CarmichaelChallenge.nine_dvd_counterexample",
+        "conditional_witness": "CarmichaelSanity.nine_dvd_counterexample_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-016-fortynine_dvd_counterexample",
+        "lean_theorem": "CarmichaelChallenge.fortynine_dvd_counterexample",
+        "conditional_witness": "CarmichaelSanity.fortynine_dvd_counterexample_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-017-fortythree_sq_dvd_counterexample",
+        "lean_theorem": "CarmichaelChallenge.fortythree_sq_dvd_counterexample",
+        "conditional_witness": "CarmichaelSanity.fortythree_sq_dvd_counterexample_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-019-step_6k_plus_1",
+        "lean_theorem": "CarmichaelChallenge.step_6k_plus_1",
+        "conditional_witness": "CarmichaelSanity.step_6k_plus_1_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-020-step_case1_12k_plus_1",
+        "lean_theorem": "CarmichaelChallenge.step_case1_12k_plus_1",
+        "conditional_witness": "CarmichaelSanity.step_case1_12k_plus_1_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-021-step_case2_18k_plus_1",
+        "lean_theorem": "CarmichaelChallenge.step_case2_18k_plus_1",
+        "conditional_witness": "CarmichaelSanity.step_case2_18k_plus_1_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-022-thirteen_sq_dvd_case1",
+        "lean_theorem": "CarmichaelChallenge.thirteen_sq_dvd_case1",
+        "conditional_witness": "CarmichaelSanity.thirteen_sq_dvd_case1_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-023-carmichael_case_split",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case_split",
+        "conditional_witness": "CarmichaelSanity.carmichael_case_split_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-024-forcedCase1_sound",
+        "lean_theorem": "CarmichaelChallenge.forcedCase1_sound",
+        "conditional_witness": "CarmichaelSanity.forcedCase1_sound_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-025-forcedCase2_sound",
+        "lean_theorem": "CarmichaelChallenge.forcedCase2_sound",
+        "conditional_witness": "CarmichaelSanity.forcedCase2_sound_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-026-base_mul_prod_sq_dvd_case1",
+        "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd_case1",
+        "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_case1_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-027-base_mul_prod_sq_dvd_case2",
+        "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd_case2",
+        "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_case2_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-028-base_mul_prod_sq_dvd",
+        "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd",
+        "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-032-case1_bound_from_certificate",
+        "lean_theorem": "CarmichaelChallenge.case1_bound_from_certificate",
+        "conditional_witness": "CarmichaelSanity.case1_bound_from_certificate_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-033-case2_bound_from_certificate",
+        "lean_theorem": "CarmichaelChallenge.case2_bound_from_certificate",
+        "conditional_witness": "CarmichaelSanity.case2_bound_from_certificate_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-034-carmichael_bound_from_certificate",
+        "lean_theorem": "CarmichaelChallenge.carmichael_bound_from_certificate",
+        "conditional_witness": "CarmichaelSanity.carmichael_bound_from_certificate_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-035-carmichael_bound_strict_from_certificate",
+        "lean_theorem": "CarmichaelChallenge.carmichael_bound_strict_from_certificate",
+        "conditional_witness": "CarmichaelSanity.carmichael_bound_strict_from_certificate_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-036-carmichael_case1_exact_dvd",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case1_exact_dvd",
+        "conditional_witness": "CarmichaelSanity.carmichael_case1_exact_dvd_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-037-carmichael_case1_ge_10_pow_37",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case1_ge_10_pow_37",
+        "conditional_witness": "CarmichaelSanity.carmichael_case1_ge_10_pow_37_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-038-carmichael_case2_exact_dvd",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case2_exact_dvd",
+        "conditional_witness": "CarmichaelSanity.carmichael_case2_exact_dvd_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-039-carmichael_case2_ge_10_pow_41",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case2_ge_10_pow_41",
+        "conditional_witness": "CarmichaelSanity.carmichael_case2_ge_10_pow_41_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-040-carmichael_counterexample_ge_10_pow_37",
+        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_ge_10_pow_37",
+        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_ge_10_pow_37_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-041-carmichael_counterexample_gt_10_pow_37",
+        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_37",
+        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_37_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-044-pomerance_sufficient_condition",
+        "lean_theorem": "CarmichaelChallenge.pomerance_sufficient_condition",
+        "conditional_witness": "CarmichaelSanity.pomerance_sufficient_condition_cond",
+        "open_problem": "CarmichaelChallenge.NoPomeranceNumber",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-045-pomerance_conjecture_excludes_pomerance_numbers",
+        "lean_theorem": "CarmichaelChallenge.pomerance_conjecture_excludes_pomerance_numbers",
+        "conditional_witness": "CarmichaelSanity.pomerance_conjecture_excludes_pomerance_numbers_cond",
+        "open_problem": "CarmichaelChallenge.PomeranceConjectureFails",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-046-isReduced_of_isMinimal",
+        "lean_theorem": "CarmichaelChallenge.isReduced_of_isMinimal",
+        "conditional_witness": "CarmichaelSanity.isReduced_of_isMinimal_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-047-exists_minimal_counterexample",
+        "lean_theorem": "CarmichaelChallenge.exists_minimal_counterexample",
+        "conditional_witness": "CarmichaelSanity.exists_minimal_counterexample_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-048-exists_reduced_counterexample_dvd",
+        "lean_theorem": "CarmichaelChallenge.exists_reduced_counterexample_dvd",
+        "conditional_witness": "CarmichaelSanity.exists_reduced_counterexample_dvd_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-049-not_eight_dvd_of_reduced",
+        "lean_theorem": "CarmichaelChallenge.not_eight_dvd_of_reduced",
+        "conditional_witness": "CarmichaelSanity.not_eight_dvd_of_reduced_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-050-exact_four_dvd_of_reduced",
+        "lean_theorem": "CarmichaelChallenge.exact_four_dvd_of_reduced",
+        "conditional_witness": "CarmichaelSanity.exact_four_dvd_of_reduced_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-051-not_fermat_prime_dvd_of_reduced",
+        "lean_theorem": "CarmichaelChallenge.not_fermat_prime_dvd_of_reduced",
+        "conditional_witness": "CarmichaelSanity.not_fermat_prime_dvd_of_reduced_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-052-fermat_primes_not_dvd_of_reduced",
+        "lean_theorem": "CarmichaelChallenge.fermat_primes_not_dvd_of_reduced",
+        "conditional_witness": "CarmichaelSanity.fermat_primes_not_dvd_of_reduced_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-053-minimal_counterexample_structure",
+        "lean_theorem": "CarmichaelChallenge.minimal_counterexample_structure",
+        "conditional_witness": "CarmichaelSanity.minimal_counterexample_structure_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-054-erdos_mul_prime_counterexample_iff",
+        "lean_theorem": "CarmichaelChallenge.erdos_mul_prime_counterexample_iff",
+        "conditional_witness": "CarmichaelSanity.erdos_mul_prime_counterexample_iff_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-062-ford_product_split_counterexample",
+        "lean_theorem": "CarmichaelChallenge.ford_product_split_counterexample",
+        "conditional_witness": "CarmichaelSanity.ford_product_split_counterexample_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-063-nineteen_sq_dvd_case2",
+        "lean_theorem": "CarmichaelChallenge.nineteen_sq_dvd_case2",
+        "conditional_witness": "CarmichaelSanity.nineteen_sq_dvd_case2_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-064-step_case2b_54k_plus_1",
+        "lean_theorem": "CarmichaelChallenge.step_case2b_54k_plus_1",
+        "conditional_witness": "CarmichaelSanity.step_case2b_54k_plus_1_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2bCarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-065-klee_three_way_case_split",
+        "lean_theorem": "CarmichaelChallenge.klee_three_way_case_split",
+        "conditional_witness": "CarmichaelSanity.klee_three_way_case_split_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-066-no_k6_witness_implies_carmichael",
+        "lean_theorem": "CarmichaelChallenge.no_k6_witness_implies_carmichael",
+        "conditional_witness": "CarmichaelSanity.no_k6_witness_implies_carmichael_cond",
+        "open_problem": "CarmichaelChallenge.ExistsK6DivisibleTotientWitness",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-072-k10_lemma_A",
+        "lean_theorem": "CarmichaelChallenge.k10_lemma_A",
+        "conditional_witness": "CarmichaelSanity.k10_lemma_A_cond",
+        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-073-k10_witness_ge_32000",
+        "lean_theorem": "CarmichaelChallenge.k10_witness_ge_32000",
+        "conditional_witness": "CarmichaelSanity.k10_witness_ge_32000_cond",
+        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-075-k10DescentTree_sound",
+        "lean_theorem": "CarmichaelChallenge.k10DescentTree_sound",
+        "conditional_witness": "CarmichaelSanity.k10DescentTree_sound_cond",
+        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-076-k10_bound_from_rung_certificate",
+        "lean_theorem": "CarmichaelChallenge.k10_bound_from_rung_certificate",
+        "conditional_witness": "CarmichaelSanity.k10_bound_from_rung_certificate_cond",
+        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-078-carmichael_case1_gt_10_pow_10240",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case1_gt_10_pow_10240",
+        "conditional_witness": "CarmichaelSanity.carmichael_case1_gt_10_pow_10240_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-079-carmichael_case2_gt_10_pow_10117",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case2_gt_10_pow_10117",
+        "conditional_witness": "CarmichaelSanity.carmichael_case2_gt_10_pow_10117_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-080-carmichael_counterexample_gt_10_pow_10117",
+        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10117",
+        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10117_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-081-carmichael_counterexample_gt_10_pow_10000",
+        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10000",
+        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10000_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-082-carmichael_counterexample_gt_10_pow_1000",
+        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_1000",
+        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_1000_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-083-carmichael_counterexample_gt_10_pow_400",
+        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_400",
+        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_400_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-113-carmichael_case1_totient_gt_10_pow_10240",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case1_totient_gt_10_pow_10240",
+        "conditional_witness": "CarmichaelSanity.carmichael_case1_totient_gt_10_pow_10240_cond",
+        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-114-carmichael_case2_totient_gt_10_pow_10118",
+        "lean_theorem": "CarmichaelChallenge.carmichael_case2_totient_gt_10_pow_10118",
+        "conditional_witness": "CarmichaelSanity.carmichael_case2_totient_gt_10_pow_10118_cond",
+        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-116-carmichael_totient_gt_10_pow_10118",
+        "lean_theorem": "CarmichaelChallenge.carmichael_totient_gt_10_pow_10118",
+        "conditional_witness": "CarmichaelSanity.carmichael_totient_gt_10_pow_10118_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-117-carmichael_totient_gt_10_pow_10117",
+        "lean_theorem": "CarmichaelChallenge.carmichael_totient_gt_10_pow_10117",
+        "conditional_witness": "CarmichaelSanity.carmichael_totient_gt_10_pow_10117_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-119-carmichael_counterexample_gt_10_pow_10119",
+        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10119",
+        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10119_cond",
+        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
+        "kernel_bound": true
+      },
+      {
+        "claim_id": "claim-121-k10_divisible_totient_ge_10_pow_60",
+        "lean_theorem": "CarmichaelChallenge.k10_divisible_totient_ge_10_pow_60",
+        "conditional_witness": "CarmichaelSanity.k10_divisible_totient_ge_10_pow_60_cond",
+        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+        "kernel_bound": true
+      }
+    ],
+    "open_problems": [
+      {
+        "lean_def": "CarmichaelChallenge.CarmichaelConjecture",
+        "statement": "∀ (x : ℕ), ¬CarmichaelChallenge.IsCarmichaelCounterexample x",
+        "statement_sha256": "6e645e62713eded24e707090d1de3db39fa0a7eb259896ff0160adba1e385f2e"
+      },
+      {
+        "lean_def": "CarmichaelChallenge.ExistsK6DivisibleTotientWitness",
+        "statement": "∃ (m : ℕ), CarmichaelChallenge.IsDivisibleTotientWitness 6 m",
+        "statement_sha256": "4ec0716e27807642938c82f64264dcb26d643bf90e59faaad539842db63bc1f0"
+      },
+      {
+        "lean_def": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
+        "statement": "∀ (x : ℕ), ¬(CarmichaelChallenge.IsCarmichaelCounterexample x ∧ ¬27 ∣ x)",
+        "statement_sha256": "9f32490443fdf362a4d59d21a0638512322bdf9eef9bc6a26b0f9c6c6f72f68b"
+      },
+      {
+        "lean_def": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
+        "statement": "∀ (x : ℕ), ¬(CarmichaelChallenge.IsCarmichaelCounterexample x ∧ 27 ∣ x)",
+        "statement_sha256": "ed6381099991df0e2904c07f22d3ef4dd73a3b33bc1ddd50e3dbc7829f07e461"
+      },
+      {
+        "lean_def": "CarmichaelChallenge.NoCase2bCarmichaelCounterexample",
+        "statement": "∀ (x : ℕ), ¬(CarmichaelChallenge.IsCarmichaelCounterexample x ∧ 81 ∣ x)",
+        "statement_sha256": "4ae18d411d4bf4a97c535cb3a218a1bc0a57b38aa93225bdf34c2ed80bad275d"
+      },
+      {
+        "lean_def": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
+        "statement": "∀ (m : ℕ), ¬CarmichaelChallenge.IsDivisibleTotientWitness 10 m",
+        "statement_sha256": "b6c5e762f7e151af4856d7bd7befdaed549751d04054f42f2f04624c34a676d7"
+      },
+      {
+        "lean_def": "CarmichaelChallenge.NoPomeranceNumber",
+        "statement": "∀ (x : ℕ), ¬(0 < x ∧ ∀ (p : ℕ), Nat.Prime p → p - 1 ∣ x.totient → p ^ 2 ∣ x)",
+        "statement_sha256": "68f13ff579afb3b8b0fdd6abcd1d61bf2793beaa0763fb3da918d0b7e64d459a"
+      },
+      {
+        "lean_def": "CarmichaelChallenge.PomeranceConjectureFails",
+        "statement": "¬∀ (S : Finset ℕ), S.Nonempty → (∀ q ∈ S, Nat.Prime q) → ∃ (p : ℕ), Nat.Prime p ∧ p ∉ S ∧ p - 1 ∣ ∏ q ∈ S, q * (q - 1)",
+        "statement_sha256": "1658351dd6b656fc7bd76881ab8730d0029f33ee57787c88e7d136b57e26cf2b"
+      }
+    ]
+  },
+  "declarations_verified": 176,
+  "axioms_stdout_sha256": "b00112f1039cc06fd3feccd5a4de578e204e391a837bdb16b30c45e003f122f1",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -6432,3286 +9714,5 @@
         "proposition": "∃ (x : ℕ) (_ : CarmichaelChallenge.IsCarmichaelCounterexample x) (_ : ¬27 ∣ x), True"
       }
     }
-  },
-  "target": "CarmichaelTotient",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "CarmichaelTotient/Sanity.lean",
-  "source_files": 81,
-  "sources_sha256": "8aa41c47efd90b0ce6bc309dbb22cd6f6f2c69ecdef3021c984051162a0bf434",
-  "per_file_sha256": {
-    "CarmichaelTotient.lean": "79d36d4274e45e7ae595c0f968e3f63fa6d7297b3a347711fe8ff8aeb430ce79",
-    "CarmichaelTotient/Carmichael1922.lean": "a5291e02b8d977dd1f37768fa8547cc8e8bc335df236a2ba066e1e5670c067c0",
-    "CarmichaelTotient/CaseRules.lean": "b35b563b2fb21ebc05defb05b38081922854cbbbf9f5f3b12419267f6235d8c5",
-    "CarmichaelTotient/K10ForestCert01.lean": "7a3cf2487d04086f01287c43976c2d64a051fdb8ab7c2404c1307b3ab215d847",
-    "CarmichaelTotient/K10ForestCert02.lean": "2d19cffccb3906211126e0e22ecf3cd8392e6a5ec74407d92c8bdbdea69ba082",
-    "CarmichaelTotient/K10ForestCert03.lean": "a078bfda1934ea83b9c9fe6c7393d1f097bdd2ae8553f12c47a6b94e2445472c",
-    "CarmichaelTotient/K10ForestCert04.lean": "41da85e4ee00bfaae79c94bc4be3acd92b5101019a157f65461a060e15ce6157",
-    "CarmichaelTotient/K10ForestCert05.lean": "b32ec57e2bdd2faa9be405f32a04498eac4a2be9feb99df7e0d788d462d47e9e",
-    "CarmichaelTotient/K10ForestCert06.lean": "69537056b815de947e73e556ba6cdc1480fb9cad7db7968b4e52e3615962681a",
-    "CarmichaelTotient/K10ForestCert07.lean": "3e97ca4e1aba7c3d4b85dba6fe7ddd278ed91be529d385547b7678664433123d",
-    "CarmichaelTotient/K10ForestCert08.lean": "dd21acb62159c74a3fb60c31670e39445b3a04927bf85ff2c5d6734d5f73e90a",
-    "CarmichaelTotient/K10ForestCert09.lean": "cfe4d8189043d964c4806a6d4d060a6c103d19b81ade620e5fa8980c22d3991b",
-    "CarmichaelTotient/K10ForestCert10.lean": "78299679414256695a993f92c7a95eff1192d09894382063d5d63e0225937db8",
-    "CarmichaelTotient/K10ForestCert11.lean": "4d0d5d345a69913f4df5dc08e4981660b9840dd67a38ee6b27276bf26dd5f5a4",
-    "CarmichaelTotient/K10ForestCert12.lean": "993eff38e422f63a679350c9b4e2682e98e1f5fec3780547bd2cdd8932ca3e0f",
-    "CarmichaelTotient/K10ForestCert13.lean": "ca0842d133ebae37f529255fa66f47ee4229ad8cd80185df72ef52377ec7196a",
-    "CarmichaelTotient/K10ForestCert14.lean": "1293e06a69116067e54e3cbe4f0759d19bdc53908bb407a98da24f871ca77064",
-    "CarmichaelTotient/K10ForestCert15.lean": "258fc204be29b518f94feec8a5ce06bad1914002d79bd35d08e3ba82ba53f046",
-    "CarmichaelTotient/K10ForestCert16.lean": "56ccae15dcbaf06e391e6ba17cd2ae2ca37da81e91f27c6d30f3f4e6542fe001",
-    "CarmichaelTotient/K10ForestCert17.lean": "2c47e322412e1cedf26727aaa7755cd3e3550e7dec02fda18bfb7c521fd7b628",
-    "CarmichaelTotient/K10ForestCert18.lean": "39c402f9f9db8201db3297062d862d8400410149ecf5021a5d5651f2994da634",
-    "CarmichaelTotient/K10ForestCert19.lean": "7a78ca343d9b24aa6254e9d7a44fc4ba8c2cd25612e0491cb289d3e708b588da",
-    "CarmichaelTotient/K10ForestCert20.lean": "a58cd01618c042bfde837ef471c7d5a12af8595d3407ba8e882d0be41532bc90",
-    "CarmichaelTotient/K10ForestCert21.lean": "539252f19e0992d913274f1bbbcae4b1535d3b03656a3af32150e338f2837ea2",
-    "CarmichaelTotient/K10ForestCert22.lean": "499e2a11e5be662499430cea98045ec8654f45087398168b1794403f397f270d",
-    "CarmichaelTotient/K10ForestCert23.lean": "c970ba3abf129818265c9d8bb6f44294681f8f5b0f6d4c28aa5196a8cc4a742c",
-    "CarmichaelTotient/K10ForestCert24.lean": "b287e8c2d0db8aeac7f7d37e5e4c5fb41fd7bfa30c1e95a044ad26b106fcf8cd",
-    "CarmichaelTotient/K10ForestCert25.lean": "346d975ef6bc11ba3d2acf401f8ca86adb910b65d3e855e5f2d9cffff975f0a7",
-    "CarmichaelTotient/K10ForestCert26.lean": "ba0fe2f9daaa209a9a7b5c2f5e40301ccbf143d9a4937a1bc8dfb50f2fdca4c6",
-    "CarmichaelTotient/K10ForestCert27.lean": "327e6e7905a232b0c9f05fcaa033592eb5de2529e812f7ea64eef416a01c58f0",
-    "CarmichaelTotient/K10ForestCert28.lean": "a5ae4daedeb9dd99d25ed47d6707989883dca760d0c00262a11384c288005a42",
-    "CarmichaelTotient/K10ForestCert29.lean": "42b937313a06590f4285bc5ab3fe59a92c0d070ae2eb8c2f199f05f790fcef88",
-    "CarmichaelTotient/K10ForestCert30.lean": "c1d55f822a068511f9b5dd945e992b40577dcdeed77192bd4fc19252b6bc3839",
-    "CarmichaelTotient/K10ForestCert31.lean": "ed5c7561eeb7b8bb4a9b1c0080bbe3e4f38d31b343d7f1db32068b7aaf999113",
-    "CarmichaelTotient/K10ForestCert32.lean": "f1bb65d4496a6d407197920e69d95e3730830672d3b3a1befd1da4ed5445b673",
-    "CarmichaelTotient/K10ForestCert33.lean": "5afa9176eb63a691970bda7eaf3ffe1673db607ce679dec82653730da91799c1",
-    "CarmichaelTotient/K10ForestCert34.lean": "0920988d726d1dd541339e3f69e988c58976352ed6e5a667e71cb5d00c923dd5",
-    "CarmichaelTotient/K10ForestCert35.lean": "3a466a4d41ade78e04971115e098f1f016cb8536ee942c2a72422e618b92bc45",
-    "CarmichaelTotient/K10ForestCert36.lean": "969df99a9dfacd04bc60295642dc66f4e526669b7fe714ddf99033fb4ae4a494",
-    "CarmichaelTotient/K10ForestCert37.lean": "ef9a73c2fc9a0e5826cb49f8b345d581633d774db79bf07605c8ee9a7757f713",
-    "CarmichaelTotient/K10ForestCert38.lean": "4ce01a2105e5cea618d07b690fe8b236da45254307c595032f5dfb1d205b7f82",
-    "CarmichaelTotient/K10ForestCert39.lean": "c0a1cd8591cf238f15c7e98425ea1315fa0d4d0db1417be74532d65e098e6d00",
-    "CarmichaelTotient/K10ForestCert40.lean": "350d8945c91466c06a400b0156ba056f89faa31d9e65bcc243ff3913e678efbe",
-    "CarmichaelTotient/K10ForestCert41.lean": "000dd530c5954a36ef74d2566af0adf1e13fe4c1148cb18010e08759e347ee9a",
-    "CarmichaelTotient/K10ForestChecker.lean": "13cf372d6020de1fb2f01f73a74fd90ab0e8170cbee37e5eafb33196798f60c1",
-    "CarmichaelTotient/K10ForestCover.lean": "0870ce4a0b91fd33faf9a543d0b0704fa0692c4584113dd20632f50ed8ff1240",
-    "CarmichaelTotient/K10ForestCoverData.lean": "04e4f5d5ea5a37a52ec977ef4d265eec95b9204e3218d7673976ebbbdc3f0219",
-    "CarmichaelTotient/K10ForestKernel.lean": "525bc76b81a339db05a8a74ee76ce5d64a1596291fb1003767dbd38fcf58b501",
-    "CarmichaelTotient/K10ForestMain.lean": "2ee0c775d9fe58966d7f20e29ab8ef523d58990852cccf1348cbe27e65581196",
-    "CarmichaelTotient/K10ForestPrimeData1.lean": "26b0bfe829367211a6a03120bebac20738af143543122f4506e334c48cca4481",
-    "CarmichaelTotient/K10ForestPrimeData2.lean": "9ad3fd15902757402ddf4d57adb74cb303d2c6896f9af920db1c6327abb50af4",
-    "CarmichaelTotient/K10ForestPrimeData3.lean": "6e6cfa9d9264c9d1a8ca40e23e0dc9da782bb0aaee39e0955fab3e70ca0f79fd",
-    "CarmichaelTotient/K10ForestPrimeData4.lean": "fce53cd36ded3cffa5d209b5fde3157c06c9a917c29c737da5ca6960ed92eff7",
-    "CarmichaelTotient/K10ForestPrimeTable.lean": "7ae209b9fedd7d9812b68cff533709bff0d23ab70b20c56dfdb42977e1ba1405",
-    "CarmichaelTotient/K10ForestPrimes.lean": "64c1e338b3ae72780924d63ff22d2a4c7e5d9bfcb36424c510e81cdb0c2e3075",
-    "CarmichaelTotient/K10ForestPrimes01.lean": "4e38015b8a538efe25824c3820a525ad959646bfd2626f88c86a02b9c80319f5",
-    "CarmichaelTotient/K10ForestPrimes02.lean": "ab8a6b367b9a2dadd016a8ef13c85b9237946841499489e32c1c161f37b0cbf6",
-    "CarmichaelTotient/K10ForestPrimes03.lean": "006831e0f60696fd19e2706ca21cc47f00161b4fb9ee2a87915eb607e7a56336",
-    "CarmichaelTotient/K10ForestPrimes04.lean": "61a6a8840528c077807347fc998b4d25b352dc53f69ccd96f940ce56dac013e4",
-    "CarmichaelTotient/K10ForestPrimes05.lean": "bf571371f15b640f7d3e1578753dbc1724c90f18820bd1bf8f7ddf4d3f97b04c",
-    "CarmichaelTotient/K10ForestPrimes06.lean": "2f33ee8533a70f0a52321f93fdac7a80786523377e0812edb5cb68eef40471ba",
-    "CarmichaelTotient/K10ForestPrimes07.lean": "0ac2c3281017698a6c0f7825ed8afae4454de7ecf49c70aaa6693667f6ad0693",
-    "CarmichaelTotient/K10ForestPrimes08.lean": "154520d3f1745ff15d976cf3f192f0a21b861a7cfa7696d7a8956b81d99880da",
-    "CarmichaelTotient/K10ForestPrimes09.lean": "e3d99205996d78c0e2474d58b40eced218ff8c760e4abb0f15f908ac1a011375",
-    "CarmichaelTotient/K10ForestPrimes10.lean": "cf9cb08efec7e0b4fe466a2c9307096cf9159000f1582819bfd31d956601d19c",
-    "CarmichaelTotient/K10ForestPrimes11.lean": "c8dbe83a80cc1ce5d808a6c75126497c4ea848ed5fa857acb527782dab537532",
-    "CarmichaelTotient/K10ForestPrimes12.lean": "1c26ebb590bb7e2ad4767b8e78cb72924e69140186e9de8b370df3341337e71f",
-    "CarmichaelTotient/K10ForestPrimes13.lean": "73946fb867d39b4c29c7577612ccb24c8097b8f3b7afe3fb36879848c0aa23cb",
-    "CarmichaelTotient/K10ForestPrimes14.lean": "2834955cb791448e84ef9023043837bf7195a7e276973eb578c739e14a0937ff",
-    "CarmichaelTotient/K10ForestPrimes15.lean": "84c3f51c6004a6870b4776bd1bb67275e57cd868a6917ef10a1ade69830574bb",
-    "CarmichaelTotient/Lemma72.lean": "7a3d2e7e3b258cf6ead6fb56859c932f88dda75212193fdbd38a39d8dd97462c",
-    "CarmichaelTotient/MaxLean.lean": "d37707543caf83d90729f6182ca3851a65422b8227081a4292399e5b3276c0d5",
-    "CarmichaelTotient/ReciprocalSum.lean": "dd4951ab69683c4a1f5f3fe84edaef71f676a7c53afb79f30d7475d7ac8acb62",
-    "CarmichaelTotient/Sanity.lean": "1858e9693936cf452a182f3e1eef0751a96007b7d90b99a97d4cf7cafe577738",
-    "CarmichaelTotient/Seeds100B.lean": "9631d32f8e76b3ab2319caf3e4de1e50bb4208d2bc8cdf2cc120edb44fc7db39",
-    "CarmichaelTotient/StructuralAndPomerance.lean": "f1f9ec8c36a7dbec233089e29992e5b657e42f645bba3e4e51b61e0dc9936543",
-    "CarmichaelTotient/TreeAndKleeBounds.lean": "9f6a66e5c669baf3f41facabb2bea361e7ada93a88c2c706e6c45795ce39d2ae",
-    "CarmichaelTotient/ValuationTree.lean": "22426754658934380cfe70af08fa7c8fd2112d36b99b27eb16bc2f50289d9120",
-    "CarmichaelTotient/ValueAndDensityTransfer.lean": "5ca1c66990a05df34960c5bff6bbc4f27a12ab2fe3ffa5534e02360a3f1a6283",
-    "CarmichaelTotient/Verify.lean": "eb726bda9570ee961c1b6c115c15480333f5af2d2f11522fd0e31dfe3f0f197b",
-    "CarmichaelTotient/VerifyDraft5.lean": "0b676d01a11130ed41f90a10e890e69c23dcd480c0f9c1099d52e2d254118ef3"
-  },
-  "inputs_sha256": {
-    "CarmichaelTotient/Verify.lean": "eb726bda9570ee961c1b6c115c15480333f5af2d2f11522fd0e31dfe3f0f197b",
-    "CarmichaelTotient.lean": "79d36d4274e45e7ae595c0f968e3f63fa6d7297b3a347711fe8ff8aeb430ce79",
-    "CarmichaelTotient/Carmichael1922.lean": "a5291e02b8d977dd1f37768fa8547cc8e8bc335df236a2ba066e1e5670c067c0",
-    "CarmichaelTotient/CaseRules.lean": "b35b563b2fb21ebc05defb05b38081922854cbbbf9f5f3b12419267f6235d8c5",
-    "CarmichaelTotient/Lemma72.lean": "7a3d2e7e3b258cf6ead6fb56859c932f88dda75212193fdbd38a39d8dd97462c",
-    "CarmichaelTotient/StructuralAndPomerance.lean": "f1f9ec8c36a7dbec233089e29992e5b657e42f645bba3e4e51b61e0dc9936543",
-    "CarmichaelTotient/TreeAndKleeBounds.lean": "9f6a66e5c669baf3f41facabb2bea361e7ada93a88c2c706e6c45795ce39d2ae",
-    "CarmichaelTotient/ValuationTree.lean": "22426754658934380cfe70af08fa7c8fd2112d36b99b27eb16bc2f50289d9120",
-    "CarmichaelTotient/ValueAndDensityTransfer.lean": "5ca1c66990a05df34960c5bff6bbc4f27a12ab2fe3ffa5534e02360a3f1a6283",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "9165534869bb0c76841f4bd33d3010956b1b0049e0483f4a868ca66e23512db3"
-  },
-  "per_file_code_signatures": {
-    "CarmichaelTotient.lean": {
-      "code_sha256": "5760ca4354e5cab4f096428fc8c3b163b56cd91b202f8dc39af2f65a39cf4f42",
-      "code_lines": 8,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/Carmichael1922.lean": {
-      "code_sha256": "61ac44ee46d7b5334044651acc4236299dbf6499d040245805cb714b5c6038ea",
-      "code_lines": 387,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "mod_doc"
-        ],
-        [
-          171,
-          false,
-          "mod_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ],
-        [
-          244,
-          false,
-          "decl_doc"
-        ],
-        [
-          252,
-          false,
-          "decl_doc"
-        ],
-        [
-          259,
-          false,
-          "mod_doc"
-        ],
-        [
-          259,
-          false,
-          "decl_doc"
-        ],
-        [
-          323,
-          false,
-          "decl_doc"
-        ],
-        [
-          331,
-          false,
-          "decl_doc"
-        ],
-        [
-          338,
-          false,
-          "mod_doc"
-        ],
-        [
-          338,
-          false,
-          "decl_doc"
-        ],
-        [
-          344,
-          false,
-          "mod_doc"
-        ],
-        [
-          344,
-          false,
-          "decl_doc"
-        ],
-        [
-          380,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/CaseRules.lean": {
-      "code_sha256": "7cf666c96a6c1931b0bf863dbd912251ed1c049daa7c60ad16704499d02c99c1",
-      "code_lines": 709,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "mod_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          122,
-          false,
-          "decl_doc"
-        ],
-        [
-          152,
-          false,
-          "decl_doc"
-        ],
-        [
-          160,
-          false,
-          "decl_doc"
-        ],
-        [
-          188,
-          false,
-          "mod_doc"
-        ],
-        [
-          188,
-          false,
-          "decl_doc"
-        ],
-        [
-          223,
-          false,
-          "decl_doc"
-        ],
-        [
-          284,
-          false,
-          "decl_doc"
-        ],
-        [
-          320,
-          false,
-          "decl_doc"
-        ],
-        [
-          324,
-          false,
-          "decl_doc"
-        ],
-        [
-          329,
-          false,
-          "mod_doc"
-        ],
-        [
-          329,
-          false,
-          "decl_doc"
-        ],
-        [
-          338,
-          false,
-          "decl_doc"
-        ],
-        [
-          347,
-          false,
-          "decl_doc"
-        ],
-        [
-          360,
-          false,
-          "decl_doc"
-        ],
-        [
-          373,
-          false,
-          "mod_doc"
-        ],
-        [
-          373,
-          false,
-          "decl_doc"
-        ],
-        [
-          399,
-          false,
-          "decl_doc"
-        ],
-        [
-          424,
-          false,
-          "decl_doc"
-        ],
-        [
-          428,
-          false,
-          "decl_doc"
-        ],
-        [
-          436,
-          false,
-          "mod_doc"
-        ],
-        [
-          436,
-          false,
-          "decl_doc"
-        ],
-        [
-          439,
-          false,
-          "decl_doc"
-        ],
-        [
-          446,
-          false,
-          "decl_doc"
-        ],
-        [
-          479,
-          false,
-          "decl_doc"
-        ],
-        [
-          514,
-          false,
-          "mod_doc"
-        ],
-        [
-          514,
-          false,
-          "decl_doc"
-        ],
-        [
-          605,
-          false,
-          "mod_doc"
-        ],
-        [
-          605,
-          false,
-          "decl_doc"
-        ],
-        [
-          621,
-          false,
-          "decl_doc"
-        ],
-        [
-          623,
-          false,
-          "decl_doc"
-        ],
-        [
-          639,
-          false,
-          "decl_doc"
-        ],
-        [
-          641,
-          false,
-          "decl_doc"
-        ],
-        [
-          644,
-          false,
-          "decl_doc"
-        ],
-        [
-          646,
-          false,
-          "decl_doc"
-        ],
-        [
-          657,
-          false,
-          "decl_doc"
-        ],
-        [
-          668,
-          false,
-          "decl_doc"
-        ],
-        [
-          676,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert01.lean": {
-      "code_sha256": "cbc0904648cf0c0fd0624e30d993bb50e631b79423cc25244452aa3e47729030",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert02.lean": {
-      "code_sha256": "e6a971457a2d4d4f318473e7b3d3f260b1f3fce424a89536ea1bd797ce5d06da",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert03.lean": {
-      "code_sha256": "0819e86a622028f85fa4a75410360d5ee4a9d137a2eea94abff1abcd47b54b13",
-      "code_lines": 57,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert04.lean": {
-      "code_sha256": "020eccfb7d10d4d7d9eda113a33a13b527412856dd33bf250ddc470b239647e4",
-      "code_lines": 10,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert05.lean": {
-      "code_sha256": "3869ecc08a716708d402f937fdd3d58edb41d753618cafb3f8fde9efe0ac58b8",
-      "code_lines": 10,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert06.lean": {
-      "code_sha256": "4432d6cdeb9e49b53d22da0e95d79d261a162f40e9e694859a18305355953b59",
-      "code_lines": 10,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert07.lean": {
-      "code_sha256": "2815f8b02d21ec5bf560f450c0c14a482272d8cb8590f6b323370f2ed2ade51a",
-      "code_lines": 12,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert08.lean": {
-      "code_sha256": "dcdf3b8da21f007e38d3247bf10f2a02baa9a7305b97ee8f44c1ad6eed6cf13e",
-      "code_lines": 17,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert09.lean": {
-      "code_sha256": "1e2408cd22184aa114f6bf0e0ad78502102f270038b12b59d2fb69802cfc02d9",
-      "code_lines": 25,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert10.lean": {
-      "code_sha256": "49e0109a0a59d5cd62c8b75bf5e3d89a87212d9e9cc1153000d553ea838a5343",
-      "code_lines": 13,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert11.lean": {
-      "code_sha256": "03c903f71b6f5037c47c40bb1ba4087c3a0c973db61932830dca40e5035d6c9c",
-      "code_lines": 24,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert12.lean": {
-      "code_sha256": "45f1d4ce028d7fede74416986ced7628c7b7a1f31895c64ca4fe72133a57d9b2",
-      "code_lines": 12,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert13.lean": {
-      "code_sha256": "75672c8c3157823f8ac128cdc989c04399fffe2832f3ded475150a7eba85e33b",
-      "code_lines": 20,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert14.lean": {
-      "code_sha256": "07beed8addee4553fd1df0308d86a41f9e12643da429a96fda35dbf14661d9b1",
-      "code_lines": 38,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert15.lean": {
-      "code_sha256": "257b56161eb7f2549086b2be90579439c1d6d979e65f0d1dd3b33b5439580c4b",
-      "code_lines": 13,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert16.lean": {
-      "code_sha256": "e1b7e3cbe6aa7997b7299a7239d5b244b8ff1f5941fa3c57ef22d6944f97b07e",
-      "code_lines": 27,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert17.lean": {
-      "code_sha256": "914cf497ec8ea9346eff75970e638dce88f4acbf8183428e3a4c9e8aaf858b24",
-      "code_lines": 28,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert18.lean": {
-      "code_sha256": "b9b36c07a2b0a6166b033936ceeeee6706884ab1847b6643de8fc22bf1ddf081",
-      "code_lines": 31,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert19.lean": {
-      "code_sha256": "a68517d1e32a9792fcd77e7bb80140bdaa1e93e96b93f1469d414db837aca8ae",
-      "code_lines": 41,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert20.lean": {
-      "code_sha256": "f68fcf2fa2fff48bbdf17ab5f5d8441c6117204be8d57953de7585ddee017501",
-      "code_lines": 37,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert21.lean": {
-      "code_sha256": "d12f6191dba23e37b18b968f7d3e5826ae362f8fe86295221cb7b6dc49b3d962",
-      "code_lines": 33,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert22.lean": {
-      "code_sha256": "e56f4695c582ed27f293e4aa0258c40ca79a19bf45dc32c99871555a34d0c91c",
-      "code_lines": 37,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert23.lean": {
-      "code_sha256": "1c4ba0351d45bee7ad262f5cad6e3c6b33c9e6bfdaac96359f4c40045b7b1c14",
-      "code_lines": 48,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert24.lean": {
-      "code_sha256": "5da8a6dfb5e7fe8adb8b5cc99675b683d32f23edde3a6c247c416b01ebe12833",
-      "code_lines": 36,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert25.lean": {
-      "code_sha256": "e8a9ea58e9bcf2f3b0866114f63d334f7ae7529508385bd42c14b657b14ca056",
-      "code_lines": 37,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert26.lean": {
-      "code_sha256": "e4681e205aa5b1f37519f18cb08ae21d6128483d5c93759547cd396e4ceb2e05",
-      "code_lines": 58,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert27.lean": {
-      "code_sha256": "05694473e5cfd3979f10e1b444bb5af7b13dce0ea704ddd96641666a0beaea9e",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert28.lean": {
-      "code_sha256": "5b51bbaa80e96c020f9060781919ed4b80bcf8188b9859135e272528a22a2cbc",
-      "code_lines": 60,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert29.lean": {
-      "code_sha256": "3d2c4b2dfef4eef57c59462d50120aa43cb168fda343352160f7cb7d1ed7e6af",
-      "code_lines": 56,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert30.lean": {
-      "code_sha256": "ad2eba56b6612709799e6442d472dde15cf9dabfe57e3396fe44325013ec54e1",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert31.lean": {
-      "code_sha256": "d7bbe3226b15866a8c5c47a7d73f1b06461a275ac22f9968b4fb13a04582d0cf",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert32.lean": {
-      "code_sha256": "a9ac05639328763610fc55828d96eb413ce9582f5760ed9d677d7764fa742d94",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert33.lean": {
-      "code_sha256": "f4155807bdaf01adbc87fd57ce9077713585cd9b569af40b55b569524c934ac5",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert34.lean": {
-      "code_sha256": "57029615d4dbbcf973986a7ff863e44d0bd6017e36635be336a91ea53f33ee56",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert35.lean": {
-      "code_sha256": "c62ec7593863cd20c6269c70e7c8096f2ebb5f35773f24f9420dd7fe4cf3c541",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert36.lean": {
-      "code_sha256": "abc20e78d7262094354028f877c181ba483c5b2d05e77fc3ecaa07417f7cf44f",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert37.lean": {
-      "code_sha256": "33c8bf5fe7ef984d3c2ed0b82eb1920f7139862b20761dea467ba9712b8e01f2",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert38.lean": {
-      "code_sha256": "ba0dcf169e9f075b200fcdde784bb245ab84cfbea00d00c6607c81cb42034f94",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert39.lean": {
-      "code_sha256": "58c685f8ec20026f5d857da803269b0014d68cdc2e9fd3cb28e04b156a62b2f2",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert40.lean": {
-      "code_sha256": "dd0ffe064f51c1e3520dbfb4a461ffca11aedef8511674a3c8346fd03c20173d",
-      "code_lines": 64,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCert41.lean": {
-      "code_sha256": "eb18f4bcfcff616b2e4e993945cb28be4a6d40e707c8cebe11d6a554d45ef43e",
-      "code_lines": 10,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestChecker.lean": {
-      "code_sha256": "a1984e022f0ebbf7664c25d666a3cffdf4d1bcccbc6a9fc95a82bb5279d9ad71",
-      "code_lines": 340,
-      "doc_slots": [
-        [
-          1,
-          false,
-          "mod_doc"
-        ],
-        [
-          3,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "mod_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "mod_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          116,
-          false,
-          "decl_doc"
-        ],
-        [
-          120,
-          false,
-          "decl_doc"
-        ],
-        [
-          123,
-          false,
-          "decl_doc"
-        ],
-        [
-          126,
-          false,
-          "decl_doc"
-        ],
-        [
-          129,
-          false,
-          "decl_doc"
-        ],
-        [
-          143,
-          false,
-          "decl_doc"
-        ],
-        [
-          160,
-          false,
-          "decl_doc"
-        ],
-        [
-          175,
-          false,
-          "decl_doc"
-        ],
-        [
-          187,
-          false,
-          "decl_doc"
-        ],
-        [
-          201,
-          false,
-          "decl_doc"
-        ],
-        [
-          213,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "mod_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          261,
-          false,
-          "decl_doc"
-        ],
-        [
-          265,
-          false,
-          "decl_doc"
-        ],
-        [
-          267,
-          false,
-          "decl_doc"
-        ],
-        [
-          270,
-          false,
-          "decl_doc"
-        ],
-        [
-          274,
-          false,
-          "decl_doc"
-        ],
-        [
-          278,
-          false,
-          "decl_doc"
-        ],
-        [
-          283,
-          false,
-          "decl_doc"
-        ],
-        [
-          288,
-          false,
-          "decl_doc"
-        ],
-        [
-          293,
-          false,
-          "decl_doc"
-        ],
-        [
-          300,
-          false,
-          "decl_doc"
-        ],
-        [
-          312,
-          false,
-          "decl_doc"
-        ],
-        [
-          323,
-          false,
-          "decl_doc"
-        ],
-        [
-          331,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCover.lean": {
-      "code_sha256": "089d1760fba46b53d1e76aa137ffe47da8883ad99aa728138eda04c5b9c6c1cf",
-      "code_lines": 75,
-      "doc_slots": [
-        [
-          43,
-          false,
-          "mod_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestCoverData.lean": {
-      "code_sha256": "24b68b441877fc565634345a09c174545e10e7ef84b38fc23fb2777187be9983",
-      "code_lines": 244,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestKernel.lean": {
-      "code_sha256": "487d20ad90064183eaa6328dc58e63574b83312451814838959610eab77b54f7",
-      "code_lines": 999,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          71,
-          false,
-          "mod_doc"
-        ],
-        [
-          198,
-          false,
-          "decl_doc"
-        ],
-        [
-          226,
-          false,
-          "decl_doc"
-        ],
-        [
-          245,
-          false,
-          "mod_doc"
-        ],
-        [
-          245,
-          false,
-          "decl_doc"
-        ],
-        [
-          673,
-          false,
-          "decl_doc"
-        ],
-        [
-          767,
-          false,
-          "mod_doc"
-        ],
-        [
-          767,
-          false,
-          "decl_doc"
-        ],
-        [
-          771,
-          false,
-          "decl_doc"
-        ],
-        [
-          955,
-          false,
-          "decl_doc"
-        ],
-        [
-          965,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestMain.lean": {
-      "code_sha256": "64c33b818ef8be6a131eacaa04d7367ed20489754ad0cd651c10f3ba7c01a976",
-      "code_lines": 33,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimeData1.lean": {
-      "code_sha256": "37074839c7ec325a3ac2088c99f21131e4c1415a6a38f879544b6c3a9b84add4",
-      "code_lines": 7,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimeData2.lean": {
-      "code_sha256": "54aa63769e90908c8b08bd53a659d225559b5d037a16b2035b061be758c641a9",
-      "code_lines": 7,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimeData3.lean": {
-      "code_sha256": "a6179e99ddb5c6dfa82d06d642e4849bf829ba766292c22dd6f5167a5b14f892",
-      "code_lines": 7,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimeData4.lean": {
-      "code_sha256": "b668f3ec56c2e7f385d70c8974977acea9b7366f269028b72b9e8474d7c20a52",
-      "code_lines": 7,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimeTable.lean": {
-      "code_sha256": "c24783f9e7e3eca121e8903ee51afc6fb1616efe21b381dfa3cbb396c83dd1db",
-      "code_lines": 14,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes.lean": {
-      "code_sha256": "a8da340e79fdea23a1bc8df4a62a02c8f98cef396250253a82ffe8a897c5e847",
-      "code_lines": 207,
-      "doc_slots": [
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          196,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes01.lean": {
-      "code_sha256": "20c930c6a77220e60a9648caba10a367a3e3a0806366c14f994070f3ebfa6bd8",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes02.lean": {
-      "code_sha256": "87c3264e969ddd57cc732ee3a9009c990cbd97473c64a9820519475180adeebd",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes03.lean": {
-      "code_sha256": "64dd827ef5db765ed299d33ea55c8755ab0ecbd4571f48dc7b304c79056b37ab",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes04.lean": {
-      "code_sha256": "f97b3efc4c3cf21101d06cf9f356baed6fced9f9ee6b2c57577f4431f6ebe192",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes05.lean": {
-      "code_sha256": "ac0f24b42e13fe056124a22daa32cdd1648faf380d2b94b35979188c9be05973",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes06.lean": {
-      "code_sha256": "0c13317684c5a6faf6f276dbc43d9ad37bb12a2ab8b9574b61beecbaef09dfad",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes07.lean": {
-      "code_sha256": "a127a304a007747df8a5748c27c9ef78d4de641c0e6a92b8a5ca240298e92f96",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes08.lean": {
-      "code_sha256": "197bd25a87e8ff4ff3c762184ffac37cdb237deee6c2ed6761e75b2af81e8d2b",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes09.lean": {
-      "code_sha256": "6a16eab48524160acb561d1e58702f5640fe2a0af505a8c9f24d80b46187dacd",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes10.lean": {
-      "code_sha256": "f59df8c40499783a6dce5c578c2f5f6fb5d30962e94c120cdc183f4868019fb2",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes11.lean": {
-      "code_sha256": "24ba042ceed7db7f1e81fd6f9731ffd5e0b0519dec63f9a7aec1edb7ab56fb7e",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes12.lean": {
-      "code_sha256": "5f31b9ab983fe99a9d68522d54eaaa3115a4f68896ccaa56234ede15ac245d62",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes13.lean": {
-      "code_sha256": "33a3ddf3af299992e15034109fda048ff7b33f1da2b79a129b1bbbbc41ad1838",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes14.lean": {
-      "code_sha256": "e049b281869ca848bdade37c7b033321bf9e34ea8a5fdb98247edd7633c29b3d",
-      "code_lines": 241,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/K10ForestPrimes15.lean": {
-      "code_sha256": "43819f2ef20c8821346ada4dd1a94bfedaafbc9c70fd2a3fe5bd9d6b66b7325f",
-      "code_lines": 87,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/Lemma72.lean": {
-      "code_sha256": "0d53a5910fab5417d9e4c0b67d7ae5a24243d167823ead469636d23b71fa8510",
-      "code_lines": 225,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          145,
-          false,
-          "decl_doc"
-        ],
-        [
-          187,
-          false,
-          "decl_doc"
-        ],
-        [
-          215,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/MaxLean.lean": {
-      "code_sha256": "eb98532c30255a7bde175a2a0af157de9d4cb455c4bbff268e1fdccbdc883ecb",
-      "code_lines": 5,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/ReciprocalSum.lean": {
-      "code_sha256": "ca12066d59527ba96b4bf12a07f1b4122c9f5372000f0e9aa1afd4b6e547a0d0",
-      "code_lines": 862,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "mod_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          150,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          262,
-          false,
-          "decl_doc"
-        ],
-        [
-          304,
-          false,
-          "decl_doc"
-        ],
-        [
-          335,
-          false,
-          "mod_doc"
-        ],
-        [
-          335,
-          false,
-          "decl_doc"
-        ],
-        [
-          378,
-          false,
-          "decl_doc"
-        ],
-        [
-          416,
-          false,
-          "decl_doc"
-        ],
-        [
-          472,
-          false,
-          "decl_doc"
-        ],
-        [
-          517,
-          false,
-          "decl_doc"
-        ],
-        [
-          537,
-          false,
-          "decl_doc"
-        ],
-        [
-          557,
-          false,
-          "decl_doc"
-        ],
-        [
-          559,
-          false,
-          "decl_doc"
-        ],
-        [
-          561,
-          false,
-          "decl_doc"
-        ],
-        [
-          598,
-          false,
-          "mod_doc"
-        ],
-        [
-          598,
-          false,
-          "decl_doc"
-        ],
-        [
-          602,
-          false,
-          "decl_doc"
-        ],
-        [
-          607,
-          false,
-          "decl_doc"
-        ],
-        [
-          655,
-          false,
-          "decl_doc"
-        ],
-        [
-          684,
-          false,
-          "decl_doc"
-        ],
-        [
-          718,
-          false,
-          "decl_doc"
-        ],
-        [
-          752,
-          false,
-          "decl_doc"
-        ],
-        [
-          753,
-          false,
-          "decl_doc"
-        ],
-        [
-          755,
-          false,
-          "decl_doc"
-        ],
-        [
-          757,
-          false,
-          "decl_doc"
-        ],
-        [
-          758,
-          false,
-          "decl_doc"
-        ],
-        [
-          759,
-          false,
-          "decl_doc"
-        ],
-        [
-          767,
-          false,
-          "decl_doc"
-        ],
-        [
-          775,
-          false,
-          "decl_doc"
-        ],
-        [
-          790,
-          false,
-          "decl_doc"
-        ],
-        [
-          805,
-          false,
-          "decl_doc"
-        ],
-        [
-          824,
-          false,
-          "decl_doc"
-        ],
-        [
-          827,
-          false,
-          "decl_doc"
-        ],
-        [
-          831,
-          false,
-          "decl_doc"
-        ],
-        [
-          835,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/Sanity.lean": {
-      "code_sha256": "9e1ef483d9182a5514f26d7fc812459a840ac63117f60e9e3768ef8f3e545979",
-      "code_lines": 953,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          143,
-          false,
-          "mod_doc"
-        ],
-        [
-          342,
-          false,
-          "mod_doc"
-        ],
-        [
-          531,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/Seeds100B.lean": {
-      "code_sha256": "26ceb658159f9564ce56d2ded560c3a4ee04bba5c359b2685ae98fcdd92bf1ff",
-      "code_lines": 439,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          148,
-          false,
-          "decl_doc"
-        ],
-        [
-          150,
-          false,
-          "decl_doc"
-        ],
-        [
-          293,
-          false,
-          "decl_doc"
-        ],
-        [
-          295,
-          false,
-          "mod_doc"
-        ],
-        [
-          418,
-          false,
-          "decl_doc"
-        ],
-        [
-          428,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/StructuralAndPomerance.lean": {
-      "code_sha256": "2dd70076657ed377be8a364bd95156752871c95cb1071f45fcdd08ee31b987fe",
-      "code_lines": 657,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "mod_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          219,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "mod_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ],
-        [
-          251,
-          false,
-          "decl_doc"
-        ],
-        [
-          253,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          260,
-          false,
-          "decl_doc"
-        ],
-        [
-          272,
-          false,
-          "decl_doc"
-        ],
-        [
-          310,
-          false,
-          "decl_doc"
-        ],
-        [
-          313,
-          false,
-          "decl_doc"
-        ],
-        [
-          430,
-          false,
-          "decl_doc"
-        ],
-        [
-          444,
-          false,
-          "decl_doc"
-        ],
-        [
-          450,
-          false,
-          "mod_doc"
-        ],
-        [
-          450,
-          false,
-          "decl_doc"
-        ],
-        [
-          487,
-          false,
-          "decl_doc"
-        ],
-        [
-          584,
-          false,
-          "decl_doc"
-        ],
-        [
-          605,
-          false,
-          "decl_doc"
-        ],
-        [
-          641,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/TreeAndKleeBounds.lean": {
-      "code_sha256": "c873ca1f5d90ffef745c21deafd2cb4a39428db96ac22ab662a353bda18a3005",
-      "code_lines": 772,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          99,
-          false,
-          "decl_doc"
-        ],
-        [
-          140,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          207,
-          false,
-          "decl_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          215,
-          false,
-          "decl_doc"
-        ],
-        [
-          216,
-          false,
-          "decl_doc"
-        ],
-        [
-          227,
-          false,
-          "decl_doc"
-        ],
-        [
-          233,
-          false,
-          "decl_doc"
-        ],
-        [
-          244,
-          false,
-          "decl_doc"
-        ],
-        [
-          416,
-          false,
-          "decl_doc"
-        ],
-        [
-          420,
-          false,
-          "decl_doc"
-        ],
-        [
-          424,
-          false,
-          "mod_doc"
-        ],
-        [
-          424,
-          false,
-          "decl_doc"
-        ],
-        [
-          434,
-          false,
-          "decl_doc"
-        ],
-        [
-          437,
-          false,
-          "decl_doc"
-        ],
-        [
-          539,
-          false,
-          "decl_doc"
-        ],
-        [
-          588,
-          false,
-          "decl_doc"
-        ],
-        [
-          637,
-          false,
-          "mod_doc"
-        ],
-        [
-          637,
-          false,
-          "decl_doc"
-        ],
-        [
-          656,
-          false,
-          "decl_doc"
-        ],
-        [
-          659,
-          false,
-          "decl_doc"
-        ],
-        [
-          679,
-          false,
-          "decl_doc"
-        ],
-        [
-          685,
-          false,
-          "decl_doc"
-        ],
-        [
-          688,
-          false,
-          "decl_doc"
-        ],
-        [
-          692,
-          false,
-          "decl_doc"
-        ],
-        [
-          695,
-          false,
-          "decl_doc"
-        ],
-        [
-          698,
-          false,
-          "decl_doc"
-        ],
-        [
-          702,
-          false,
-          "decl_doc"
-        ],
-        [
-          706,
-          false,
-          "decl_doc"
-        ],
-        [
-          716,
-          false,
-          "decl_doc"
-        ],
-        [
-          732,
-          false,
-          "decl_doc"
-        ],
-        [
-          748,
-          false,
-          "decl_doc"
-        ],
-        [
-          756,
-          false,
-          "decl_doc"
-        ],
-        [
-          761,
-          false,
-          "decl_doc"
-        ],
-        [
-          766,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/ValuationTree.lean": {
-      "code_sha256": "8d09edbed3c667f5a7c96ab3a78b3d9a0d7bacbf30d129e392f5d2434efe4b23",
-      "code_lines": 1383,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          21,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          76,
-          false,
-          "decl_doc"
-        ],
-        [
-          113,
-          false,
-          "decl_doc"
-        ],
-        [
-          118,
-          false,
-          "decl_doc"
-        ],
-        [
-          120,
-          false,
-          "decl_doc"
-        ],
-        [
-          128,
-          false,
-          "decl_doc"
-        ],
-        [
-          158,
-          false,
-          "decl_doc"
-        ],
-        [
-          216,
-          false,
-          "decl_doc"
-        ],
-        [
-          220,
-          false,
-          "decl_doc"
-        ],
-        [
-          249,
-          false,
-          "decl_doc"
-        ],
-        [
-          260,
-          false,
-          "mod_doc"
-        ],
-        [
-          260,
-          false,
-          "decl_doc"
-        ],
-        [
-          263,
-          false,
-          "decl_doc"
-        ],
-        [
-          277,
-          false,
-          "decl_doc"
-        ],
-        [
-          285,
-          false,
-          "decl_doc"
-        ],
-        [
-          339,
-          false,
-          "decl_doc"
-        ],
-        [
-          416,
-          false,
-          "decl_doc"
-        ],
-        [
-          418,
-          false,
-          "mod_doc"
-        ],
-        [
-          418,
-          false,
-          "decl_doc"
-        ],
-        [
-          432,
-          false,
-          "decl_doc"
-        ],
-        [
-          496,
-          false,
-          "decl_doc"
-        ],
-        [
-          588,
-          false,
-          "decl_doc"
-        ],
-        [
-          682,
-          false,
-          "decl_doc"
-        ],
-        [
-          702,
-          false,
-          "decl_doc"
-        ],
-        [
-          722,
-          false,
-          "decl_doc"
-        ],
-        [
-          756,
-          false,
-          "decl_doc"
-        ],
-        [
-          847,
-          false,
-          "decl_doc"
-        ],
-        [
-          985,
-          false,
-          "mod_doc"
-        ],
-        [
-          985,
-          false,
-          "decl_doc"
-        ],
-        [
-          987,
-          false,
-          "decl_doc"
-        ],
-        [
-          1014,
-          false,
-          "decl_doc"
-        ],
-        [
-          1074,
-          false,
-          "decl_doc"
-        ],
-        [
-          1088,
-          false,
-          "decl_doc"
-        ],
-        [
-          1095,
-          false,
-          "decl_doc"
-        ],
-        [
-          1212,
-          false,
-          "decl_doc"
-        ],
-        [
-          1215,
-          false,
-          "decl_doc"
-        ],
-        [
-          1244,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/ValueAndDensityTransfer.lean": {
-      "code_sha256": "8dee81081ab1b461029e0b36a4df82f7e505d80ab47733fe18bc3a65ee6e21aa",
-      "code_lines": 773,
-      "doc_slots": [
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          128,
-          false,
-          "mod_doc"
-        ],
-        [
-          128,
-          false,
-          "decl_doc"
-        ],
-        [
-          130,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          137,
-          false,
-          "decl_doc"
-        ],
-        [
-          141,
-          false,
-          "decl_doc"
-        ],
-        [
-          159,
-          false,
-          "decl_doc"
-        ],
-        [
-          169,
-          false,
-          "decl_doc"
-        ],
-        [
-          189,
-          false,
-          "decl_doc"
-        ],
-        [
-          320,
-          false,
-          "decl_doc"
-        ],
-        [
-          324,
-          false,
-          "decl_doc"
-        ],
-        [
-          343,
-          false,
-          "decl_doc"
-        ],
-        [
-          349,
-          false,
-          "decl_doc"
-        ],
-        [
-          387,
-          false,
-          "decl_doc"
-        ],
-        [
-          399,
-          false,
-          "decl_doc"
-        ],
-        [
-          412,
-          false,
-          "decl_doc"
-        ],
-        [
-          521,
-          false,
-          "decl_doc"
-        ],
-        [
-          574,
-          false,
-          "decl_doc"
-        ],
-        [
-          584,
-          false,
-          "mod_doc"
-        ],
-        [
-          584,
-          false,
-          "decl_doc"
-        ],
-        [
-          592,
-          false,
-          "decl_doc"
-        ],
-        [
-          600,
-          false,
-          "decl_doc"
-        ],
-        [
-          722,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/Verify.lean": {
-      "code_sha256": "539cfbb9319319b0258933ccf8fce841747b0a6de08743d15ca29997aa8f0f0b",
-      "code_lines": 178,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "CarmichaelTotient/VerifyDraft5.lean": {
-      "code_sha256": "a8c8c312dbd8b82a5a5034a404b6bb7d90888bf963fdcfd5af366b6bbd0a9f8e",
-      "code_lines": 415,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "9165534869bb0c76841f4bd33d3010956b1b0049e0483f4a868ca66e23512db3",
-    "lakefile.toml": "9eac97b60b417d15dd1a2bf7cfb85cb85fdecc47a691a2688df43f1a199bdc5c"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "CarmichaelSanity.four_dvd_of_cc",
-      "CarmichaelSanity.nine_dvd_of_cc",
-      "CarmichaelSanity.fortynine_dvd_of_cc",
-      "CarmichaelSanity.sampleBoundCert_digits",
-      "CarmichaelSanity.k10RungCert0",
-      "CarmichaelSanity.exists_minimal_of_exists_cc",
-      "CarmichaelSanity.reduced_of_minimal",
-      "CarmichaelSanity.IsCarmichaelCounterexample_pos",
-      "CarmichaelSanity.IsCarmichaelCounterexample_neg",
-      "CarmichaelSanity.IsReducedCounterexample_pos",
-      "CarmichaelSanity.IsReducedCounterexample_neg",
-      "CarmichaelSanity.IsMinimalCounterexample_pos",
-      "CarmichaelSanity.IsMinimalCounterexample_neg",
-      "CarmichaelSanity.rad_pos_test",
-      "CarmichaelSanity.rad_neg_test",
-      "CarmichaelSanity.IsDivisibleTotientWitness_pos",
-      "CarmichaelSanity.IsDivisibleTotientWitness_neg",
-      "CarmichaelSanity.IsTotientValue_pos",
-      "CarmichaelSanity.IsTotientValue_neg",
-      "CarmichaelSanity.V_pos_test",
-      "CarmichaelSanity.V_neg_test",
-      "CarmichaelSanity.V1_pos_test",
-      "CarmichaelSanity.V1_neg_test",
-      "CarmichaelSanity.VDiv_pos_test",
-      "CarmichaelSanity.VDiv_neg_test",
-      "CarmichaelSanity.ExactPowDvd_pos",
-      "CarmichaelSanity.ExactPowDvd_neg",
-      "CarmichaelSanity.ForcedCase1_pos",
-      "CarmichaelSanity.ForcedCase1_neg",
-      "CarmichaelSanity.ForcedCase2_pos",
-      "CarmichaelSanity.ForcedCase2_neg",
-      "CarmichaelSanity.Case1Certificate_pos",
-      "CarmichaelSanity.Case1Certificate_neg",
-      "CarmichaelSanity.Case1Certificate_digits_pos",
-      "CarmichaelSanity.Case1Certificate_digits_neg",
-      "CarmichaelSanity.Case2Certificate_pos",
-      "CarmichaelSanity.Case2Certificate_neg",
-      "CarmichaelSanity.Case2Certificate_digits_pos",
-      "CarmichaelSanity.Case2Certificate_digits_neg",
-      "CarmichaelSanity.CarmichaelBoundCertificate_pos",
-      "CarmichaelSanity.CarmichaelBoundCertificate_neg",
-      "CarmichaelSanity.CarmichaelBoundCertificate_digits_pos",
-      "CarmichaelSanity.CarmichaelBoundCertificate_digits_neg",
-      "CarmichaelSanity.ValConstraint_pos",
-      "CarmichaelSanity.ValConstraint_neg",
-      "CarmichaelSanity.ValConstraint_holds_pos",
-      "CarmichaelSanity.ValConstraint_holds_neg",
-      "CarmichaelSanity.isK10Root_pos",
-      "CarmichaelSanity.isK10Root_neg",
-      "CarmichaelSanity.K10DescentTree_pos",
-      "CarmichaelSanity.K10DescentTree_neg",
-      "CarmichaelSanity.K10RungCertificate_pos",
-      "CarmichaelSanity.K10RungCertificate_neg",
-      "CarmichaelSanity.ceilDiv_pos",
-      "CarmichaelSanity.ceilDiv_neg",
-      "CarmichaelSanity.listCeilSum_pos",
-      "CarmichaelSanity.listCeilSum_neg",
-      "CarmichaelSanity.atanhPoly_pos",
-      "CarmichaelSanity.atanhPoly_neg",
-      "CarmichaelSanity.CarmichaelConjecture_pos",
-      "CarmichaelSanity.CarmichaelConjecture_neg",
-      "CarmichaelSanity.NoCase1CarmichaelCounterexample_pos",
-      "CarmichaelSanity.NoCase1CarmichaelCounterexample_neg",
-      "CarmichaelSanity.NoCase2CarmichaelCounterexample_pos",
-      "CarmichaelSanity.NoCase2CarmichaelCounterexample_neg",
-      "CarmichaelSanity.NoCase2bCarmichaelCounterexample_pos",
-      "CarmichaelSanity.NoCase2bCarmichaelCounterexample_neg",
-      "CarmichaelSanity.NoPomeranceNumber_pos",
-      "CarmichaelSanity.NoPomeranceNumber_neg",
-      "CarmichaelSanity.PomeranceConjectureFails_pos",
-      "CarmichaelSanity.PomeranceConjectureFails_neg",
-      "CarmichaelSanity.ExistsK6DivisibleTotientWitness_pos",
-      "CarmichaelSanity.ExistsK6DivisibleTotientWitness_neg",
-      "CarmichaelSanity.NoK10DivisibleTotientWitness_pos",
-      "CarmichaelSanity.NoK10DivisibleTotientWitness_neg",
-      "CarmichaelSanity.totient_even_of_ge_three_nonvacuous",
-      "CarmichaelSanity.totient_two_mul_odd_nonvacuous",
-      "CarmichaelSanity.rad_pos_nonvacuous",
-      "CarmichaelSanity.dvd_rad_of_mem_primeFactors_nonvacuous",
-      "CarmichaelSanity.rad_dvd_self_nonvacuous",
-      "CarmichaelSanity.totient_mul_of_primes_dvd_nonvacuous",
-      "CarmichaelSanity.totient_div_of_dvd_div_rad_nonvacuous",
-      "CarmichaelSanity.digit_bound_of_bit_sum_nonvacuous",
-      "CarmichaelSanity.digit_bound_strict_of_bit_sum_nonvacuous",
-      "CarmichaelSanity.prime_of_lucas_witnesses_nonvacuous",
-      "CarmichaelSanity.totient_factorization_eq_nonvacuous",
-      "CarmichaelSanity.prime_dvd_totient_iff_nonvacuous",
-      "CarmichaelSanity.erdos_1958_totient_fiber_eq_nonvacuous",
-      "CarmichaelSanity.totient_eq_ten_iff_nonvacuous",
-      "CarmichaelSanity.exactPowDvd_or_succ_pow_dvd_nonvacuous",
-      "CarmichaelSanity.exactPowDvd_factorization_nonvacuous",
-      "CarmichaelSanity.coprime_div_of_exactPowDvd_nonvacuous",
-      "CarmichaelSanity.unitary_of_exactPowDvd_finset_nonvacuous",
-      "CarmichaelSanity.totient_prod_primes_nonvacuous",
-      "CarmichaelSanity.not_totient_odd_gt_one_nonvacuous",
-      "CarmichaelSanity.k10_witness_iff_nonvacuous",
-      "CarmichaelSanity.k10_nonroot_closed_nonvacuous",
-      "CarmichaelSanity.one_sub_sum_le_prod_one_sub_nonvacuous",
-      "CarmichaelSanity.totient_forcedDivisor_eq_real_nonvacuous",
-      "CarmichaelSanity.totient_value_gt_of_forced_primes_nonvacuous",
-      "CarmichaelSanity.totient_mul_of_prime_dvd_nonvacuous",
-      "CarmichaelSanity.totient_pow_mul_eq_nonvacuous",
-      "CarmichaelSanity.exists_max_pow_dvd_nonvacuous",
-      "CarmichaelSanity.ford_lemma_7_4_7_5_nonvacuous",
-      "CarmichaelSanity.primeCounting_le_V_nonvacuous",
-      "CarmichaelSanity.V_pos_nonvacuous",
-      "CarmichaelSanity.V1_le_two_mul_V_div_nonvacuous",
-      "CarmichaelSanity.frequently_V1_div_V_lt_nonvacuous",
-      "CarmichaelSanity.liminf_V1_div_V_le_two_div_min_nonvacuous",
-      "CarmichaelSanity.corollary_value_and_density_transfer_nonvacuous",
-      "CarmichaelSanity.inv_le_ceilDiv_div_nonvacuous",
-      "CarmichaelSanity.sum_inv_le_ceilDiv_sum_nonvacuous",
-      "CarmichaelSanity.finset_ceilSum_eq_listCeilSum_nonvacuous",
-      "CarmichaelSanity.sum_inv_toFinset_lt_of_listCeilSum_nonvacuous",
-      "CarmichaelSanity.sum_inv_le_card_div_min_nonvacuous",
-      "CarmichaelSanity.sum_powersetCard_prod_le_pow_nonvacuous",
-      "CarmichaelSanity.sum_Icc_pow_le_div_one_sub_nonvacuous",
-      "CarmichaelSanity.sum_inv_additional_primes_le_nonvacuous",
-      "CarmichaelSanity.reciprocal_sum_le_of_seed_decomposition_nonvacuous",
-      "CarmichaelSanity.reciprocal_sum_lt_half_of_seed_batch_nonvacuous",
-      "CarmichaelSanity.atanhPoly_le_log_ratio_nonvacuous",
-      "CarmichaelSanity.log_ratio_le_atanhPoly_add_nonvacuous",
-      "CarmichaelSanity.six_mul_ten_pow_lt_two_pow_of_margin_nonvacuous",
-      "CarmichaelSanity.twelve_mul_ten_pow_lt_two_pow_of_margin_nonvacuous",
-      "CarmichaelSanity.exists_cc_iff_not_conj",
-      "CarmichaelSanity.exists_case1_iff_not_noCase1",
-      "CarmichaelSanity.exists_case2_iff_not_noCase2",
-      "CarmichaelSanity.exists_k10_iff_not_noK10",
-      "CarmichaelSanity.four_dvd_counterexample_cond",
-      "CarmichaelSanity.nine_dvd_counterexample_cond",
-      "CarmichaelSanity.fortynine_dvd_counterexample_cond",
-      "CarmichaelSanity.fortythree_sq_dvd_counterexample_cond",
-      "CarmichaelSanity.carmichael_case_split_cond",
-      "CarmichaelSanity.carmichael_counterexample_ge_10_pow_37_cond",
-      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_37_cond",
-      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_400_cond",
-      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_1000_cond",
-      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10000_cond",
-      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10117_cond",
-      "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10119_cond",
-      "CarmichaelSanity.carmichael_totient_gt_10_pow_10117_cond",
-      "CarmichaelSanity.carmichael_totient_gt_10_pow_10118_cond",
-      "CarmichaelSanity.exists_reduced_counterexample_dvd_cond",
-      "CarmichaelSanity.klee_three_way_case_split_cond",
-      "CarmichaelSanity.exists_minimal_counterexample_cond",
-      "CarmichaelSanity.isReduced_of_isMinimal_cond",
-      "CarmichaelSanity.minimal_counterexample_structure_cond",
-      "CarmichaelSanity.not_eight_dvd_of_reduced_cond",
-      "CarmichaelSanity.exact_four_dvd_of_reduced_cond",
-      "CarmichaelSanity.fermat_primes_not_dvd_of_reduced_cond",
-      "CarmichaelSanity.not_fermat_prime_dvd_of_reduced_cond",
-      "CarmichaelSanity.base_mul_prod_sq_dvd_cond",
-      "CarmichaelSanity.base_mul_prod_sq_dvd_case1_cond",
-      "CarmichaelSanity.carmichael_bound_from_certificate_cond",
-      "CarmichaelSanity.carmichael_bound_strict_from_certificate_cond",
-      "CarmichaelSanity.step_6k_plus_1_cond",
-      "CarmichaelSanity.prime_dvd_of_ford_7_2_cond",
-      "CarmichaelSanity.ford_lemma_7_2_cond",
-      "CarmichaelSanity.prime_sq_dvd_of_ford_7_2_cond",
-      "CarmichaelSanity.prime_sq_dvd_of_pred_primes_dvd_cond",
-      "CarmichaelSanity.ford_product_split_counterexample_cond",
-      "CarmichaelSanity.erdos_mul_prime_counterexample_iff_cond",
-      "CarmichaelSanity.carmichael_case1_exact_dvd_cond",
-      "CarmichaelSanity.carmichael_case1_ge_10_pow_37_cond",
-      "CarmichaelSanity.carmichael_case1_gt_10_pow_10240_cond",
-      "CarmichaelSanity.carmichael_case1_totient_gt_10_pow_10240_cond",
-      "CarmichaelSanity.thirteen_sq_dvd_case1_cond",
-      "CarmichaelSanity.case1_bound_from_certificate_cond",
-      "CarmichaelSanity.forcedCase1_sound_cond",
-      "CarmichaelSanity.step_case1_12k_plus_1_cond",
-      "CarmichaelSanity.carmichael_case2_exact_dvd_cond",
-      "CarmichaelSanity.carmichael_case2_ge_10_pow_41_cond",
-      "CarmichaelSanity.carmichael_case2_gt_10_pow_10117_cond",
-      "CarmichaelSanity.carmichael_case2_totient_gt_10_pow_10118_cond",
-      "CarmichaelSanity.nineteen_sq_dvd_case2_cond",
-      "CarmichaelSanity.base_mul_prod_sq_dvd_case2_cond",
-      "CarmichaelSanity.case2_bound_from_certificate_cond",
-      "CarmichaelSanity.forcedCase2_sound_cond",
-      "CarmichaelSanity.step_case2_18k_plus_1_cond",
-      "CarmichaelSanity.step_case2b_54k_plus_1_cond",
-      "CarmichaelSanity.pomerance_sufficient_condition_cond",
-      "CarmichaelSanity.pomerance_conjecture_excludes_pomerance_numbers_cond",
-      "CarmichaelSanity.no_k6_witness_implies_carmichael_cond",
-      "CarmichaelSanity.k10_witness_ge_32000_cond",
-      "CarmichaelSanity.k10_divisible_totient_ge_10_pow_60_cond",
-      "CarmichaelSanity.k10_lemma_A_cond",
-      "CarmichaelSanity.k10DescentTree_sound_cond",
-      "CarmichaelSanity.k10_bound_from_rung_certificate_cond"
-    ],
-    "nonvacuous_witnesses": 49,
-    "positive_tests": 32,
-    "negative_tests": 107,
-    "errors": []
-  },
-  "conditional_on_open_problem": {
-    "class": "conditional-on-open-problem",
-    "claims": [
-      {
-        "claim_id": "claim-003-four_dvd_counterexample",
-        "lean_theorem": "CarmichaelChallenge.four_dvd_counterexample",
-        "conditional_witness": "CarmichaelSanity.four_dvd_counterexample_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-009-prime_dvd_of_ford_7_2",
-        "lean_theorem": "CarmichaelChallenge.prime_dvd_of_ford_7_2",
-        "conditional_witness": "CarmichaelSanity.prime_dvd_of_ford_7_2_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-010-prime_sq_dvd_of_pred_primes_dvd",
-        "lean_theorem": "CarmichaelChallenge.prime_sq_dvd_of_pred_primes_dvd",
-        "conditional_witness": "CarmichaelSanity.prime_sq_dvd_of_pred_primes_dvd_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-011-prime_sq_dvd_of_ford_7_2",
-        "lean_theorem": "CarmichaelChallenge.prime_sq_dvd_of_ford_7_2",
-        "conditional_witness": "CarmichaelSanity.prime_sq_dvd_of_ford_7_2_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-012-ford_lemma_7_2",
-        "lean_theorem": "CarmichaelChallenge.ford_lemma_7_2",
-        "conditional_witness": "CarmichaelSanity.ford_lemma_7_2_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-015-nine_dvd_counterexample",
-        "lean_theorem": "CarmichaelChallenge.nine_dvd_counterexample",
-        "conditional_witness": "CarmichaelSanity.nine_dvd_counterexample_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-016-fortynine_dvd_counterexample",
-        "lean_theorem": "CarmichaelChallenge.fortynine_dvd_counterexample",
-        "conditional_witness": "CarmichaelSanity.fortynine_dvd_counterexample_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-017-fortythree_sq_dvd_counterexample",
-        "lean_theorem": "CarmichaelChallenge.fortythree_sq_dvd_counterexample",
-        "conditional_witness": "CarmichaelSanity.fortythree_sq_dvd_counterexample_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-019-step_6k_plus_1",
-        "lean_theorem": "CarmichaelChallenge.step_6k_plus_1",
-        "conditional_witness": "CarmichaelSanity.step_6k_plus_1_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-020-step_case1_12k_plus_1",
-        "lean_theorem": "CarmichaelChallenge.step_case1_12k_plus_1",
-        "conditional_witness": "CarmichaelSanity.step_case1_12k_plus_1_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-021-step_case2_18k_plus_1",
-        "lean_theorem": "CarmichaelChallenge.step_case2_18k_plus_1",
-        "conditional_witness": "CarmichaelSanity.step_case2_18k_plus_1_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-022-thirteen_sq_dvd_case1",
-        "lean_theorem": "CarmichaelChallenge.thirteen_sq_dvd_case1",
-        "conditional_witness": "CarmichaelSanity.thirteen_sq_dvd_case1_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-023-carmichael_case_split",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case_split",
-        "conditional_witness": "CarmichaelSanity.carmichael_case_split_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-024-forcedCase1_sound",
-        "lean_theorem": "CarmichaelChallenge.forcedCase1_sound",
-        "conditional_witness": "CarmichaelSanity.forcedCase1_sound_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-025-forcedCase2_sound",
-        "lean_theorem": "CarmichaelChallenge.forcedCase2_sound",
-        "conditional_witness": "CarmichaelSanity.forcedCase2_sound_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-026-base_mul_prod_sq_dvd_case1",
-        "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd_case1",
-        "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_case1_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-027-base_mul_prod_sq_dvd_case2",
-        "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd_case2",
-        "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_case2_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-028-base_mul_prod_sq_dvd",
-        "lean_theorem": "CarmichaelChallenge.base_mul_prod_sq_dvd",
-        "conditional_witness": "CarmichaelSanity.base_mul_prod_sq_dvd_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-032-case1_bound_from_certificate",
-        "lean_theorem": "CarmichaelChallenge.case1_bound_from_certificate",
-        "conditional_witness": "CarmichaelSanity.case1_bound_from_certificate_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-033-case2_bound_from_certificate",
-        "lean_theorem": "CarmichaelChallenge.case2_bound_from_certificate",
-        "conditional_witness": "CarmichaelSanity.case2_bound_from_certificate_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-034-carmichael_bound_from_certificate",
-        "lean_theorem": "CarmichaelChallenge.carmichael_bound_from_certificate",
-        "conditional_witness": "CarmichaelSanity.carmichael_bound_from_certificate_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-035-carmichael_bound_strict_from_certificate",
-        "lean_theorem": "CarmichaelChallenge.carmichael_bound_strict_from_certificate",
-        "conditional_witness": "CarmichaelSanity.carmichael_bound_strict_from_certificate_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-036-carmichael_case1_exact_dvd",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case1_exact_dvd",
-        "conditional_witness": "CarmichaelSanity.carmichael_case1_exact_dvd_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-037-carmichael_case1_ge_10_pow_37",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case1_ge_10_pow_37",
-        "conditional_witness": "CarmichaelSanity.carmichael_case1_ge_10_pow_37_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-038-carmichael_case2_exact_dvd",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case2_exact_dvd",
-        "conditional_witness": "CarmichaelSanity.carmichael_case2_exact_dvd_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-039-carmichael_case2_ge_10_pow_41",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case2_ge_10_pow_41",
-        "conditional_witness": "CarmichaelSanity.carmichael_case2_ge_10_pow_41_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-040-carmichael_counterexample_ge_10_pow_37",
-        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_ge_10_pow_37",
-        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_ge_10_pow_37_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-041-carmichael_counterexample_gt_10_pow_37",
-        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_37",
-        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_37_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-044-pomerance_sufficient_condition",
-        "lean_theorem": "CarmichaelChallenge.pomerance_sufficient_condition",
-        "conditional_witness": "CarmichaelSanity.pomerance_sufficient_condition_cond",
-        "open_problem": "CarmichaelChallenge.NoPomeranceNumber",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-045-pomerance_conjecture_excludes_pomerance_numbers",
-        "lean_theorem": "CarmichaelChallenge.pomerance_conjecture_excludes_pomerance_numbers",
-        "conditional_witness": "CarmichaelSanity.pomerance_conjecture_excludes_pomerance_numbers_cond",
-        "open_problem": "CarmichaelChallenge.PomeranceConjectureFails",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-046-isReduced_of_isMinimal",
-        "lean_theorem": "CarmichaelChallenge.isReduced_of_isMinimal",
-        "conditional_witness": "CarmichaelSanity.isReduced_of_isMinimal_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-047-exists_minimal_counterexample",
-        "lean_theorem": "CarmichaelChallenge.exists_minimal_counterexample",
-        "conditional_witness": "CarmichaelSanity.exists_minimal_counterexample_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-048-exists_reduced_counterexample_dvd",
-        "lean_theorem": "CarmichaelChallenge.exists_reduced_counterexample_dvd",
-        "conditional_witness": "CarmichaelSanity.exists_reduced_counterexample_dvd_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-049-not_eight_dvd_of_reduced",
-        "lean_theorem": "CarmichaelChallenge.not_eight_dvd_of_reduced",
-        "conditional_witness": "CarmichaelSanity.not_eight_dvd_of_reduced_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-050-exact_four_dvd_of_reduced",
-        "lean_theorem": "CarmichaelChallenge.exact_four_dvd_of_reduced",
-        "conditional_witness": "CarmichaelSanity.exact_four_dvd_of_reduced_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-051-not_fermat_prime_dvd_of_reduced",
-        "lean_theorem": "CarmichaelChallenge.not_fermat_prime_dvd_of_reduced",
-        "conditional_witness": "CarmichaelSanity.not_fermat_prime_dvd_of_reduced_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-052-fermat_primes_not_dvd_of_reduced",
-        "lean_theorem": "CarmichaelChallenge.fermat_primes_not_dvd_of_reduced",
-        "conditional_witness": "CarmichaelSanity.fermat_primes_not_dvd_of_reduced_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-053-minimal_counterexample_structure",
-        "lean_theorem": "CarmichaelChallenge.minimal_counterexample_structure",
-        "conditional_witness": "CarmichaelSanity.minimal_counterexample_structure_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-054-erdos_mul_prime_counterexample_iff",
-        "lean_theorem": "CarmichaelChallenge.erdos_mul_prime_counterexample_iff",
-        "conditional_witness": "CarmichaelSanity.erdos_mul_prime_counterexample_iff_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-062-ford_product_split_counterexample",
-        "lean_theorem": "CarmichaelChallenge.ford_product_split_counterexample",
-        "conditional_witness": "CarmichaelSanity.ford_product_split_counterexample_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-063-nineteen_sq_dvd_case2",
-        "lean_theorem": "CarmichaelChallenge.nineteen_sq_dvd_case2",
-        "conditional_witness": "CarmichaelSanity.nineteen_sq_dvd_case2_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-064-step_case2b_54k_plus_1",
-        "lean_theorem": "CarmichaelChallenge.step_case2b_54k_plus_1",
-        "conditional_witness": "CarmichaelSanity.step_case2b_54k_plus_1_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2bCarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-065-klee_three_way_case_split",
-        "lean_theorem": "CarmichaelChallenge.klee_three_way_case_split",
-        "conditional_witness": "CarmichaelSanity.klee_three_way_case_split_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-066-no_k6_witness_implies_carmichael",
-        "lean_theorem": "CarmichaelChallenge.no_k6_witness_implies_carmichael",
-        "conditional_witness": "CarmichaelSanity.no_k6_witness_implies_carmichael_cond",
-        "open_problem": "CarmichaelChallenge.ExistsK6DivisibleTotientWitness",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-072-k10_lemma_A",
-        "lean_theorem": "CarmichaelChallenge.k10_lemma_A",
-        "conditional_witness": "CarmichaelSanity.k10_lemma_A_cond",
-        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-073-k10_witness_ge_32000",
-        "lean_theorem": "CarmichaelChallenge.k10_witness_ge_32000",
-        "conditional_witness": "CarmichaelSanity.k10_witness_ge_32000_cond",
-        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-075-k10DescentTree_sound",
-        "lean_theorem": "CarmichaelChallenge.k10DescentTree_sound",
-        "conditional_witness": "CarmichaelSanity.k10DescentTree_sound_cond",
-        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-076-k10_bound_from_rung_certificate",
-        "lean_theorem": "CarmichaelChallenge.k10_bound_from_rung_certificate",
-        "conditional_witness": "CarmichaelSanity.k10_bound_from_rung_certificate_cond",
-        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-078-carmichael_case1_gt_10_pow_10240",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case1_gt_10_pow_10240",
-        "conditional_witness": "CarmichaelSanity.carmichael_case1_gt_10_pow_10240_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-079-carmichael_case2_gt_10_pow_10117",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case2_gt_10_pow_10117",
-        "conditional_witness": "CarmichaelSanity.carmichael_case2_gt_10_pow_10117_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-080-carmichael_counterexample_gt_10_pow_10117",
-        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10117",
-        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10117_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-081-carmichael_counterexample_gt_10_pow_10000",
-        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10000",
-        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10000_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-082-carmichael_counterexample_gt_10_pow_1000",
-        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_1000",
-        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_1000_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-083-carmichael_counterexample_gt_10_pow_400",
-        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_400",
-        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_400_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-113-carmichael_case1_totient_gt_10_pow_10240",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case1_totient_gt_10_pow_10240",
-        "conditional_witness": "CarmichaelSanity.carmichael_case1_totient_gt_10_pow_10240_cond",
-        "open_problem": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-114-carmichael_case2_totient_gt_10_pow_10118",
-        "lean_theorem": "CarmichaelChallenge.carmichael_case2_totient_gt_10_pow_10118",
-        "conditional_witness": "CarmichaelSanity.carmichael_case2_totient_gt_10_pow_10118_cond",
-        "open_problem": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-116-carmichael_totient_gt_10_pow_10118",
-        "lean_theorem": "CarmichaelChallenge.carmichael_totient_gt_10_pow_10118",
-        "conditional_witness": "CarmichaelSanity.carmichael_totient_gt_10_pow_10118_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-117-carmichael_totient_gt_10_pow_10117",
-        "lean_theorem": "CarmichaelChallenge.carmichael_totient_gt_10_pow_10117",
-        "conditional_witness": "CarmichaelSanity.carmichael_totient_gt_10_pow_10117_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-119-carmichael_counterexample_gt_10_pow_10119",
-        "lean_theorem": "CarmichaelChallenge.carmichael_counterexample_gt_10_pow_10119",
-        "conditional_witness": "CarmichaelSanity.carmichael_counterexample_gt_10_pow_10119_cond",
-        "open_problem": "CarmichaelChallenge.CarmichaelConjecture",
-        "kernel_bound": true
-      },
-      {
-        "claim_id": "claim-121-k10_divisible_totient_ge_10_pow_60",
-        "lean_theorem": "CarmichaelChallenge.k10_divisible_totient_ge_10_pow_60",
-        "conditional_witness": "CarmichaelSanity.k10_divisible_totient_ge_10_pow_60_cond",
-        "open_problem": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
-        "kernel_bound": true
-      }
-    ],
-    "open_problems": [
-      {
-        "lean_def": "CarmichaelChallenge.CarmichaelConjecture",
-        "statement": "∀ (x : ℕ), ¬CarmichaelChallenge.IsCarmichaelCounterexample x",
-        "statement_sha256": "6e645e62713eded24e707090d1de3db39fa0a7eb259896ff0160adba1e385f2e"
-      },
-      {
-        "lean_def": "CarmichaelChallenge.ExistsK6DivisibleTotientWitness",
-        "statement": "∃ (m : ℕ), CarmichaelChallenge.IsDivisibleTotientWitness 6 m",
-        "statement_sha256": "4ec0716e27807642938c82f64264dcb26d643bf90e59faaad539842db63bc1f0"
-      },
-      {
-        "lean_def": "CarmichaelChallenge.NoCase1CarmichaelCounterexample",
-        "statement": "∀ (x : ℕ), ¬(CarmichaelChallenge.IsCarmichaelCounterexample x ∧ ¬27 ∣ x)",
-        "statement_sha256": "9f32490443fdf362a4d59d21a0638512322bdf9eef9bc6a26b0f9c6c6f72f68b"
-      },
-      {
-        "lean_def": "CarmichaelChallenge.NoCase2CarmichaelCounterexample",
-        "statement": "∀ (x : ℕ), ¬(CarmichaelChallenge.IsCarmichaelCounterexample x ∧ 27 ∣ x)",
-        "statement_sha256": "ed6381099991df0e2904c07f22d3ef4dd73a3b33bc1ddd50e3dbc7829f07e461"
-      },
-      {
-        "lean_def": "CarmichaelChallenge.NoCase2bCarmichaelCounterexample",
-        "statement": "∀ (x : ℕ), ¬(CarmichaelChallenge.IsCarmichaelCounterexample x ∧ 81 ∣ x)",
-        "statement_sha256": "4ae18d411d4bf4a97c535cb3a218a1bc0a57b38aa93225bdf34c2ed80bad275d"
-      },
-      {
-        "lean_def": "CarmichaelChallenge.NoK10DivisibleTotientWitness",
-        "statement": "∀ (m : ℕ), ¬CarmichaelChallenge.IsDivisibleTotientWitness 10 m",
-        "statement_sha256": "b6c5e762f7e151af4856d7bd7befdaed549751d04054f42f2f04624c34a676d7"
-      },
-      {
-        "lean_def": "CarmichaelChallenge.NoPomeranceNumber",
-        "statement": "∀ (x : ℕ), ¬(0 < x ∧ ∀ (p : ℕ), Nat.Prime p → p - 1 ∣ x.totient → p ^ 2 ∣ x)",
-        "statement_sha256": "68f13ff579afb3b8b0fdd6abcd1d61bf2793beaa0763fb3da918d0b7e64d459a"
-      },
-      {
-        "lean_def": "CarmichaelChallenge.PomeranceConjectureFails",
-        "statement": "¬∀ (S : Finset ℕ), S.Nonempty → (∀ q ∈ S, Nat.Prime q) → ∃ (p : ℕ), Nat.Prime p ∧ p ∉ S ∧ p - 1 ∣ ∏ q ∈ S, q * (q - 1)",
-        "statement_sha256": "1658351dd6b656fc7bd76881ab8730d0029f33ee57787c88e7d136b57e26cf2b"
-      }
-    ]
   }
 }

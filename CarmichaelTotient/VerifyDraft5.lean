@@ -9,9 +9,22 @@ public import CarmichaelTotient.MaxLean
 /-!
 # Unified Pure-Kernel Axiom Verification Audit for Draft 5 (`CarmichaelTotient.MaxLean`)
 
-Prints the Lean 4 kernel axioms used by every public theorem, lemma, and certificate
-definition across the full 78-file `CarmichaelTotient.MaxLean` import closure
-(176 Draft-4 declarations + 237 Max-Lean hardening declarations = 413 audited declarations).
+Prints the Lean 4 kernel axioms used by the 413 declarations listed below from the
+78-file `CarmichaelTotient.MaxLean` import closure (176 Draft-4 declarations + 237
+Max-Lean hardening declarations = 413 queries).
+
+Scope: this file does not query every public declaration in that closure. It omits many
+public definitions, structures, inductive types, and abbreviations, among them the
+certificate types `Case1Certificate`, `Case2Certificate`, `CarmichaelBoundCertificate`,
+`K10DescentTree`, `K10RungCertificate`, `K10CertTree`, `PrimeCert`, and `CoverMap`; the
+certificate data `carmichael1922Certificate`, `coverMap60`, `forestEntries01` to
+`forestEntries41`, `primeCerts01_0` to `primeCerts15_1`, `case1Seeds100B`, and
+`case2Seeds100B`; and the definitions `rad`, `V`, `V1`, and `VDiv`.
+
+Receipt scope: the shipped `CarmichaelTotient/receipt.json` and `CarmichaelTotient/axioms.out`
+come from `CarmichaelTotient/Verify.lean` (176 declarations). The output of this
+413-query file is not covered by the shipped receipt.
+
 A clean audit must show ONLY Lean 4 standard axioms (`propext`, `Classical.choice`,
 `Quot.sound`) or no axioms — NEVER `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`,
 or any custom axiom.

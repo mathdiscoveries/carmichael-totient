@@ -66,26 +66,35 @@
       "dossier_sha256": "f8405fd609a3501325275dd6ce86e971494b33cf0893cd00e4654b1a55b7af1e"
     },
     {
+      "path": "CarmichaelTotient/VerifyDraft5.lean",
+      "source_sha256": "c2d73ca18a18b5f0814330c32194b60e71b56fc85dc79e1126842526e23eb96f",
+      "source_lines": 588,
+      "reader_sha256": "c2d73ca18a18b5f0814330c32194b60e71b56fc85dc79e1126842526e23eb96f",
+      "reader_lines": 588,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "0b676d01a11130ed41f90a10e890e69c23dcd480c0f9c1099d52e2d254118ef3"
+    },
+    {
       "path": "CarmichaelTotient/fidelity.json",
       "source_sha256": "514e7ef37cef70ca9a3f02919aa046174f1b5b38a8d03863016b6a49361ee804",
       "source_lines": 2526,
-      "reader_sha256": "eb65d0aa7e8a3417e8203f22e3c653d2df0919c671fbdc5246e17cf435f06d80",
-      "reader_lines": 1807,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "53622a2fd3a694928e3be25e3aa7779c37753a4c200f9bc4ce1d9b40cd7168a0",
+      "reader_lines": 1808,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "CarmichaelTotient/receipt.json",
-      "source_sha256": "c3afbf83df73c722f95f90a953f3aa81f1fbf5d562d7fe7bb9a2b4c0ae074684",
-      "source_lines": 9853,
-      "reader_sha256": "2c2f3ec475fa3a3df8c0480b73b4ca08b766bc2fa0a0109169250176f37b048e",
-      "reader_lines": 9717,
+      "source_sha256": "34e7883d20dd492edb88ac89c203aef361d7135da95c3d7149ac973893b7d161",
+      "source_lines": 9863,
+      "reader_sha256": "fd8c706c81cce82ff31f3231b1695531ddcdf05ea9580923fbd1cf4aadd398d9",
+      "reader_lines": 9718,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "5e7411792333b189ab4b96bae24439ef3e1b580f00e9e6ae796832b4046de008",
+      "source_sha256": "a60f2080feca8301cb461058ca461090aa16307b7344ca2972112e8d1afc8058",
       "source_lines": 33,
-      "reader_sha256": "aaa4a149b968078badb0be637d512b61936d23f4a5addc6b319529f18f1ccce2",
+      "reader_sha256": "2a3191d39b38c1979ca18fd2c879f7bda03fa7525b0836e265def677ef8b5681",
       "reader_lines": 35,
       "summary": "reader checksum note added"
     }
