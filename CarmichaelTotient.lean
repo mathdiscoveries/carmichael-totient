@@ -7,3 +7,6 @@ public import CarmichaelTotient.StructuralAndPomerance
 public import CarmichaelTotient.ValuationTree
 public import CarmichaelTotient.TreeAndKleeBounds
 public import CarmichaelTotient.ValueAndDensityTransfer
+public import CarmichaelTotient.ReciprocalSum
+public import CarmichaelTotient.Seeds100B
+public import CarmichaelTotient.K10ForestMain

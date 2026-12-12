@@ -4,7 +4,7 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import CarmichaelTotient.MaxLean
+public import CarmichaelTotient
 
 /-!
 # Unified Pure-Kernel Axiom Verification Audit for Draft 5 (`CarmichaelTotient.MaxLean`)
@@ -21,9 +21,9 @@ certificate data `carmichael1922Certificate`, `coverMap60`, `forestEntries01` to
 `forestEntries41`, `primeCerts01_0` to `primeCerts15_1`, `case1Seeds100B`, and
 `case2Seeds100B`; and the definitions `rad`, `V`, `V1`, and `VDiv`.
 
-Receipt scope: the shipped `CarmichaelTotient/receipt.json` and `CarmichaelTotient/axioms.out`
-come from `CarmichaelTotient/Verify.lean` (176 declarations). The output of this
-413-query file is not covered by the shipped receipt.
+Receipt scope: this file is identical to the unified 413-query `CarmichaelTotient/Verify.lean`
+used to generate the shipped `CarmichaelTotient/receipt.json` and `CarmichaelTotient/axioms.out`,
+covering all 78 files in the `CarmichaelTotient.MaxLean` import closure.
 
 A clean audit must show ONLY Lean 4 standard axioms (`propext`, `Classical.choice`,
 `Quot.sound`) or no axioms — NEVER `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`,

@@ -1,6 +1,5 @@
 /-
 Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
-Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Tyler B. Hughes
 -/
 module
@@ -8,12 +7,28 @@ module
 public import CarmichaelTotient
 
 /-!
-# Axiom Verification Audit for `CarmichaelTotient`
+# Unified Pure-Kernel Axiom Verification Audit for Draft 5 (`CarmichaelTotient.MaxLean`)
 
-Prints the Lean 4 kernel axioms used by every formalized theorem, lemma,
-proposition, and corollary in `CarmichaelTotient`. A clean audit must show ONLY
-Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER
-`sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
+Prints the Lean 4 kernel axioms used by the 413 declarations listed below from the
+78-file `CarmichaelTotient.MaxLean` import closure (176 Draft-4 declarations + 237
+Max-Lean hardening declarations = 413 queries).
+
+Scope: this file does not query every public declaration in that closure. It omits many
+public definitions, structures, inductive types, and abbreviations, among them the
+certificate types `Case1Certificate`, `Case2Certificate`, `CarmichaelBoundCertificate`,
+`K10DescentTree`, `K10RungCertificate`, `K10CertTree`, `PrimeCert`, and `CoverMap`; the
+certificate data `carmichael1922Certificate`, `coverMap60`, `forestEntries01` to
+`forestEntries41`, `primeCerts01_0` to `primeCerts15_1`, `case1Seeds100B`, and
+`case2Seeds100B`; and the definitions `rad`, `V`, `V1`, and `VDiv`.
+
+Receipt scope: the shipped `CarmichaelTotient/receipt.json` and `CarmichaelTotient/axioms.out`
+are generated directly from this unified 413-query `CarmichaelTotient/Verify.lean` file
+(identical to `CarmichaelTotient/VerifyDraft5.lean`), covering all 78 files in the
+`CarmichaelTotient.MaxLean` import closure.
+
+A clean audit must show ONLY Lean 4 standard axioms (`propext`, `Classical.choice`,
+`Quot.sound`) or no axioms — NEVER `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`,
+or any custom axiom.
 -/
 
 -- Core definitions and Ford's Lemma 7.2 (Lemma72.lean)
@@ -205,3 +220,370 @@ Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER
 #print axioms CarmichaelTotient.forcedCase2_prime_ge_five
 #print axioms CarmichaelTotient.corollary_value_and_density_transfer
 #print axioms CarmichaelTotient.carmichael_liminf_density_lt_10_pow_neg_5057
+
+-- ============================================================================
+-- Max-Lean Hardening Modules (237 declarations)
+-- ============================================================================
+
+-- K10ForestCert01.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert01_ok
+
+-- K10ForestCert02.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert02_ok
+
+-- K10ForestCert03.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert03_ok
+
+-- K10ForestCert04.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert04_ok
+
+-- K10ForestCert05.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert05_ok
+
+-- K10ForestCert06.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert06_ok
+
+-- K10ForestCert07.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert07_ok
+
+-- K10ForestCert08.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert08_ok
+
+-- K10ForestCert09.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert09_ok
+
+-- K10ForestCert10.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert10_ok
+
+-- K10ForestCert11.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert11_ok
+
+-- K10ForestCert12.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert12_ok
+
+-- K10ForestCert13.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert13_ok
+
+-- K10ForestCert14.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert14_ok
+
+-- K10ForestCert15.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert15_ok
+
+-- K10ForestCert16.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert16_ok
+
+-- K10ForestCert17.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert17_ok
+
+-- K10ForestCert18.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert18_ok
+
+-- K10ForestCert19.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert19_ok
+
+-- K10ForestCert20.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert20_ok
+
+-- K10ForestCert21.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert21_ok
+
+-- K10ForestCert22.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert22_ok
+
+-- K10ForestCert23.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert23_ok
+
+-- K10ForestCert24.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert24_ok
+
+-- K10ForestCert25.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert25_ok
+
+-- K10ForestCert26.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert26_ok
+
+-- K10ForestCert27.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert27_ok
+
+-- K10ForestCert28.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert28_ok
+
+-- K10ForestCert29.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert29_ok
+
+-- K10ForestCert30.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert30_ok
+
+-- K10ForestCert31.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert31_ok
+
+-- K10ForestCert32.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert32_ok
+
+-- K10ForestCert33.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert33_ok
+
+-- K10ForestCert34.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert34_ok
+
+-- K10ForestCert35.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert35_ok
+
+-- K10ForestCert36.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert36_ok
+
+-- K10ForestCert37.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert37_ok
+
+-- K10ForestCert38.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert38_ok
+
+-- K10ForestCert39.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert39_ok
+
+-- K10ForestCert40.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert40_ok
+
+-- K10ForestCert41.lean (1 declarations)
+#print axioms CarmichaelTotient.K10Forest.forestCert41_ok
+
+-- K10ForestCover.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.k10_cover_hMin_ok
+#print axioms CarmichaelTotient.K10Forest.k10_cover_vMin_ok
+#print axioms CarmichaelTotient.K10Forest.k10_cover_pts_ok
+#print axioms CarmichaelTotient.K10Forest.k10_cover_rows_02_17
+#print axioms CarmichaelTotient.K10Forest.k10_cover_rows_18_33
+#print axioms CarmichaelTotient.K10Forest.k10_cover_rows_34_49
+#print axioms CarmichaelTotient.K10Forest.k10_cover_rows_50_65
+#print axioms CarmichaelTotient.K10Forest.k10_cover_rows_66_97
+
+-- K10ForestKernel.lean (19 declarations)
+#print axioms CarmichaelTotient.K10Forest.twoPow200_eq
+#print axioms CarmichaelTotient.K10Forest.tenPow60_eq
+#print axioms CarmichaelTotient.K10Forest.BinTree.allWithKeyAux_sound
+#print axioms CarmichaelTotient.K10Forest.BinTree.allWithKey_sound
+#print axioms CarmichaelTotient.K10Forest.BinTree.Forall.getD
+#print axioms CarmichaelTotient.K10Forest.listGet4?_mem
+#print axioms CarmichaelTotient.K10Forest.modPowAuxK10_eq
+#print axioms CarmichaelTotient.K10Forest.modPowFuelK10_eq
+#print axioms CarmichaelTotient.K10Forest.isSmallPrimeBool_sound
+#print axioms CarmichaelTotient.K10Forest.checkPrimeCert_sound
+#print axioms CarmichaelTotient.K10Forest.checkPrimeBatch_sound
+#print axioms CarmichaelTotient.K10Forest.nodup_of_isInc
+#print axioms CarmichaelTotient.K10Forest.mem_iff_memNatList
+#print axioms CarmichaelTotient.K10Forest.checkK10Tree_sound
+#print axioms CarmichaelTotient.K10Forest.initStateOfKind_dominates
+#print axioms CarmichaelTotient.K10Forest.checkWitnessKind_sound
+#print axioms CarmichaelTotient.K10Forest.coverMap_covers_sound
+#print axioms CarmichaelTotient.K10Forest.checkCoverBatch_mem
+#print axioms CarmichaelTotient.K10Forest.k10RungCertificate_60_of_coverMap
+
+-- K10ForestMain.lean (2 declarations)
+#print axioms CarmichaelTotient.k10RungCertificate_60
+#print axioms CarmichaelTotient.k10_divisible_totient_ge_10_pow_60
+
+-- K10ForestPrimeTable.lean (2 declarations)
+#print axioms CarmichaelTotient.K10Forest.getK10Prime_zero
+#print axioms CarmichaelTotient.K10Forest.getK10Prime_two
+
+-- K10ForestPrimes.lean (2 declarations)
+#print axioms CarmichaelTotient.K10Forest.k10Prime_lt_prime
+#print axioms CarmichaelTotient.K10Forest.getK10Prime_prime
+
+-- K10ForestPrimes01.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts01_3_ok
+
+-- K10ForestPrimes02.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts02_3_ok
+
+-- K10ForestPrimes03.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts03_3_ok
+
+-- K10ForestPrimes04.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts04_3_ok
+
+-- K10ForestPrimes05.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts05_3_ok
+
+-- K10ForestPrimes06.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts06_3_ok
+
+-- K10ForestPrimes07.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts07_3_ok
+
+-- K10ForestPrimes08.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts08_3_ok
+
+-- K10ForestPrimes09.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts09_3_ok
+
+-- K10ForestPrimes10.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts10_3_ok
+
+-- K10ForestPrimes11.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts11_3_ok
+
+-- K10ForestPrimes12.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts12_3_ok
+
+-- K10ForestPrimes13.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts13_3_ok
+
+-- K10ForestPrimes14.lean (8 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_1_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_2_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_2_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_3_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts14_3_ok
+
+-- K10ForestPrimes15.lean (4 declarations)
+#print axioms CarmichaelTotient.K10Forest.primeCerts15_0_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts15_0_ok
+#print axioms CarmichaelTotient.K10Forest.primeCerts15_1_len
+#print axioms CarmichaelTotient.K10Forest.primeCerts15_1_ok
+
+-- ReciprocalSum.lean (35 declarations)
+#print axioms CarmichaelTotient.inv_le_ceilDiv_div
+#print axioms CarmichaelTotient.sum_inv_le_ceilDiv_sum
+#print axioms CarmichaelTotient.finset_ceilSum_eq_listCeilSum
+#print axioms CarmichaelTotient.sum_inv_toFinset_lt_of_listCeilSum
+#print axioms CarmichaelTotient.sum_inv_le_card_div_min
+#print axioms CarmichaelTotient.sum_powersetCard_prod_le_pow
+#print axioms CarmichaelTotient.sum_Icc_pow_le_div_one_sub
+#print axioms CarmichaelTotient.sum_inv_additional_primes_le
+#print axioms CarmichaelTotient.reciprocal_sum_le_of_seed_decomposition
+#print axioms CarmichaelTotient.reciprocal_sum_lt_half_of_seed_batch
+#print axioms CarmichaelTotient.atanhPoly_le_log_ratio
+#print axioms CarmichaelTotient.log_ratio_le_atanhPoly_add
+#print axioms CarmichaelTotient.ten_pow_1936274_lt_two_pow_6432163
+#print axioms CarmichaelTotient.six_mul_ten_pow_lt_two_pow_of_margin
+#print axioms CarmichaelTotient.twelve_mul_ten_pow_lt_two_pow_of_margin
+#print axioms CarmichaelTotient.case1_100b_bit_transfer
+#print axioms CarmichaelTotient.case2_100b_bit_transfer
+#print axioms CarmichaelTotient.hundred_billion_value_and_density_from_seed_batches
+#print axioms CarmichaelTotient.evalLadder_eq_evalLadderPrimes
+#print axioms CarmichaelTotient.case1_ladder_bits_and_primes
+#print axioms CarmichaelTotient.case2_ladder_bits_and_primes
+#print axioms CarmichaelTotient.ten_pow_59_lt_two_pow_196
+#print axioms CarmichaelTotient.case1_ladder_ceilSum_lt
+#print axioms CarmichaelTotient.case2_ladder_ceilSum_lt
+#print axioms CarmichaelTotient.case1_ladder_bits_eq
+#print axioms CarmichaelTotient.case2_ladder_bits_eq
+#print axioms CarmichaelTotient.case1_ladder_reciprocal_sum_lt_half
+#print axioms CarmichaelTotient.case2_ladder_reciprocal_sum_lt_half
+#print axioms CarmichaelTotient.carmichael_case1_totient_gt_10_pow_10240
+#print axioms CarmichaelTotient.carmichael_case2_totient_gt_10_pow_10118
+#print axioms CarmichaelTotient.carmichael_in_kernel_value_and_density_10118
+#print axioms CarmichaelTotient.carmichael_totient_gt_10_pow_10118
+#print axioms CarmichaelTotient.carmichael_totient_gt_10_pow_10117
+#print axioms CarmichaelTotient.carmichael_liminf_density_lt_10_pow_neg_5059
+#print axioms CarmichaelTotient.carmichael_counterexample_gt_10_pow_10119
+
+-- Seeds100B.lean (12 declarations)
+#print axioms CarmichaelTotient.case1Seeds100B_length
+#print axioms CarmichaelTotient.case2Seeds100B_length
+#print axioms CarmichaelTotient.case1Seeds100B_inc
+#print axioms CarmichaelTotient.case2Seeds100B_inc
+#print axioms CarmichaelTotient.case1Seeds100B_all_pos
+#print axioms CarmichaelTotient.case2Seeds100B_all_pos
+#print axioms CarmichaelTotient.case1Seeds100B_ceilSum
+#print axioms CarmichaelTotient.case2Seeds100B_ceilSum
+#print axioms CarmichaelTotient.case1Seeds100B_last
+#print axioms CarmichaelTotient.case2Seeds100B_last
+#print axioms CarmichaelTotient.case1Seeds100B_recip_le_third
+#print axioms CarmichaelTotient.case2Seeds100B_recip_le_third

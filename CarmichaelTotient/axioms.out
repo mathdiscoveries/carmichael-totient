@@ -178,3 +178,248 @@
 'CarmichaelTotient.carmichael_liminf_density_lt_10_pow_neg_5057' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'CarmichaelTotient.K10Forest.forestCert01_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert02_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert03_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert04_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert05_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert06_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert07_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert08_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert09_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert10_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert11_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert12_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert13_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert14_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert15_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert16_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert17_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert18_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert19_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert20_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert21_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert22_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert23_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert24_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert25_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert26_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert27_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert28_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert29_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert30_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert31_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert32_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert33_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert34_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert35_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert36_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert37_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert38_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert39_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert40_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.forestCert41_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.k10_cover_hMin_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.k10_cover_vMin_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.k10_cover_pts_ok' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.k10_cover_rows_02_17' does not depend on any axioms
+'CarmichaelTotient.K10Forest.k10_cover_rows_18_33' does not depend on any axioms
+'CarmichaelTotient.K10Forest.k10_cover_rows_34_49' does not depend on any axioms
+'CarmichaelTotient.K10Forest.k10_cover_rows_50_65' does not depend on any axioms
+'CarmichaelTotient.K10Forest.k10_cover_rows_66_97' does not depend on any axioms
+'CarmichaelTotient.K10Forest.twoPow200_eq' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.tenPow60_eq' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.BinTree.allWithKeyAux_sound' depends on axioms: [propext, Quot.sound]
+'CarmichaelTotient.K10Forest.BinTree.allWithKey_sound' depends on axioms: [propext, Quot.sound]
+'CarmichaelTotient.K10Forest.BinTree.Forall.getD' does not depend on any axioms
+'CarmichaelTotient.K10Forest.listGet4?_mem' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.modPowAuxK10_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.modPowFuelK10_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.isSmallPrimeBool_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.checkPrimeCert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.checkPrimeBatch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.nodup_of_isInc' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.mem_iff_memNatList' depends on axioms: [propext, Quot.sound]
+'CarmichaelTotient.K10Forest.checkK10Tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.initStateOfKind_dominates' depends on axioms: [propext, Quot.sound]
+'CarmichaelTotient.K10Forest.checkWitnessKind_sound' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.coverMap_covers_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.checkCoverBatch_mem' depends on axioms: [propext]
+'CarmichaelTotient.K10Forest.k10RungCertificate_60_of_coverMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CarmichaelTotient.k10RungCertificate_60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.k10_divisible_totient_ge_10_pow_60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.getK10Prime_zero' does not depend on any axioms
+'CarmichaelTotient.K10Forest.getK10Prime_two' does not depend on any axioms
+'CarmichaelTotient.K10Forest.k10Prime_lt_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.getK10Prime_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.K10Forest.primeCerts01_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts01_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts01_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts01_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts01_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts01_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts01_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts01_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts02_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts03_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts04_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts05_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts06_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts07_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts08_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts09_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts10_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts11_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts12_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts13_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_1_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_2_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_2_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_3_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts14_3_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts15_0_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts15_0_ok' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts15_1_len' does not depend on any axioms
+'CarmichaelTotient.K10Forest.primeCerts15_1_ok' does not depend on any axioms
+'CarmichaelTotient.inv_le_ceilDiv_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.sum_inv_le_ceilDiv_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.finset_ceilSum_eq_listCeilSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.sum_inv_toFinset_lt_of_listCeilSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.sum_inv_le_card_div_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.sum_powersetCard_prod_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.sum_Icc_pow_le_div_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.sum_inv_additional_primes_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.reciprocal_sum_le_of_seed_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.reciprocal_sum_lt_half_of_seed_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.atanhPoly_le_log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.log_ratio_le_atanhPoly_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.ten_pow_1936274_lt_two_pow_6432163' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.six_mul_ten_pow_lt_two_pow_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.twelve_mul_ten_pow_lt_two_pow_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.case1_100b_bit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.case2_100b_bit_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.hundred_billion_value_and_density_from_seed_batches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CarmichaelTotient.evalLadder_eq_evalLadderPrimes' depends on axioms: [propext]
+'CarmichaelTotient.case1_ladder_bits_and_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.case2_ladder_bits_and_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.ten_pow_59_lt_two_pow_196' depends on axioms: [propext]
+'CarmichaelTotient.case1_ladder_ceilSum_lt' depends on axioms: [propext]
+'CarmichaelTotient.case2_ladder_ceilSum_lt' depends on axioms: [propext]
+'CarmichaelTotient.case1_ladder_bits_eq' depends on axioms: [propext]
+'CarmichaelTotient.case2_ladder_bits_eq' depends on axioms: [propext]
+'CarmichaelTotient.case1_ladder_reciprocal_sum_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.case2_ladder_reciprocal_sum_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.carmichael_case1_totient_gt_10_pow_10240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.carmichael_case2_totient_gt_10_pow_10118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.carmichael_in_kernel_value_and_density_10118' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CarmichaelTotient.carmichael_totient_gt_10_pow_10118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.carmichael_totient_gt_10_pow_10117' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.carmichael_liminf_density_lt_10_pow_neg_5059' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CarmichaelTotient.carmichael_counterexample_gt_10_pow_10119' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.case1Seeds100B_length' depends on axioms: [propext]
+'CarmichaelTotient.case2Seeds100B_length' depends on axioms: [propext]
+'CarmichaelTotient.case1Seeds100B_inc' depends on axioms: [propext]
+'CarmichaelTotient.case2Seeds100B_inc' depends on axioms: [propext]
+'CarmichaelTotient.case1Seeds100B_all_pos' depends on axioms: [propext]
+'CarmichaelTotient.case2Seeds100B_all_pos' depends on axioms: [propext]
+'CarmichaelTotient.case1Seeds100B_ceilSum' depends on axioms: [propext]
+'CarmichaelTotient.case2Seeds100B_ceilSum' depends on axioms: [propext]
+'CarmichaelTotient.case1Seeds100B_last' depends on axioms: [propext]
+'CarmichaelTotient.case2Seeds100B_last' depends on axioms: [propext]
+'CarmichaelTotient.case1Seeds100B_recip_le_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarmichaelTotient.case2Seeds100B_recip_le_third' depends on axioms: [propext, Classical.choice, Quot.sound]

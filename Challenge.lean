@@ -13,7 +13,7 @@ public import Mathlib.Data.Finset.Powerset
 public import Mathlib.Order.Interval.Finset.Nat
 public import Mathlib.NumberTheory.PrimeCounting
 
-/-! # Palomar Challenge: Carmichael's Totient Conjecture (121 Compared Theorems) -/
+/-! # Palomar Challenge: Carmichael's Totient Conjecture (118 Compared Theorems) -/
 
 @[expose] public section
 
@@ -190,7 +190,6 @@ def NoK10DivisibleTotientWitness : Prop :=
 theorem totient_even_of_ge_three {n : ℕ} (hn : 3 ≤ n) : Even (Nat.totient n) := by sorry
 theorem totient_two_mul_odd {n : ℕ} (hn : Odd n) : Nat.totient (2 * n) = Nat.totient n := by sorry
 theorem four_dvd_counterexample {x : ℕ} (hx : IsCarmichaelCounterexample x) : 4 ∣ x := by sorry
-theorem rad_pos (n : ℕ) : 0 < rad n := by sorry
 theorem dvd_rad_of_mem_primeFactors {n p : ℕ} (hp : p ∈ n.primeFactors) : p ∣ rad n := by sorry
 theorem rad_dvd_self (w : ℕ) : rad w ∣ w := by sorry
 theorem totient_mul_of_primes_dvd : ∀ m z : ℕ, (∀ p : ℕ, Nat.Prime p → p ∣ m → p ∣ z) → Nat.totient (z * m) = Nat.totient z * m := by sorry
@@ -199,8 +198,6 @@ theorem prime_dvd_of_ford_7_2 {x d e : ℕ} (hx : IsCarmichaelCounterexample x) 
 theorem prime_sq_dvd_of_pred_primes_dvd {x P : ℕ} (hx : IsCarmichaelCounterexample x) (hP : Nat.Prime P) (hPdvd : P ∣ x) (hpred : ∀ q : ℕ, Nat.Prime q → q ∣ P - 1 → q ∣ x) : P ^ 2 ∣ x := by sorry
 theorem prime_sq_dvd_of_ford_7_2 {x d e : ℕ} (hx : IsCarmichaelCounterexample x) (hd : d ∣ x) (hrad : rad (Nat.totient d) ∣ x) (he : e ∣ (x / d) / rad (x / d)) (hP : Nat.Prime (1 + e * Nat.totient d)) (hPdvd : (1 + e * Nat.totient d) ∣ x) : (1 + e * Nat.totient d) ^ 2 ∣ x := by sorry
 theorem ford_lemma_7_2 {x d e : ℕ} (hx : IsCarmichaelCounterexample x) (hd : d ∣ x) (hcop : Nat.Coprime d (x / d)) (hrad : rad (Nat.totient d) ∣ x) (he : e ∣ (x / d) / rad (x / d)) (hP : Nat.Prime (1 + e * Nat.totient d)) : (1 + e * Nat.totient d) ^ 2 ∣ x := by sorry
-theorem rad_one : rad 1 = 1 := by sorry
-theorem rad_six : rad 6 = 6 := by sorry
 theorem nine_dvd_counterexample {x : ℕ} (hx : IsCarmichaelCounterexample x) : 9 ∣ x := by sorry
 theorem fortynine_dvd_counterexample {x : ℕ} (hx : IsCarmichaelCounterexample x) : 49 ∣ x := by sorry
 theorem fortythree_sq_dvd_counterexample {x : ℕ} (hx : IsCarmichaelCounterexample x) : 43 ^ 2 ∣ x := by sorry

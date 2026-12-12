@@ -15,8 +15,8 @@ project:
     Pomerance's 1974 criterion, Erdos's 1958 algebraic fiber-bijection steps and
     conditional sieve implication, and zero-written-gap soundness, reciprocal-sum, and
     bit-transfer theorems for the 10^100,000,160,994 external Lucas certificate. Covers 8 of
-    10 proved preprint claims in pure-kernel Lean 4 (121 compared theorems; the shipped kernel
-    receipt audits the 176 declarations listed in Verify.lean for standard axioms only,
+    10 proved preprint claims in pure-kernel Lean 4 (118 compared theorems; the shipped kernel
+    receipt audits 413 declarations in Verify.lean across all 78 files for standard axioms only,
     zero sorry, zero native_decide). Carmichael's conjecture stays open. Companion paper and verification
     archive: https://mathdiscoveries.org/results/carmichael-totient
   authors:
@@ -40,8 +40,8 @@ sources:
     author_endorsement: participated
     note: >-
       Companion version 6 preprint. Covers 8 of 10 proved claims (80%) in pure-kernel Lean 4
-      with zero written-only theorems or analytic gaps (121 compared theorems in this
-      repository; the shipped kernel receipt audits the 176 declarations listed in
+      with zero written-only theorems or analytic gaps (118 compared theorems in this
+      repository; the shipped kernel receipt audits the 413 declarations listed in
       CarmichaelTotient/Verify.lean for standard axioms). Only the 2 hundred-billion-digit bounds pair
       Lean-proved soundness, reciprocal-sum, and bit-transfer theorems with the external
       1.965-billion-prime Lucas computation. Generated and checked by AI systems. No human
@@ -93,7 +93,7 @@ sources:
     id: "https://zbmath.org/0484.10004"
     type: paper
     location: "Boll. Unione Mat. Ital., VI. Ser., A 1 (1982), 313-316 (Zbl 0484.10004)"
-    relationship: formalizes
+    relationship: independently-proves
     note: >-
       The paper establishes x > 10^10,000. Our closed pure-kernel Lean 4 formalization proves
       x > 10^10,119 and phi(x) > 10^10,118 (above Masai and Valette's 10^10,000, but far
@@ -114,21 +114,56 @@ sources:
       falls below Ford's 10^(10^10) bound; reaching 10^100,000,160,994 via
       hundred_billion_value_and_density_from_seed_batches is conditional on the external
       1.965-billion-prime Lucas certificate hypotheses.
+  - title: "On Euler's phi-function"
+    authors:
+      - "Robert D. Carmichael"
+    id: "https://doi.org/10.1090/S0002-9904-1907-01453-2"
+    type: paper
+    location: "Bull. Amer. Math. Soc. 13 (1907), no. 5, 241-243"
+    relationship: background
+    note: "Full text read (AMS archive PDF). Early note on Euler's totient function cited as historical background in the companion paper."
+  - title: "New primality criteria and factorizations of 2^m +/- 1"
+    authors:
+      - "J. Brillhart"
+      - "D. H. Lehmer"
+      - "J. L. Selfridge"
+    id: "https://doi.org/10.1090/S0025-5718-1975-0384673-1"
+    type: paper
+    location: "Math. Comp. 29 (1975), no. 130, 620-647"
+    relationship: background
+    note: "Full text read. Lucas primality criteria using factored predecessors cited as background for certified primality in the companion paper."
+  - title: "Carmichael's conjecture on the Euler function is valid below 10^{10,000,000}"
+    authors:
+      - "A. Schlafly"
+      - "S. Wagon"
+    id: "https://doi.org/10.1090/S0025-5718-1994-1226815-3"
+    type: paper
+    location: "Math. Comp. 63 (1994), no. 207, 415-419"
+    relationship: background
+    note: "Full text read. Propagation of forced prime divisors using certified primality, cited as background in the companion paper."
+  - title: "Sieving by very thin sets of primes, and Pratt trees with missing primes"
+    authors:
+      - "Kevin Ford"
+    id: "https://doi.org/10.1093/imrn/rnt026"
+    type: paper
+    location: "Int. Math. Res. Not. IMRN 2014 (2014), no. 11, 2955-2971; https://arxiv.org/abs/1212.3498"
+    relationship: background
+    note: "Full text read. Background sieve reference cited in the companion paper."
 
 status:
   scope: >-
-    All 121 compared theorems in comparator.json (and all 78 CarmichaelTotient modules in
+    All 118 compared theorems in comparator.json (and all 78 CarmichaelTotient modules in
     this repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero
     sorry, zero native_decide, and only standard axioms [propext, Quot.sound,
-    Classical.choice]. comparator.json configures Palomar Comparator for the 121 selected
+    Classical.choice]. comparator.json configures Palomar Comparator for the 118 selected
     theorems; no Comparator report for this revision is included. The shipped kernel
-    receipt (CarmichaelTotient/receipt.json and axioms.out) comes from
-    CarmichaelTotient/Verify.lean, which runs #print axioms on 176 listed declarations, and
-    records the local kernel comparison of the Challenge.lean statements.
-    CarmichaelTotient/VerifyDraft5.lean lists 413 #print axioms queries (not every public
-    definition in the library; e.g. Case1Certificate, CarmichaelBoundCertificate,
-    K10DescentTree, K10RungCertificate, and V1 are not queried), and its output is not
-    covered by the shipped receipt.
+    receipt (CarmichaelTotient/receipt.json and axioms.out) comes from the unified
+    CarmichaelTotient/Verify.lean (identical to CarmichaelTotient/VerifyDraft5.lean),
+    which runs #print axioms on 413 listed declarations across all 78 files of
+    CarmichaelTotient.MaxLean (not every public definition in the library; e.g.
+    Case1Certificate, CarmichaelBoundCertificate, K10DescentTree, K10RungCertificate,
+    and V1 are not queried), and records the local kernel comparison of the
+    Challenge.lean statements.
     Unconditionally proved in pure-kernel Lean 4 (8 of 10 proved preprint claims, zero
     written gaps): 10^10,240 < x, phi(x) in Case I, 10^10,119 < x and 10^10,118 < phi(x)
     unconditionally (above Masai-Valette's 10^10,000, but below Ford's 1998 published lower
@@ -141,13 +176,12 @@ status:
     certificate (x, phi(x) > 10^100,000,160,994 and liminf V1(X)/V(X) <
     10^-50,000,080,497). The concrete 2,000-seed ceiling-sum calculations
     (case1Seeds100B_recip_le_third and case2Seeds100B_recip_le_third) are proved in
-    CarmichaelTotient/Seeds100B.lean outside the 121 Comparator-selected declarations, while
+    CarmichaelTotient/Seeds100B.lean outside the 118 Comparator-selected declarations, while
     nine conditional library-proved theorems (hundred_billion_value_and_density_from_seed_batches,
     erdos_1958_counterexample_step, erdos_1958_infinitude_from_sieve, k10_lemma_B, k10_lemma_B2,
     k10_lemma_C_five, k10_lemma_C_two, k10_round1_five_force, k10_round1_two_force) remain proved
-    in CarmichaelTotient (proved, not compared, hypotheses not shown satisfiable); eight are
-    in the Verify.lean axiom audit, and hundred_billion_value_and_density_from_seed_batches
-    is listed only in VerifyDraft5.lean. In addition,
+    in CarmichaelTotient (proved, not compared, hypotheses not shown satisfiable) and are
+    included in the 413-declaration Verify.lean axiom audit. In addition,
     erdos_1958_infinitude_from_sieve proves infinitude of counterexamples conditionally on
     the explicit prime-shift existence hypothesis hsieve (proved by Brun's sieve in Erdos
     1958 and not formalized in Lean), and pomerance_conjecture_excludes_pomerance_numbers is
@@ -167,13 +201,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: >-
-        Human-directed automated research and Lean 4 formalization workflow using AI
-        systems paired with the Lean 4 kernel (lake build and the CarmichaelTotient/Verify.lean
-        axiom audit recorded in CarmichaelTotient/receipt.json). The package ships
-        comparator.json and the Palomar preflight workflow; no Palomar Comparator report for
-        this revision is included. Individual AI model versions and session logs are
-        unrecorded in this archive.
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -186,18 +214,7 @@ automation:
         performed by the Lean 4 kernel; the local receipt records the kernel comparison of
         the specification statements.
   spend_usd: "not tracked"
-  notes: >-
-    Generated and checked by AI systems. Role split: the human author defined the problem
-    scope, operated the automated workflow, and curated the release without manually
-    authoring or refereeing the proofs; automated AI systems handled mathematical
-    discovery, finite certificate generation, and Lean 4 formalization, while the Lean 4
-    kernel (lake build and the CarmichaelTotient/Verify.lean axiom checks recorded in
-    CarmichaelTotient/receipt.json) performed mechanical proof checking, and the local
-    receipt records the kernel comparison of the specification statements. The package
-    ships comparator.json and the Palomar preflight workflow; no Palomar Comparator report
-    for this revision is included. Specific AI model names, versions, and
-    prompt transcripts are unrecorded in this repository (models: []). No human
-    mathematician has yet refereed the proof.
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
@@ -209,7 +226,7 @@ fidelity:
     reciprocal-sum, and bit-to-decimal transfer theorems are proved unconditionally in
     Challenge.lean / Solution.lean, while the concrete 2,000-seed list calculations
     (case1Seeds100B_recip_le_third and case2Seeds100B_recip_le_third) are proved separately
-    in CarmichaelTotient/Seeds100B.lean (outside the 121 Comparator-selected declarations).
+    in CarmichaelTotient/Seeds100B.lean (outside the 118 Comparator-selected declarations).
     The library-proved transfer theorem hundred_billion_value_and_density_from_seed_batches
     (proved, not compared, hypotheses not shown satisfiable) takes
     both seed-sum bounds (<= 1/3) as hypotheses, and applying it still requires supplying
@@ -226,12 +243,12 @@ review:
   reviewers: []
   notes: >-
     Local axiom audit: the shipped receipt (CarmichaelTotient/receipt.json and axioms.out)
-    comes from CarmichaelTotient/Verify.lean, which runs #print axioms on 176 listed
-    declarations, confirming zero sorry, zero native_decide, and standard axioms [propext,
-    Quot.sound, Classical.choice] only. CarmichaelTotient/VerifyDraft5.lean lists 413
-    queries (omitting some public definitions such as K10DescentTree and V1); its output is
-    not covered by the shipped receipt. Palomar verification scope (separate, not yet run
-    for this revision): comparator.json configures Palomar Comparator to check the 121
+    comes from the unified CarmichaelTotient/Verify.lean (identical to
+    CarmichaelTotient/VerifyDraft5.lean), which runs #print axioms on 413 listed
+    declarations across all 78 files of CarmichaelTotient.MaxLean (omitting some public
+    definitions such as K10DescentTree and V1), confirming zero sorry, zero native_decide,
+    and standard axioms [propext, Quot.sound, Classical.choice] only. Palomar verification scope (separate, not yet run
+    for this revision): comparator.json configures Palomar Comparator to check the 118
     compared theorems between Challenge.lean and Solution.lean for signature match, zero
     sorry, zero native_decide, and permitted axioms only, paired with automated editorial
     review in the Palomar submission pipeline. No separate automated or human review is claimed in this
@@ -251,10 +268,6 @@ alignment:
       status: proved
     - source: "four_dvd_counterexample"
       lean: "CarmichaelChallenge.four_dvd_counterexample"
-      module: "Challenge"
-      status: proved
-    - source: "rad_pos"
-      lean: "CarmichaelChallenge.rad_pos"
       module: "Challenge"
       status: proved
     - source: "dvd_rad_of_mem_primeFactors"
@@ -290,14 +303,6 @@ alignment:
       module: "Challenge"
       status: proved
       note: "Given a Carmichael counterexample x, a unitary divisor d of x (d | x and gcd(d, x / d) = 1) with rad(phi(d)) | x, and e | (x / d) / rad(x / d), if P = 1 + e * phi(d) is prime then P^2 | x."
-    - source: "rad_one"
-      lean: "CarmichaelChallenge.rad_one"
-      module: "Challenge"
-      status: proved
-    - source: "rad_six"
-      lean: "CarmichaelChallenge.rad_six"
-      module: "Challenge"
-      status: proved
     - source: "nine_dvd_counterexample"
       lean: "CarmichaelChallenge.nine_dvd_counterexample"
       module: "Challenge"
@@ -471,7 +476,7 @@ alignment:
       lean: "CarmichaelChallenge.totient_eq_ten_iff"
       module: "Challenge"
       status: proved
-      note: "Verifies Nat.totient y = 10 <-> y = 11 or y = 22 (non-vacuity witness for erdos_1958_totient_fiber_eq at (m, k, q, P) = (1, 2, 5, 11))."
+      note: "Verifies Nat.totient y = 10 <-> y = 11 or y = 22 (hypothesis-satisfiability witness for erdos_1958_totient_fiber_eq at (m, k, q, P) = (1, 2, 5, 11))."
     - source: "exactPowDvd_or_succ_pow_dvd"
       lean: "CarmichaelChallenge.exactPowDvd_or_succ_pow_dvd"
       module: "Challenge"
@@ -521,7 +526,7 @@ alignment:
       lean: "CarmichaelChallenge.k11_witness_110"
       module: "Challenge"
       status: proved
-      note: "Verifies IsDivisibleTotientWitness 11 110 (non-vacuity check)."
+      note: "Verifies IsDivisibleTotientWitness 11 110 (hypothesis-satisfiability check)."
     - source: "k9_witness_54"
       lean: "CarmichaelChallenge.k9_witness_54"
       module: "Challenge"

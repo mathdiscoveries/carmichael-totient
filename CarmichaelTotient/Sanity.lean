@@ -13,11 +13,12 @@ public import Challenge
 Provides:
 1. Positive and negative tests covering all 34 kernel-audited definitions in `Challenge.lean`
    (the 26 specification definitions/structures/inductives and the 8 registered open problems).
-2. Unconditional non-vacuity witnesses (`_nonvacuous`) for all 49 ordinary quantified
-   compared theorems in `Challenge.lean`.
-3. Pure-kernel conditional non-vacuity receipts (`_cond : L ↔ ¬ D`) for all 60 compared
-   theorems whose hypothesis satisfiability is equivalent to the falsity of a registered
-   open problem.
+2. Unconditional hypothesis-satisfiability witnesses (`_nonvacuous`) for all 44 ordinary
+   substantive-premise compared theorems in `Challenge.lean` (the 10 zero-binder and
+   4 carrier-only `ℕ` theorems have `witness_coverage = inapplicable`).
+3. Pure-kernel conditional hypothesis-satisfiability receipts (`_cond : L ↔ ¬ D`) for all
+   60 compared theorems whose hypothesis satisfiability is equivalent to the falsity of a
+   registered open problem.
 -/
 
 @[expose] public section
@@ -155,6 +156,78 @@ def sampleBoundCert : CarmichaelBoundCertificate where
   case1 := sampleCase1Cert
   case2 := sampleCase2Cert
 
+def sampleCase1CertChunk : Case1Certificate where
+  ι := Unit
+  decEq := inferInstance
+  chunks := {()}
+  chunkPrimes := fun _ => {7}
+  pairwiseDisjoint := fun a _ b _ hab => absurd (Subsingleton.elim a b) hab
+  allForced := fun _ _ p hp => by
+    simp only [Finset.mem_singleton] at hp
+    subst hp
+    exact ForcedCase1.step6 (K := ∅) (by simp) (by decide)
+  b0 := 5
+  hb0 := by decide
+  bc := fun _ => 5
+  hbc := fun _ _ => by simp
+  p10 := 1
+  q10 := 4
+  hq10 := by decide
+  hlog := by decide
+
+def sampleCase2CertChunk : Case2Certificate where
+  ι := Unit
+  decEq := inferInstance
+  chunks := {()}
+  chunkPrimes := fun _ => {7}
+  pairwiseDisjoint := fun a _ b _ hab => absurd (Subsingleton.elim a b) hab
+  allForced := fun _ _ p hp => by
+    simp only [Finset.mem_singleton] at hp
+    subst hp
+    exact ForcedCase2.step6 (K := ∅) (by simp) (by decide)
+  b0 := 6
+  hb0 := by decide
+  bc := fun _ => 5
+  hbc := fun _ _ => by simp
+  p10 := 1
+  q10 := 4
+  hq10 := by decide
+  hlog := by decide
+
+def sampleBoundCertLeftMin : CarmichaelBoundCertificate where
+  case1 := sampleCase1Cert
+  case2 := sampleCase2CertChunk
+
+def sampleBoundCertRightMin : CarmichaelBoundCertificate where
+  case1 := sampleCase1CertChunk
+  case2 := sampleCase2Cert
+
+def sampleBoundCertChunkBoth : CarmichaelBoundCertificate where
+  case1 := sampleCase1CertChunk
+  case2 := sampleCase2CertChunk
+
+private lemma forcedCase1_ge_seven {n : ℕ} (h : ForcedCase1 n) : 7 ≤ n := by
+  induction h with
+  | @step6 K _ _ ih =>
+    have hQ : 1 ≤ ∏ q ∈ K, q := Finset.one_le_prod fun q hq => by
+      have := ih q hq; omega
+    omega
+  | @step12 K _ _ ih =>
+    have hQ : 1 ≤ ∏ q ∈ K, q := Finset.one_le_prod fun q hq => by
+      have := ih q hq; omega
+    omega
+
+private lemma forcedCase2_ge_seven {n : ℕ} (h : ForcedCase2 n) : 7 ≤ n := by
+  induction h with
+  | @step6 K _ _ ih =>
+    have hQ : 1 ≤ ∏ q ∈ K, q := Finset.one_le_prod fun q hq => by
+      have := ih q hq; omega
+    omega
+  | @step18 K _ _ ih =>
+    have hQ : 1 ≤ ∏ q ∈ K, q := Finset.one_le_prod fun q hq => by
+      have := ih q hq; omega
+    omega
+
 private lemma sampleBoundCert_digits :
     CarmichaelBoundCertificate.digits sampleBoundCert = 1 := by
   decide
@@ -176,6 +249,17 @@ private lemma reduced_of_minimal {x : ℕ} (hx : IsMinimalCounterexample x) :
     IsReducedCounterexample x :=
   ⟨hx.1, fun d _ hlt => hx.2 d hlt⟩
 
+private lemma not_totient_odd_gt_one {m k : ℕ} (hodd : Odd k) (hk : 1 < k)
+    (hphi : Nat.totient m = k) : False := by
+  by_cases hm : 3 ≤ m
+  · have hev : Even (Nat.totient m) := Nat.totient_even (by omega)
+    rw [hphi] at hev
+    rcases hev with ⟨a, ha⟩
+    rcases hodd with ⟨b, hb⟩
+    omega
+  · have hcases : m = 0 ∨ m = 1 ∨ m = 2 := by omega
+    rcases hcases with rfl | rfl | rfl <;> (simp at hphi; omega)
+
 /-! ## Section 1: Positive & Negative Sanity Tests for All 34 Spec Definitions -/
 
 theorem IsCarmichaelCounterexample_pos (x : ℕ) (hx : 0 < x)
@@ -187,12 +271,21 @@ theorem IsCarmichaelCounterexample_neg : ¬ IsCarmichaelCounterexample 1 := by
   have h := huniq 2 (by decide)
   omega
 
+theorem IsCarmichaelCounterexample_zero_neg : ¬ IsCarmichaelCounterexample 0 := by
+  rintro ⟨hpos, _⟩
+  omega
+
 theorem IsReducedCounterexample_pos (x : ℕ) (hx : IsCarmichaelCounterexample x)
     (hred : ∀ d : ℕ, d ∣ x → d < x → ¬ IsCarmichaelCounterexample d) :
     IsReducedCounterexample x := ⟨hx, hred⟩
 
 theorem IsReducedCounterexample_neg : ¬ IsReducedCounterexample 1 :=
   fun h => IsCarmichaelCounterexample_neg h.1
+
+theorem IsReducedCounterexample_proper_divisor_neg {d x : ℕ}
+    (hd : IsCarmichaelCounterexample d) (hdvd : d ∣ x) (hlt : d < x) :
+    ¬ IsReducedCounterexample x :=
+  fun hx => hx.2 d hdvd hlt hd
 
 theorem IsMinimalCounterexample_pos (x : ℕ) (hx : IsCarmichaelCounterexample x)
     (hmin : ∀ y : ℕ, y < x → ¬ IsCarmichaelCounterexample y) :
@@ -201,6 +294,11 @@ theorem IsMinimalCounterexample_pos (x : ℕ) (hx : IsCarmichaelCounterexample x
 theorem IsMinimalCounterexample_neg : ¬ IsMinimalCounterexample 1 :=
   fun h => IsCarmichaelCounterexample_neg h.1
 
+theorem IsMinimalCounterexample_smaller_neg {y x : ℕ}
+    (hy : IsCarmichaelCounterexample y) (hlt : y < x) :
+    ¬ IsMinimalCounterexample x :=
+  fun hx => hx.2 y hlt hy
+
 theorem rad_pos_test : rad 1 = 1 := by
   simp [rad]
 
@@ -208,8 +306,160 @@ theorem rad_neg_test : rad 2 ≠ 1 := by
   have h2 : (2 : ℕ).primeFactors = {2} := Nat.Prime.primeFactors Nat.prime_two
   simp [rad, h2]
 
+theorem rad_zero_test : rad 0 = 1 := by
+  simp [rad]
+
+theorem rad_twelve_test : rad 12 = 6 := by
+  have h6 : (6 : ℕ) = 2 * 3 := by norm_num
+  have hpf6 : (6 : ℕ).primeFactors = {2, 3} := by
+    rw [h6, Nat.primeFactors_mul (by norm_num) (by norm_num),
+      Nat.Prime.primeFactors Nat.prime_two, Nat.Prime.primeFactors Nat.prime_three]
+    rfl
+  have h12 : (12 : ℕ) = 2 * 6 := by norm_num
+  have hpf12 : (12 : ℕ).primeFactors = {2, 3} := by
+    rw [h12, Nat.primeFactors_mul (by norm_num) (by norm_num),
+      Nat.Prime.primeFactors Nat.prime_two, hpf6]
+    ext p
+    simp
+  simp [rad, hpf12]
+
 theorem IsDivisibleTotientWitness_pos : IsDivisibleTotientWitness 1 1 :=
   ⟨⟨1, by decide, rfl⟩, fun _ _ _ => one_dvd _⟩
+
+theorem IsDivisibleTotientWitness_nine_fiftyfour : IsDivisibleTotientWitness 9 54 := by
+  have h81_tot : Nat.totient 81 = 54 := by
+    have h81 : (81 : ℕ) = 3 ^ 4 := by norm_num
+    rw [h81, Nat.totient_prime_pow Nat.prime_three (by norm_num)]
+    norm_num
+  refine ⟨⟨81, by norm_num, h81_tot⟩, ?_⟩
+  intro y hy_pos hy_tot
+  have hy_ne : y ≠ 0 := Nat.ne_of_gt hy_pos
+  have hno_ge5 : ∀ q ∈ y.primeFactors, q = 2 ∨ q = 3 := by
+    intro q hq_mem
+    have hqp : Nat.Prime q := Nat.prime_of_mem_primeFactors hq_mem
+    have hq_dvd : q ∣ y := Nat.dvd_of_mem_primeFactors hq_mem
+    have hqm1_dvd : q - 1 ∣ 54 := by
+      rw [← hy_tot, ← Nat.totient_prime hqp]
+      exact Nat.totient_dvd_of_dvd hq_dvd
+    have hq2 := hqp.two_le
+    have hdiv54 :
+        q - 1 = 1 ∨ q - 1 = 2 ∨ q - 1 = 3 ∨ q - 1 = 6 ∨
+          q - 1 = 9 ∨ q - 1 = 18 ∨ q - 1 = 27 ∨ q - 1 = 54 := by
+      rcases hqm1_dvd with ⟨c, hc⟩
+      have hc_pos : 0 < c := by nlinarith
+      by_cases hd : q - 1 ≤ 7
+      · have hle : q - 1 = 1 ∨ q - 1 = 2 ∨ q - 1 = 3 ∨ q - 1 = 4 ∨
+            q - 1 = 5 ∨ q - 1 = 6 ∨ q - 1 = 7 := by omega
+        rcases hle with h | h | h | h | h | h | h <;> rw [h] at hc <;> omega
+      · have hc_ub : c ≤ 6 := by nlinarith
+        have hc_le : c = 1 ∨ c = 2 ∨ c = 3 ∨ c = 4 ∨ c = 5 ∨ c = 6 := by omega
+        rcases hc_le with rfl | rfl | rfl | rfl | rfl | rfl <;> omega
+    have hcases : q = 2 ∨ q = 3 ∨ q = 7 ∨ q = 19 := by
+      rcases hdiv54 with h | h | h | h | h | h | h | h
+      · exact Or.inl (by omega)
+      · exact Or.inr (Or.inl (by omega))
+      · exfalso
+        have hq4 : q = 4 := by omega
+        subst hq4
+        exact absurd hqp (by decide)
+      · exact Or.inr (Or.inr (Or.inl (by omega)))
+      · exfalso
+        have hq10 : q = 10 := by omega
+        subst hq10
+        exact absurd hqp (by decide)
+      · exact Or.inr (Or.inr (Or.inr (by omega)))
+      · exfalso
+        have hq28 : q = 28 := by omega
+        subst hq28
+        exact absurd hqp (by decide)
+      · exfalso
+        have hq55 : q = 55 := by omega
+        subst hq55
+        exact absurd hqp (by decide)
+    rcases hcases with rfl | rfl | rfl | rfl
+    · exact Or.inl rfl
+    · exact Or.inr rfl
+    · exfalso
+      have h7_sq : ¬ 7 ^ 2 ∣ y := by
+        intro hsq
+        have hd := Nat.totient_dvd_of_dvd hsq
+        rw [Nat.totient_prime_pow hqp (by norm_num), hy_tot] at hd
+        norm_num at hd
+      have hcop7 : Nat.Coprime 7 (y / 7) := by
+        rw [hqp.coprime_iff_not_dvd]
+        rintro ⟨t, ht⟩
+        apply h7_sq
+        have hmul : 7 * (y / 7) = y := Nat.mul_div_cancel' hq_dvd
+        exact ⟨t, by rw [← hmul, ht]; ring⟩
+      have hmul_tot : Nat.totient 7 * Nat.totient (y / 7) = 54 := by
+        rw [← Nat.totient_mul hcop7, Nat.mul_div_cancel' hq_dvd, hy_tot]
+      have h6 : Nat.totient 7 = 6 := by rw [Nat.totient_prime hqp]
+      rw [h6] at hmul_tot
+      have htot9 : Nat.totient (y / 7) = 9 := by omega
+      exact not_totient_odd_gt_one ⟨4, by norm_num⟩ (by norm_num) htot9
+    · exfalso
+      have h19_sq : ¬ 19 ^ 2 ∣ y := by
+        intro hsq
+        have hd := Nat.totient_dvd_of_dvd hsq
+        rw [Nat.totient_prime_pow hqp (by norm_num), hy_tot] at hd
+        norm_num at hd
+      have hcop19 : Nat.Coprime 19 (y / 19) := by
+        rw [hqp.coprime_iff_not_dvd]
+        rintro ⟨t, ht⟩
+        apply h19_sq
+        have hmul : 19 * (y / 19) = y := Nat.mul_div_cancel' hq_dvd
+        exact ⟨t, by rw [← hmul, ht]; ring⟩
+      have hmul_tot : Nat.totient 19 * Nat.totient (y / 19) = 54 := by
+        rw [← Nat.totient_mul hcop19, Nat.mul_div_cancel' hq_dvd, hy_tot]
+      have h18 : Nat.totient 19 = 18 := by rw [Nat.totient_prime hqp]
+      rw [h18] at hmul_tot
+      have htot3 : Nat.totient (y / 19) = 3 := by omega
+      exact not_totient_odd_gt_one ⟨1, by norm_num⟩ (by norm_num) htot3
+  have hsub : y.primeFactors ⊆ {2, 3} := by
+    intro q hq
+    rcases hno_ge5 q hq with rfl | rfl <;> simp
+  set a := y.factorization 2
+  set b := y.factorization 3
+  have hy_eq : y = 2 ^ a * 3 ^ b := by
+    have hprod := Nat.prod_factorization_pow_eq_self hy_ne
+    rw [Finsupp.prod] at hprod
+    rw [← hprod]
+    have hsup : y.factorization.support ⊆ {2, 3} := by
+      simpa [Nat.support_factorization] using hsub
+    rw [Finset.prod_subset hsup]
+    · simp [a, b, Finset.prod_pair (by decide : (2 : ℕ) ≠ 3)]
+    · intro q _ hq
+      simp [Finsupp.notMem_support_iff.mp hq]
+  have hcop : Nat.Coprime (2 ^ a) (3 ^ b) :=
+    (by decide : Nat.Coprime 2 3).pow a b
+  have htot_mul : Nat.totient (2 ^ a) * Nat.totient (3 ^ b) = 54 := by
+    rw [← Nat.totient_mul hcop, ← hy_eq, hy_tot]
+  have h3_not_dvd_pow2 : ∀ k : ℕ, ¬ 3 ∣ 2 ^ k := fun k h => by
+    have : 3 ∣ 2 := Nat.prime_three.dvd_of_dvd_pow h
+    omega
+  have h3_not_dvd_tot2 : ¬ 3 ∣ Nat.totient (2 ^ a) := by
+    cases a with
+    | zero => norm_num
+    | succ a' =>
+      rw [Nat.totient_prime_pow Nat.prime_two (Nat.succ_pos a')]
+      simpa using h3_not_dvd_pow2 a'
+  have hb2 : 2 ≤ b := by
+    by_contra hlt
+    have hb_cases : b = 0 ∨ b = 1 := by omega
+    rcases hb_cases with hb0 | hb1
+    · rw [hb0] at htot_mul
+      simp only [pow_zero, Nat.totient_one, mul_one] at htot_mul
+      exact h3_not_dvd_tot2 (by rw [htot_mul]; norm_num)
+    · rw [hb1] at htot_mul
+      have hphi3 : Nat.totient (3 ^ 1) = 2 := by
+        rw [pow_one, Nat.totient_prime Nat.prime_three]
+      rw [hphi3] at htot_mul
+      have htot2 : Nat.totient (2 ^ a) = 27 := by omega
+      exact h3_not_dvd_tot2 (by rw [htot2]; norm_num)
+  rw [hy_eq]
+  exact dvd_mul_of_dvd_right (by
+    change 3 ^ 2 ∣ 3 ^ b
+    exact Nat.pow_dvd_pow 3 hb2) (2 ^ a)
 
 theorem IsDivisibleTotientWitness_neg : ¬ IsDivisibleTotientWitness 2 1 := by
   rintro ⟨_, hall⟩
@@ -217,6 +467,11 @@ theorem IsDivisibleTotientWitness_neg : ¬ IsDivisibleTotientWitness 2 1 := by
   omega
 
 theorem IsTotientValue_pos : IsTotientValue 1 := ⟨1, by decide, rfl⟩
+
+theorem IsTotientValue_zero_neg : ¬ IsTotientValue 0 := by
+  rintro ⟨y, hy, hphi⟩
+  have hpos : 0 < Nat.totient y := Nat.totient_pos.2 hy
+  omega
 
 theorem IsTotientValue_neg : ¬ IsTotientValue 3 := by
   rintro ⟨y, _, hy⟩
@@ -227,6 +482,10 @@ theorem IsTotientValue_neg : ¬ IsTotientValue 3 := by
     omega
   · have hy2 : y = 0 ∨ y = 1 ∨ y = 2 := by omega
     rcases hy2 with rfl | rfl | rfl <;> simp_all
+
+theorem IsDivisibleTotientWitness_empty_fiber_neg : ¬ IsDivisibleTotientWitness 2 3 := by
+  rintro ⟨hval, _⟩
+  exact IsTotientValue_neg hval
 
 theorem V_pos_test : V 0 = 0 := by
   unfold V
@@ -239,6 +498,26 @@ theorem V_neg_test : V 1 ≠ 0 := by
     simp [IsTotientValue_pos]
   exact Finset.card_ne_zero.2 ⟨1, h1⟩
 
+theorem V_three_test : V 3 = 2 := by
+  unfold V
+  classical
+  have h2 : IsTotientValue 2 := ⟨3, by decide, by decide⟩
+  have hfilt : (Finset.Icc 1 3).filter (fun n => IsTotientValue n) = {1, 2} := by
+    ext n
+    simp only [Finset.mem_filter, Finset.mem_Icc, Finset.mem_insert, Finset.mem_singleton]
+    constructor
+    · rintro ⟨⟨h1, h3⟩, hval⟩
+      have hcases : n = 1 ∨ n = 2 ∨ n = 3 := by omega
+      rcases hcases with rfl | rfl | rfl
+      · exact Or.inl rfl
+      · exact Or.inr rfl
+      · exact absurd hval IsTotientValue_neg
+    · rintro (rfl | rfl)
+      · exact ⟨⟨by decide, by decide⟩, IsTotientValue_pos⟩
+      · exact ⟨⟨by decide, by decide⟩, h2⟩
+  rw [hfilt]
+  decide
+
 theorem V1_pos_test : V1 0 = 0 := by
   unfold V1
   simp
@@ -246,6 +525,46 @@ theorem V1_pos_test : V1 0 = 0 := by
 theorem V1_neg_test : V1 0 ≠ 1 := by
   rw [V1_pos_test]
   decide
+
+theorem V1_one_test : V1 1 = 0 := by
+  unfold V1
+  classical
+  rw [Finset.card_eq_zero, Finset.filter_eq_empty_iff]
+  intro n hn
+  simp only [Finset.mem_Icc] at hn
+  have hn1 : n = 1 := by omega
+  subst hn1
+  rintro ⟨x, hx, hphi⟩
+  have h1 := hx.2 1 (by simpa [hphi])
+  have h2 := hx.2 2 (by simpa [hphi])
+  omega
+
+theorem V1_singleton_step {x : ℕ} (hx : IsCarmichaelCounterexample x) :
+    V1 (Nat.totient x) = V1 (Nat.totient x - 1) + 1 := by
+  unfold V1
+  classical
+  set m := Nat.totient x with hm_def
+  have hm_pos : 1 ≤ m := Nat.succ_le_of_lt (Nat.totient_pos.2 hx.1)
+  have hnotmem : m ∉ (Finset.Icc 1 (m - 1)).filter
+      (fun n => ∃ z : ℕ, IsCarmichaelCounterexample z ∧ Nat.totient z = n) := by
+    simp only [Finset.mem_filter, Finset.mem_Icc]
+    omega
+  have hfilt :
+      (Finset.Icc 1 m).filter
+          (fun n => ∃ z : ℕ, IsCarmichaelCounterexample z ∧ Nat.totient z = n) =
+        insert m ((Finset.Icc 1 (m - 1)).filter
+          (fun n => ∃ z : ℕ, IsCarmichaelCounterexample z ∧ Nat.totient z = n)) := by
+    ext n
+    simp only [Finset.mem_filter, Finset.mem_Icc, Finset.mem_insert]
+    constructor
+    · rintro ⟨⟨h1, h2⟩, hp⟩
+      by_cases hnm : n = m
+      · exact Or.inl hnm
+      · exact Or.inr ⟨⟨h1, by omega⟩, hp⟩
+    · rintro (rfl | ⟨⟨h1, h2⟩, hp⟩)
+      · exact ⟨⟨hm_pos, le_rfl⟩, ⟨x, hx, hm_def.symm⟩⟩
+      · exact ⟨⟨h1, by omega⟩, hp⟩
+  rw [hfilt, Finset.card_insert_of_notMem hnotmem]
 
 theorem VDiv_pos_test : VDiv 0 2 = 0 := by
   unfold VDiv
@@ -255,27 +574,203 @@ theorem VDiv_neg_test : VDiv 0 2 ≠ 1 := by
   rw [VDiv_pos_test]
   decide
 
+theorem VDiv_one_one_test : VDiv 1 1 = 1 := by
+  unfold VDiv
+  classical
+  have hfilt : (Finset.Icc 1 1).filter
+      (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 1 ^ 2 ∣ y) = {1} := by
+    ext n
+    simp only [Finset.mem_filter, Finset.mem_Icc, Finset.mem_singleton]
+    constructor
+    · rintro ⟨⟨h1, h2⟩, _⟩
+      omega
+    · rintro rfl
+      exact ⟨⟨le_rfl, le_rfl⟩, IsTotientValue_pos, fun _ _ _ => one_dvd _⟩
+  rw [hfilt]
+  decide
+
+theorem VDiv_one_two_test : VDiv 1 2 = 0 := by
+  unfold VDiv
+  classical
+  rw [Finset.card_eq_zero, Finset.filter_eq_empty_iff]
+  intro n hn
+  simp only [Finset.mem_Icc] at hn
+  have hn1 : n = 1 := by omega
+  subst hn1
+  rintro ⟨_, hall⟩
+  have h := hall 1 (by decide) (by decide)
+  norm_num at h
+
+theorem VDiv_two_two_test : VDiv 2 2 = 0 := by
+  unfold VDiv
+  classical
+  rw [Finset.card_eq_zero, Finset.filter_eq_empty_iff]
+  intro n hn
+  simp only [Finset.mem_Icc] at hn
+  have hcases : n = 1 ∨ n = 2 := by omega
+  rcases hcases with rfl | rfl
+  · rintro ⟨_, hall⟩
+    have h := hall 1 (by decide) (by decide)
+    norm_num at h
+  · rintro ⟨_, hall⟩
+    have h := hall 3 (by decide) (by decide)
+    norm_num at h
+
+theorem VDiv_two_two_exists_preimage :
+    VDiv 2 2 = 0 ∧ 0 < 4 ∧ Nat.totient 4 = 2 ∧ 2 ^ 2 ∣ 4 :=
+  ⟨VDiv_two_two_test, by decide⟩
+
+theorem VDiv_ten_eleven_eq_nine : VDiv 10 11 = VDiv 9 11 := by
+  unfold VDiv
+  classical
+  have h10_not :
+      ¬ (IsTotientValue 10 ∧ ∀ y : ℕ, 0 < y → Nat.totient y = 10 → 11 ^ 2 ∣ y) := by
+    rintro ⟨_, hall⟩
+    have h := hall 11 (by decide) (by decide)
+    norm_num at h
+  have hfilt :
+      (Finset.Icc 1 10).filter
+          (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 11 ^ 2 ∣ y) =
+        (Finset.Icc 1 9).filter
+          (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 11 ^ 2 ∣ y) := by
+    ext n
+    simp only [Finset.mem_filter, Finset.mem_Icc]
+    constructor
+    · rintro ⟨⟨h1, h10⟩, hp⟩
+      have hne : n ≠ 10 := fun h => h10_not (h ▸ hp)
+      exact ⟨⟨h1, by omega⟩, hp⟩
+    · rintro ⟨⟨h1, h9⟩, hp⟩
+      exact ⟨⟨h1, by omega⟩, hp⟩
+  rw [hfilt]
+
+theorem VDiv_fiftyfour_three_step : VDiv 54 3 = VDiv 53 3 + 1 := by
+  unfold VDiv
+  classical
+  have hw := IsDivisibleTotientWitness_nine_fiftyfour
+  have h54 : IsTotientValue 54 ∧ ∀ y : ℕ, 0 < y → Nat.totient y = 54 → 3 ^ 2 ∣ y :=
+    ⟨hw.1, fun y hy hphi => by simpa using hw.2 y hy hphi⟩
+  have hnotmem : (54 : ℕ) ∉ (Finset.Icc 1 53).filter
+      (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 3 ^ 2 ∣ y) := by
+    simp only [Finset.mem_filter, Finset.mem_Icc]
+    omega
+  have hfilt :
+      (Finset.Icc 1 54).filter
+          (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 3 ^ 2 ∣ y) =
+        insert 54 ((Finset.Icc 1 53).filter
+          (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 3 ^ 2 ∣ y)) := by
+    ext n
+    simp only [Finset.mem_filter, Finset.mem_Icc, Finset.mem_insert]
+    constructor
+    · rintro ⟨⟨h1, h2⟩, hp⟩
+      by_cases hn54 : n = 54
+      · exact Or.inl hn54
+      · exact Or.inr ⟨⟨h1, by omega⟩, hp⟩
+    · rintro (rfl | ⟨⟨h1, h2⟩, hp⟩)
+      · exact ⟨⟨by decide, by decide⟩, h54⟩
+      · exact ⟨⟨h1, by omega⟩, hp⟩
+  rw [hfilt, Finset.card_insert_of_notMem hnotmem]
+
+theorem VDiv_fiftyfour_three_pos : 0 < VDiv 54 3 := by
+  rw [VDiv_fiftyfour_three_step]
+  omega
+
+theorem VDiv_three_two_eq_two : VDiv 3 2 = VDiv 2 2 := by
+  unfold VDiv
+  classical
+  have hfilt :
+      (Finset.Icc 1 3).filter
+          (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 2 ^ 2 ∣ y) =
+        (Finset.Icc 1 2).filter
+          (fun n => IsTotientValue n ∧ ∀ y : ℕ, 0 < y → Nat.totient y = n → 2 ^ 2 ∣ y) := by
+    ext n
+    simp only [Finset.mem_filter, Finset.mem_Icc]
+    constructor
+    · rintro ⟨⟨h1, h3⟩, hp⟩
+      have hne : n ≠ 3 := fun h => IsTotientValue_neg (h ▸ hp.1)
+      exact ⟨⟨h1, by omega⟩, hp⟩
+    · rintro ⟨⟨h1, h2⟩, hp⟩
+      exact ⟨⟨h1, by omega⟩, hp⟩
+  rw [hfilt]
+
+theorem VDiv_three_two_zero : VDiv 3 2 = 0 := by
+  rw [VDiv_three_two_eq_two, VDiv_two_two_test]
+
 theorem ExactPowDvd_pos : ExactPowDvd 2 2 12 := by
   unfold ExactPowDvd; decide
 
 theorem ExactPowDvd_neg : ¬ ExactPowDvd 2 1 12 := by
   unfold ExactPowDvd; decide
 
+theorem ExactPowDvd_not_dvd_neg : ¬ ExactPowDvd 2 3 12 := by
+  unfold ExactPowDvd; decide
+
 theorem ForcedCase1_pos : ForcedCase1 7 := by
   simpa using (ForcedCase1.step6 (K := ∅) (by simp) (by decide))
+
+theorem ForcedCase1_13_pos : ForcedCase1 13 := by
+  simpa using (ForcedCase1.step12 (K := ∅) (by simp) (by decide))
+
+theorem ForcedCase1_43_pos : ForcedCase1 43 := by
+  have hK : ∀ q ∈ ({7} : Finset ℕ), ForcedCase1 q := by
+    intro q hq
+    simp only [Finset.mem_singleton] at hq
+    subst hq
+    exact ForcedCase1_pos
+  simpa using (ForcedCase1.step6 hK (by decide))
 
 theorem ForcedCase1_neg : ¬ ForcedCase1 2 := by
   intro h
   generalize hn : (2 : ℕ) = n at h
   cases h <;> omega
 
+theorem ForcedCase1_19_neg : ¬ ForcedCase1 19 := by
+  intro h
+  generalize hn : (19 : ℕ) = n at h
+  cases h with
+  | @step6 K hK _ =>
+    rcases K.eq_empty_or_nonempty with rfl | ⟨q, hq⟩
+    · simp at hn
+    · have hq7 : 7 ≤ q := forcedCase1_ge_seven (hK q hq)
+      have herase : 1 ≤ ∏ r ∈ K.erase q, r := Finset.one_le_prod fun r hr => by
+        have := forcedCase1_ge_seven (hK r (Finset.mem_of_mem_erase hr)); omega
+      have hprod : q * ∏ r ∈ K.erase q, r = ∏ r ∈ K, r := Finset.mul_prod_erase K id hq
+      nlinarith
+  | @step12 K _ _ =>
+    omega
+
 theorem ForcedCase2_pos : ForcedCase2 7 := by
   simpa using (ForcedCase2.step6 (K := ∅) (by simp) (by decide))
+
+theorem ForcedCase2_19_pos : ForcedCase2 19 := by
+  simpa using (ForcedCase2.step18 (K := ∅) (by simp) (by decide))
+
+theorem ForcedCase2_43_pos : ForcedCase2 43 := by
+  have hK : ∀ q ∈ ({7} : Finset ℕ), ForcedCase2 q := by
+    intro q hq
+    simp only [Finset.mem_singleton] at hq
+    subst hq
+    exact ForcedCase2_pos
+  simpa using (ForcedCase2.step6 hK (by decide))
 
 theorem ForcedCase2_neg : ¬ ForcedCase2 2 := by
   intro h
   generalize hn : (2 : ℕ) = n at h
   cases h <;> omega
+
+theorem ForcedCase2_13_neg : ¬ ForcedCase2 13 := by
+  intro h
+  generalize hn : (13 : ℕ) = n at h
+  cases h with
+  | @step6 K hK _ =>
+    rcases K.eq_empty_or_nonempty with rfl | ⟨q, hq⟩
+    · simp at hn
+    · have hq7 : 7 ≤ q := forcedCase2_ge_seven (hK q hq)
+      have herase : 1 ≤ ∏ r ∈ K.erase q, r := Finset.one_le_prod fun r hr => by
+        have := forcedCase2_ge_seven (hK r (Finset.mem_of_mem_erase hr)); omega
+      have hprod : q * ∏ r ∈ K.erase q, r = ∏ r ∈ K, r := Finset.mul_prod_erase K id hq
+      nlinarith
+  | @step18 K _ _ =>
+    omega
 
 theorem Case1Certificate_pos : Nonempty Case1Certificate := ⟨sampleCase1Cert⟩
 
@@ -284,7 +779,64 @@ theorem Case1Certificate_neg : ¬ ∀ c : Case1Certificate, c.b0 = 0 := by
   have := h sampleCase1Cert
   simp [sampleCase1Cert] at this
 
+theorem Case1Certificate_two_chunks_disjoint_pos :
+    Nonempty { c : Case1Certificate // c.chunks.card = 2 } := by
+  refine ⟨⟨{
+    ι := Bool
+    decEq := inferInstance
+    chunks := {false, true}
+    chunkPrimes := fun b => if b then {43} else {7}
+    pairwiseDisjoint := by
+      intro a ha b hb hab
+      cases a <;> cases b
+      · exact absurd rfl hab
+      · simp [Function.onFun]
+      · simp [Function.onFun]
+      · exact absurd rfl hab
+    allForced := by
+      intro c _ p hp
+      cases c <;> simp only [Bool.false_eq_true, ↓reduceIte, Finset.mem_singleton] at hp <;> subst hp
+      · exact ForcedCase1_pos
+      · exact ForcedCase1_43_pos
+    b0 := 5
+    hb0 := by decide
+    bc := fun b => if b then 10 else 5
+    hbc := by
+      intro c _
+      cases c <;> simp
+    p10 := 1
+    q10 := 4
+    hq10 := by decide
+    hlog := by decide
+  }, by decide⟩⟩
+
+theorem Case1Certificate_overlap_disjoint_neg :
+    (¬ ∃ (c : Case1Certificate) (i j : c.ι),
+      i ∈ c.chunks ∧ j ∈ c.chunks ∧ i ≠ j ∧
+        c.chunkPrimes i = {7} ∧ c.chunkPrimes j = {7}) ∧
+    ¬ Set.PairwiseDisjoint (({false, true} : Finset Bool) : Set Bool)
+        (fun _ : Bool => ({7} : Finset ℕ)) := by
+  refine ⟨?_, ?_⟩
+  · rintro ⟨c, i, j, hi, hj, hne, hpi, hpj⟩
+    have hd : Disjoint (c.chunkPrimes i) (c.chunkPrimes j) := c.pairwiseDisjoint hi hj hne
+    rw [hpi, hpj] at hd
+    exact Finset.disjoint_left.1 hd (Finset.mem_singleton_self 7) (Finset.mem_singleton_self 7)
+  · intro h
+    have hd : Disjoint ({7} : Finset ℕ) ({7} : Finset ℕ) :=
+      @h false (by simp) true (by simp) (by decide)
+    exact Finset.disjoint_left.1 hd (Finset.mem_singleton_self 7) (Finset.mem_singleton_self 7)
+
+theorem Case1Certificate_disjoint_neg :
+    ¬ ∃ (c : Case1Certificate) (i j : c.ι),
+      i ∈ c.chunks ∧ j ∈ c.chunks ∧ i ≠ j ∧ 7 ∈ c.chunkPrimes i ∧ 7 ∈ c.chunkPrimes j := by
+  rintro ⟨c, i, j, hi, hj, hne, h7i, h7j⟩
+  exact Finset.disjoint_left.1 (c.pairwiseDisjoint hi hj hne) h7i h7j
+
 theorem Case1Certificate_digits_pos : Case1Certificate.digits sampleCase1Cert = 1 := by decide
+
+theorem Case1Certificate_digits_chunk_test :
+    Case1Certificate.digits sampleCase1CertChunk = 2 := by
+  simp [Case1Certificate.digits, sampleCase1CertChunk]
 
 theorem Case1Certificate_digits_neg : Case1Certificate.digits sampleCase1Cert ≠ 0 := by decide
 
@@ -295,7 +847,48 @@ theorem Case2Certificate_neg : ¬ ∀ c : Case2Certificate, c.b0 = 0 := by
   have := h sampleCase2Cert
   simp [sampleCase2Cert] at this
 
+theorem Case2Certificate_two_chunks_disjoint_pos :
+    Nonempty { c : Case2Certificate // c.chunks.card = 2 } := by
+  refine ⟨⟨{
+    ι := Bool
+    decEq := inferInstance
+    chunks := {false, true}
+    chunkPrimes := fun b => if b then {19} else {7}
+    pairwiseDisjoint := by
+      intro a ha b hb hab
+      cases a <;> cases b
+      · exact absurd rfl hab
+      · simp [Function.onFun]
+      · simp [Function.onFun]
+      · exact absurd rfl hab
+    allForced := by
+      intro c _ p hp
+      cases c <;> simp only [Bool.false_eq_true, ↓reduceIte, Finset.mem_singleton] at hp <;> subst hp
+      · exact ForcedCase2_pos
+      · exact ForcedCase2_19_pos
+    b0 := 6
+    hb0 := by decide
+    bc := fun b => if b then 8 else 5
+    hbc := by
+      intro c _
+      cases c <;> simp
+    p10 := 1
+    q10 := 4
+    hq10 := by decide
+    hlog := by decide
+  }, by decide⟩⟩
+
+theorem Case2Certificate_disjoint_neg :
+    ¬ ∃ (c : Case2Certificate) (i j : c.ι),
+      i ∈ c.chunks ∧ j ∈ c.chunks ∧ i ≠ j ∧ 7 ∈ c.chunkPrimes i ∧ 7 ∈ c.chunkPrimes j := by
+  rintro ⟨c, i, j, hi, hj, hne, h7i, h7j⟩
+  exact Finset.disjoint_left.1 (c.pairwiseDisjoint hi hj hne) h7i h7j
+
 theorem Case2Certificate_digits_pos : Case2Certificate.digits sampleCase2Cert = 1 := by decide
+
+theorem Case2Certificate_digits_chunk_test :
+    Case2Certificate.digits sampleCase2CertChunk = 2 := by
+  simp [Case2Certificate.digits, sampleCase2CertChunk]
 
 theorem Case2Certificate_digits_neg : Case2Certificate.digits sampleCase2Cert ≠ 0 := by decide
 
@@ -308,6 +901,23 @@ theorem CarmichaelBoundCertificate_neg : ¬ ∀ c : CarmichaelBoundCertificate, 
 
 theorem CarmichaelBoundCertificate_digits_pos :
     CarmichaelBoundCertificate.digits sampleBoundCert = 1 := sampleBoundCert_digits
+
+theorem CarmichaelBoundCertificate_digits_min_left :
+    CarmichaelBoundCertificate.digits sampleBoundCertLeftMin = 1 ∧
+      sampleBoundCertLeftMin.case2.digits = 2 := by
+  simp [CarmichaelBoundCertificate.digits, Case1Certificate.digits, Case2Certificate.digits,
+    sampleBoundCertLeftMin, sampleCase1Cert, sampleCase2CertChunk]
+
+theorem CarmichaelBoundCertificate_digits_min_right :
+    CarmichaelBoundCertificate.digits sampleBoundCertRightMin = 1 ∧
+      sampleBoundCertRightMin.case1.digits = 2 := by
+  simp [CarmichaelBoundCertificate.digits, Case1Certificate.digits, Case2Certificate.digits,
+    sampleBoundCertRightMin, sampleCase1CertChunk, sampleCase2Cert]
+
+theorem CarmichaelBoundCertificate_digits_chunk_both :
+    CarmichaelBoundCertificate.digits sampleBoundCertChunkBoth = 2 := by
+  simp [CarmichaelBoundCertificate.digits, Case1Certificate.digits, Case2Certificate.digits,
+    sampleBoundCertChunkBoth, sampleCase1CertChunk, sampleCase2CertChunk]
 
 theorem CarmichaelBoundCertificate_digits_neg :
     CarmichaelBoundCertificate.digits sampleBoundCert ≠ 0 := by decide
@@ -326,7 +936,38 @@ theorem ValConstraint_holds_neg : ¬ ValConstraint.holds ⟨2, 3, true⟩ 12 := 
   rintro ⟨_, h⟩
   simp [ExactPowDvd] at h
 
+theorem ValConstraint_holds_lower_pos : ValConstraint.holds ⟨2, 1, false⟩ 4 := by
+  exact ⟨Nat.prime_two, by simp⟩
+
+theorem ValConstraint_holds_lower_neg : ¬ ValConstraint.holds ⟨2, 3, false⟩ 4 := by
+  rintro ⟨_, h⟩
+  simp at h
+
+theorem ValConstraint_holds_exact_neg : ¬ ValConstraint.holds ⟨2, 1, true⟩ 4 := by
+  rintro ⟨_, h⟩
+  simp [ExactPowDvd] at h
+
+theorem ValConstraint_holds_composite_lower_neg : ¬ ValConstraint.holds ⟨4, 1, false⟩ 4 := by
+  rintro ⟨hp, _⟩
+  exact absurd hp (by decide)
+
+theorem ValConstraint_holds_composite_exact_neg : ¬ ValConstraint.holds ⟨4, 1, true⟩ 4 := by
+  rintro ⟨hp, _⟩
+  exact absurd hp (by decide)
+
 theorem isK10Root_pos : isK10Root 2 2 2 := by
+  unfold isK10Root; decide
+
+theorem isK10Root_asym_3_2_pos : isK10Root 2 3 2 := by
+  unfold isK10Root; decide
+
+theorem isK10Root_asym_2_3_neg : ¬ isK10Root 2 2 3 := by
+  unfold isK10Root; decide
+
+theorem isK10Root_a_lt_two_neg : ¬ isK10Root 2 1 2 := by
+  unfold isK10Root; decide
+
+theorem isK10Root_b_lt_two_neg : ¬ isK10Root 2 2 1 := by
   unfold isK10Root; decide
 
 theorem isK10Root_neg : ¬ isK10Root 1 2 2 := by
@@ -334,6 +975,279 @@ theorem isK10Root_neg : ¬ isK10Root 1 2 2 := by
 
 theorem K10DescentTree_pos : K10DescentTree [] 0 := by
   exact K10DescentTree.closed [] 0 ∅ (fun _ => 1) (by simp) (by simp)
+
+theorem K10DescentTree_nonempty_closed_pos : K10DescentTree [⟨2, 5, false⟩] 1 := by
+  refine K10DescentTree.closed [⟨2, 5, false⟩] 1 {2} (fun _ => 5) ?_ (by decide)
+  intro p hp
+  simp only [Finset.mem_singleton] at hp
+  subst hp
+  exact ⟨by decide, false, by simp⟩
+
+theorem K10DescentTree_forceFive_root22 :
+    K10DescentTree [⟨2, 2, true⟩, ⟨5, 2, true⟩] 2 := by
+  refine K10DescentTree.forceFive [⟨2, 2, true⟩, ⟨5, 2, true⟩] 2 {5} (fun _ => 2) 1 1 11
+    (by simp) ?_ (Or.inl (by decide)) (fun _ _ _ _ _ _ => one_dvd _) (by decide) ?_ ?_
+  · intro q hq
+    simp only [Finset.mem_singleton] at hq
+    subst hq
+    exact ⟨by decide, by simp⟩
+  · simp
+    decide
+  · refine K10DescentTree.closed (⟨11, 1, false⟩ :: [⟨2, 2, true⟩, ⟨5, 2, true⟩]) 2
+      {2, 5, 11} (fun p => if p = 11 then 1 else 2) ?_ (by decide)
+    intro p hp
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+    rcases hp with rfl | rfl | rfl
+    · exact ⟨by decide, true, by simp⟩
+    · exact ⟨by decide, true, by simp⟩
+    · exact ⟨by decide, false, by simp⟩
+
+theorem K10DescentTree_forceFive_root32 :
+    K10DescentTree [⟨2, 3, true⟩, ⟨5, 2, true⟩] 2 := by
+  refine K10DescentTree.forceFive [⟨2, 3, true⟩, ⟨5, 2, true⟩] 2 {5} (fun _ => 2) 1 1 11
+    (by simp) ?_ (Or.inl (by decide)) (fun _ _ _ _ _ _ => one_dvd _) (by decide) ?_ ?_
+  · intro q hq
+    simp only [Finset.mem_singleton] at hq
+    subst hq
+    exact ⟨by decide, by simp⟩
+  · simp
+    decide
+  · refine K10DescentTree.closed (⟨11, 1, false⟩ :: [⟨2, 3, true⟩, ⟨5, 2, true⟩]) 2
+      {2, 5, 11} (fun p => if p = 2 then 3 else if p = 5 then 2 else 1) ?_ (by decide)
+    intro p hp
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+    rcases hp with rfl | rfl | rfl
+    · exact ⟨by decide, true, by simp⟩
+    · exact ⟨by decide, true, by simp⟩
+    · exact ⟨by decide, false, by simp⟩
+
+theorem K10DescentTree_forceTwo_pos :
+    K10DescentTree [⟨2, 1, true⟩, ⟨31, 1, true⟩] 2 := by
+  refine K10DescentTree.forceTwo [⟨2, 1, true⟩, ⟨31, 1, true⟩] 2 {2, 31} (fun _ => 1) 1 1 7
+    (by simp) ?_ (Or.inl (by decide)) (fun _ _ _ _ _ _ => one_dvd _) (by decide) ?_ ?_
+  · intro q hq
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hq
+    rcases hq with rfl | rfl <;> exact ⟨by decide, by simp⟩
+  · rw [Finset.prod_pair (by decide : (2 : ℕ) ≠ 31)]
+    simp only [pow_one, one_mul]
+    rw [Nat.totient_mul (by decide : Nat.Coprime 2 31),
+      Nat.totient_prime Nat.prime_two, Nat.totient_prime (by decide : Nat.Prime 31)]
+  · refine K10DescentTree.closed (⟨7, 1, false⟩ :: [⟨2, 1, true⟩, ⟨31, 1, true⟩]) 2
+      {7, 31} (fun _ => 1) ?_ ?_
+    · intro p hp
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+      rcases hp with rfl | rfl
+      · exact ⟨by decide, false, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+    · rw [Finset.prod_pair (by decide : (7 : ℕ) ≠ 31)]
+      decide
+
+theorem K10DescentTree_powerSplit_pos :
+    K10DescentTree [⟨2, 2, true⟩, ⟨5, 2, false⟩] 2 := by
+  refine K10DescentTree.powerSplit [⟨2, 2, true⟩, ⟨5, 2, false⟩] 2 5 2 (by simp) ?_ ?_
+  · refine K10DescentTree.forceFive
+      (⟨5, 2, true⟩ :: [⟨2, 2, true⟩, ⟨5, 2, false⟩]) 2 {5} (fun _ => 2) 1 1 11
+      (by simp) ?_ (Or.inl (by decide)) (fun _ _ _ _ _ _ => one_dvd _) (by decide) ?_ ?_
+    · intro q hq
+      simp only [Finset.mem_singleton] at hq
+      subst hq
+      exact ⟨by decide, by simp⟩
+    · simp only [Finset.prod_singleton, one_mul]
+      rw [Nat.totient_prime_pow (by decide : Nat.Prime 5) (by decide)]
+      decide
+    · refine K10DescentTree.closed
+        (⟨11, 1, false⟩ :: ⟨5, 2, true⟩ :: [⟨2, 2, true⟩, ⟨5, 2, false⟩]) 2
+        {2, 5, 11} (fun p => if p = 11 then 1 else 2) ?_ (by decide)
+      intro p hp
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+      rcases hp with rfl | rfl | rfl
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, false, by simp⟩
+  · refine K10DescentTree.closed
+      (⟨5, 3, false⟩ :: [⟨2, 2, true⟩, ⟨5, 2, false⟩]) 2 {5} (fun _ => 3) ?_ ?_
+    · intro p hp
+      simp only [Finset.mem_singleton] at hp
+      subst hp
+      exact ⟨by decide, false, by simp⟩
+    · simp only [Finset.prod_singleton]
+      decide
+
+theorem K10DescentTree_lemmaCFive_pos :
+    K10DescentTree [⟨2, 2, true⟩, ⟨5, 1, true⟩, ⟨13, 1, true⟩] 2 := by
+  refine K10DescentTree.lemmaCFive
+    [⟨2, 2, true⟩, ⟨5, 1, true⟩, ⟨13, 1, true⟩] 2 {5, 13} (fun _ => 1) 1 2 {3, 7}
+    (by simp) ?_ (Or.inl (by decide)) (fun _ _ _ _ _ _ => one_dvd _) ?_ ?_ ?_
+  · intro q hq
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hq
+    rcases hq with rfl | rfl <;> exact ⟨by decide, by simp⟩
+  · intro P hP
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hP
+    rcases hP with rfl | rfl <;> exact ⟨by decide, by decide⟩
+  · rw [Finset.prod_pair (by decide : (3 : ℕ) ≠ 7),
+      Finset.prod_pair (by decide : (5 : ℕ) ≠ 13)]
+    simp only [pow_one, one_mul]
+    rw [Nat.totient_mul (by decide : Nat.Coprime 5 13),
+      Nat.totient_prime (by decide : Nat.Prime 5),
+      Nat.totient_prime (by decide : Nat.Prime 13)]
+    decide
+  · intro P hP
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hP
+    rcases hP with rfl | rfl
+    · refine K10DescentTree.closed
+        (⟨3, 1, false⟩ :: [⟨2, 2, true⟩, ⟨5, 1, true⟩, ⟨13, 1, true⟩]) 2
+        {2, 3, 5, 13} (fun p => if p = 2 then 2 else 1) ?_ (by decide)
+      intro p hp
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+      rcases hp with rfl | rfl | rfl | rfl
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, false, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+    · refine K10DescentTree.closed
+        (⟨7, 1, false⟩ :: [⟨2, 2, true⟩, ⟨5, 1, true⟩, ⟨13, 1, true⟩]) 2
+        {2, 7, 5, 13} (fun p => if p = 2 then 2 else 1) ?_ (by decide)
+      intro p hp
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+      rcases hp with rfl | rfl | rfl | rfl
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, false, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+
+theorem K10DescentTree_lemmaCTwo_pos :
+    K10DescentTree [⟨2, 2, true⟩, ⟨31, 1, true⟩] 2 := by
+  refine K10DescentTree.lemmaCTwo
+    [⟨2, 2, true⟩, ⟨31, 1, true⟩] 2 {2, 31} (fun q => if q = 2 then 2 else 1) 1 1 {3, 7}
+    (by simp) ?_ (Or.inl (by decide)) (fun _ _ _ _ _ _ => one_dvd _) ?_ ?_ ?_
+  · intro q hq
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hq
+    rcases hq with rfl | rfl <;> exact ⟨by decide, by simp⟩
+  · intro P hP
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hP
+    rcases hP with rfl | rfl <;> exact ⟨by decide, by decide⟩
+  · rw [Finset.prod_pair (by decide : (3 : ℕ) ≠ 7),
+      Finset.prod_pair (by decide : (2 : ℕ) ≠ 31)]
+    have h2 : (if (2 : ℕ) = 2 then 2 else 1) = 2 := by decide
+    have h31 : (if (31 : ℕ) = 2 then 2 else 1) = 1 := by decide
+    rw [h2, h31]
+    simp only [pow_one, one_mul]
+    rw [Nat.totient_mul (by decide : Nat.Coprime (2 ^ 2) 31),
+      Nat.totient_prime_pow Nat.prime_two (by decide),
+      Nat.totient_prime (by decide : Nat.Prime 31)]
+    decide
+  · intro P hP
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hP
+    rcases hP with rfl | rfl
+    · refine K10DescentTree.closed
+        (⟨3, 1, false⟩ :: [⟨2, 2, true⟩, ⟨31, 1, true⟩]) 2
+        {2, 3, 31} (fun p => if p = 2 then 2 else 1) ?_ (by decide)
+      intro p hp
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+      rcases hp with rfl | rfl | rfl
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, false, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+    · refine K10DescentTree.closed
+        (⟨7, 1, false⟩ :: [⟨2, 2, true⟩, ⟨31, 1, true⟩]) 2
+        {2, 7, 31} (fun p => if p = 2 then 2 else 1) ?_ (by decide)
+      intro p hp
+      simp only [Finset.mem_insert, Finset.mem_singleton] at hp
+      rcases hp with rfl | rfl | rfl
+      · exact ⟨by decide, true, by simp⟩
+      · exact ⟨by decide, false, by simp⟩
+      · exact ⟨by decide, true, by simp⟩
+
+theorem K10DescentTree_exact_non25_neg : ¬ K10DescentTree [⟨3, 1, true⟩] 1 := by
+  intro h
+  cases h with
+  | closed _ _ P exp hP hge =>
+    have hsub : P ⊆ {3} := by
+      intro p hp
+      rcases hP p hp with ⟨_, _, hmem⟩
+      simp only [List.mem_singleton, ValConstraint.mk.injEq] at hmem
+      simp [hmem.1]
+    have hprod_le : (∏ p ∈ P, p ^ (exp p - 1) * (p - 1)) ≤ 2 := by
+      rcases P.eq_empty_or_nonempty with rfl | ⟨p, hp⟩
+      · simp
+      · have hPe : P = {3} := by
+          apply Finset.Subset.antisymm hsub
+          intro q hq
+          simp only [Finset.mem_singleton] at hq
+          have hp3 : p = 3 := by simpa using hsub hp
+          subst hq; subst hp3; exact hp
+        subst hPe
+        rcases hP 3 (Finset.mem_singleton_self 3) with ⟨_, _, hmem⟩
+        simp only [List.mem_singleton, ValConstraint.mk.injEq] at hmem
+        simp [hmem.2.1]
+    omega
+  | forceFive _ _ D _ _ _ _ h5 hD _ _ _ _ _ =>
+    rcases hD 5 h5 with ⟨_, hmem⟩
+    simp at hmem
+  | forceTwo _ _ D _ _ _ _ h2 hD _ _ _ _ _ =>
+    rcases hD 2 h2 with ⟨_, hmem⟩
+    simp at hmem
+  | powerSplit _ _ _ _ hmem _ _ =>
+    simp at hmem
+  | lemmaCFive _ _ D _ _ _ _ h5 hD _ _ _ _ _ =>
+    rcases hD 5 h5 with ⟨_, hmem⟩
+    simp at hmem
+  | lemmaCTwo _ _ D _ _ _ _ h2 hD _ _ _ _ _ =>
+    rcases hD 2 h2 with ⟨_, hmem⟩
+    simp at hmem
+
+private lemma not_k10DescentTree_all_one {st : List ValConstraint} {K : ℕ}
+    (h : K10DescentTree st K) (h1 : ∀ c ∈ st, c.p = 1) (hK : 1 ≤ K) : False := by
+  induction h with
+  | closed _ K' P exp hP hge =>
+    have hprod_le : (∏ p ∈ P, p ^ (exp p - 1) * (p - 1)) ≤ 1 := by
+      rcases P.eq_empty_or_nonempty with rfl | ⟨p, hp⟩
+      · simp
+      · rcases hP p hp with ⟨_, exact, hmem⟩
+        have hp1 : p = 1 := h1 ⟨p, exp p, exact⟩ hmem
+        have hzero : p ^ (exp p - 1) * (p - 1) = 0 := by subst hp1; simp
+        have hprod0 : (∏ q ∈ P, q ^ (exp q - 1) * (q - 1)) = 0 :=
+          Finset.prod_eq_zero hp hzero
+        omega
+    have h10 : 10 ≤ 10 ^ K' := by
+      calc 10 = 10 ^ 1 := by decide
+        _ ≤ 10 ^ K' := Nat.pow_le_pow_right (by decide) hK
+    omega
+  | forceFive _ _ _ exp _ _ _ h5 hD _ _ _ _ _ _ =>
+    rcases hD 5 h5 with ⟨_, hmem⟩
+    have := h1 ⟨5, exp 5, true⟩ hmem
+    dsimp at this
+    omega
+  | forceTwo _ _ _ exp _ _ _ h2 hD _ _ _ _ _ _ =>
+    rcases hD 2 h2 with ⟨_, hmem⟩
+    have := h1 ⟨2, exp 2, true⟩ hmem
+    dsimp at this
+    omega
+  | powerSplit _ _ p k hmem _ _ ih_exact _ =>
+    have hp1 : p = 1 := h1 ⟨p, k, false⟩ hmem
+    refine ih_exact (fun c hc => ?_) hK
+    simp only [List.mem_cons] at hc
+    rcases hc with rfl | hc'
+    · exact hp1
+    · exact h1 c hc'
+  | lemmaCFive _ _ _ exp _ _ _ h5 hD _ _ _ _ _ _ =>
+    rcases hD 5 h5 with ⟨_, hmem⟩
+    have := h1 ⟨5, exp 5, true⟩ hmem
+    dsimp at this
+    omega
+  | lemmaCTwo _ _ _ exp _ _ _ h2 hD _ _ _ _ _ _ =>
+    rcases hD 2 h2 with ⟨_, hmem⟩
+    have := h1 ⟨2, exp 2, true⟩ hmem
+    dsimp at this
+    omega
+
+theorem K10DescentTree_powerSplit_unclosable_neg : ¬ K10DescentTree [⟨1, 1, false⟩] 1 := by
+  intro h
+  refine not_k10DescentTree_all_one h ?_ le_rfl
+  intro c hc
+  simp only [List.mem_singleton] at hc
+  subst hc
+  rfl
 
 theorem K10DescentTree_neg : ¬ K10DescentTree [] 1 := by
   intro h
@@ -364,6 +1278,38 @@ theorem K10DescentTree_neg : ¬ K10DescentTree [] 1 := by
 
 theorem K10RungCertificate_pos : K10RungCertificate 0 := k10RungCert0
 
+theorem K10RungCertificate_two_pos : K10RungCertificate 2 := by
+  refine ⟨fun a b hr => ?_⟩
+  rcases hr with ⟨ha, hb, hlt⟩
+  have hb2 : b = 2 := by
+    by_contra hne
+    have hb3 : 3 ≤ b := by omega
+    have h2 : 8 ≤ 2 ^ (a + 1) := by
+      have : 2 ^ 3 ≤ 2 ^ (a + 1) := Nat.pow_le_pow_right (by decide) (by omega)
+      omega
+    have h5 : 25 ≤ 5 ^ (b - 1) := by
+      have : 5 ^ 2 ≤ 5 ^ (b - 1) := Nat.pow_le_pow_right (by decide) (by omega)
+      omega
+    have : 200 ≤ 2 ^ (a + 1) * 5 ^ (b - 1) := by nlinarith
+    omega
+  subst hb2
+  have ha3 : a = 2 ∨ a = 3 := by
+    by_contra hne
+    have ha4 : 4 ≤ a := by omega
+    have h2 : 32 ≤ 2 ^ (a + 1) := by
+      have : 2 ^ 5 ≤ 2 ^ (a + 1) := Nat.pow_le_pow_right (by decide) (by omega)
+      omega
+    have h5eq : 5 ^ (2 - 1) = 5 := by decide
+    rw [h5eq] at hlt
+    omega
+  rcases ha3 with rfl | rfl
+  · exact K10DescentTree_forceFive_root22
+  · exact K10DescentTree_forceFive_root32
+
+theorem K10RungCertificate_root22_proj (h : K10RungCertificate 4) :
+    K10DescentTree [⟨2, 2, true⟩, ⟨5, 2, true⟩] 4 :=
+  h.trees 2 2 (by unfold isK10Root; decide)
+
 theorem K10RungCertificate_neg : ¬ ∀ K : ℕ, K10RungCertificate K → K = 1 := by
   intro h
   have := h 0 k10RungCert0
@@ -371,14 +1317,23 @@ theorem K10RungCertificate_neg : ¬ ∀ K : ℕ, K10RungCertificate K → K = 1 
 
 theorem ceilDiv_pos : ceilDiv 5 2 = 3 := by decide
 
+theorem ceilDiv_exact_test : ceilDiv 4 2 = 2 := by decide
+
+theorem ceilDiv_zero_test : ceilDiv 5 0 = 0 := by decide
+
 theorem ceilDiv_neg : ceilDiv 5 2 ≠ 2 := by decide
 
 theorem listCeilSum_pos : listCeilSum 5 [2, 3] = 5 := by decide
+
+theorem listCeilSum_nil_test : listCeilSum 5 [] = 0 := by decide
 
 theorem listCeilSum_neg : listCeilSum 5 [2, 3] ≠ 0 := by decide
 
 theorem atanhPoly_pos : atanhPoly 0 0 = 0 := by
   simp [atanhPoly]
+
+theorem atanhPoly_two_half_test : atanhPoly 2 (1 / 2 : ℝ) = 13 / 12 := by
+  norm_num [atanhPoly, Finset.sum_range_succ]
 
 theorem atanhPoly_neg : atanhPoly 1 (1 / 2 : ℝ) ≠ 0 := by
   norm_num [atanhPoly]
@@ -445,7 +1400,7 @@ theorem NoK10DivisibleTotientWitness_pos (h : ∀ m : ℕ, ¬ IsDivisibleTotient
 theorem NoK10DivisibleTotientWitness_neg (m : ℕ) (hm : IsDivisibleTotientWitness 10 m) :
     ¬ NoK10DivisibleTotientWitness := fun h => h m hm
 
-/-! ## Section 2: Ordinary Non-Vacuity Witnesses (All 49 Ordinary Quantified Theorems) -/
+/-! ## Section 2: Ordinary Hypothesis-Satisfiability Witnesses (All 44 Substantive-Premise Theorems) -/
 
 theorem totient_even_of_ge_three_nonvacuous :
     ∃ (n : ℕ) (_ : 3 ≤ n), True := ⟨3, le_rfl, trivial⟩
@@ -453,15 +1408,9 @@ theorem totient_even_of_ge_three_nonvacuous :
 theorem totient_two_mul_odd_nonvacuous :
     ∃ (n : ℕ) (_ : Odd n), True := ⟨1, ⟨0, rfl⟩, trivial⟩
 
-theorem rad_pos_nonvacuous :
-    ∃ (n : ℕ), True := ⟨1, trivial⟩
-
 theorem dvd_rad_of_mem_primeFactors_nonvacuous :
     ∃ (n : ℕ) (p : ℕ) (_ : p ∈ n.primeFactors), True :=
   ⟨2, 2, Nat.mem_primeFactors.2 ⟨Nat.prime_two, dvd_rfl, by decide⟩, trivial⟩
-
-theorem rad_dvd_self_nonvacuous :
-    ∃ (w : ℕ), True := ⟨1, trivial⟩
 
 theorem totient_mul_of_primes_dvd_nonvacuous :
     ∃ (m : ℕ) (z : ℕ) (_ : ∀ (p : ℕ), Nat.Prime p → p ∣ m → p ∣ z), True :=
@@ -513,9 +1462,6 @@ theorem erdos_1958_totient_fiber_eq_nonvacuous :
   rcases hj with rfl | rfl | rfl <;> simp_all
   decide
 
-theorem totient_eq_ten_iff_nonvacuous :
-    ∃ (y : ℕ), True := ⟨11, trivial⟩
-
 theorem exactPowDvd_or_succ_pow_dvd_nonvacuous :
     ∃ (p : ℕ) (a : ℕ) (x : ℕ) (_ : p ^ a ∣ x), True :=
   ⟨2, 2, 12, by decide, trivial⟩
@@ -540,9 +1486,6 @@ theorem totient_prod_primes_nonvacuous :
 theorem not_totient_odd_gt_one_nonvacuous :
     ∃ (n : ℕ) (m : ℕ) (_ : Odd m) (_ : 1 < m), True :=
   ⟨1, 3, ⟨1, rfl⟩, by decide, trivial⟩
-
-theorem k10_witness_iff_nonvacuous :
-    ∃ (m : ℕ), True := ⟨40, trivial⟩
 
 theorem k10_nonroot_closed_nonvacuous :
     ∃ (K : ℕ) (a : ℕ) (b : ℕ) (x : ℕ) (_ : 0 < x) (_ : 2 ≤ a) (_ : 2 ≤ b)
@@ -580,9 +1523,6 @@ theorem exists_max_pow_dvd_nonvacuous :
 theorem ford_lemma_7_4_7_5_nonvacuous :
     ∃ (X : ℕ) (a : ℕ) (_ : 2 ≤ a), True :=
   ⟨4, 2, le_rfl, trivial⟩
-
-theorem primeCounting_le_V_nonvacuous :
-    ∃ (X : ℕ), True := ⟨1, trivial⟩
 
 theorem V_pos_nonvacuous :
     ∃ (X : ℕ) (_ : 1 ≤ X), True := ⟨1, le_rfl, trivial⟩

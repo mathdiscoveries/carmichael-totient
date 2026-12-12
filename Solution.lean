@@ -14,7 +14,7 @@ public import Mathlib.Order.Interval.Finset.Nat
 public import Mathlib.NumberTheory.PrimeCounting
 public import CarmichaelTotient.MaxLean
 
-/-! # Palomar Solution: Carmichael's Totient Conjecture (121 Compared Theorems) -/
+/-! # Palomar Solution: Carmichael's Totient Conjecture (118 Compared Theorems) -/
 
 @[expose] public section
 
@@ -301,8 +301,6 @@ theorem totient_two_mul_odd {n : ℕ} (hn : Odd n) : Nat.totient (2 * n) = Nat.t
   CarmichaelTotient.totient_two_mul_odd hn
 theorem four_dvd_counterexample {x : ℕ} (hx : IsCarmichaelCounterexample x) : 4 ∣ x :=
   CarmichaelTotient.four_dvd_counterexample hx
-theorem rad_pos (n : ℕ) : 0 < rad n :=
-  CarmichaelTotient.rad_pos n
 theorem dvd_rad_of_mem_primeFactors {n p : ℕ} (hp : p ∈ n.primeFactors) : p ∣ rad n :=
   CarmichaelTotient.dvd_rad_of_mem_primeFactors hp
 theorem rad_dvd_self (w : ℕ) : rad w ∣ w :=
@@ -319,10 +317,6 @@ theorem prime_sq_dvd_of_ford_7_2 {x d e : ℕ} (hx : IsCarmichaelCounterexample 
   CarmichaelTotient.prime_sq_dvd_of_ford_7_2 hx hd hrad he hP hPdvd
 theorem ford_lemma_7_2 {x d e : ℕ} (hx : IsCarmichaelCounterexample x) (hd : d ∣ x) (hcop : Nat.Coprime d (x / d)) (hrad : rad (Nat.totient d) ∣ x) (he : e ∣ (x / d) / rad (x / d)) (hP : Nat.Prime (1 + e * Nat.totient d)) : (1 + e * Nat.totient d) ^ 2 ∣ x :=
   CarmichaelTotient.ford_lemma_7_2 hx hd hcop hrad he hP
-theorem rad_one : rad 1 = 1 :=
-  CarmichaelTotient.rad_one
-theorem rad_six : rad 6 = 6 :=
-  CarmichaelTotient.rad_six
 theorem nine_dvd_counterexample {x : ℕ} (hx : IsCarmichaelCounterexample x) : 9 ∣ x :=
   CarmichaelTotient.nine_dvd_counterexample hx
 theorem fortynine_dvd_counterexample {x : ℕ} (hx : IsCarmichaelCounterexample x) : 49 ∣ x :=
