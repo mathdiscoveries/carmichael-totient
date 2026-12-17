@@ -27,8 +27,8 @@ are generated directly from this unified 413-query `CarmichaelTotient/Verify.lea
 `CarmichaelTotient.MaxLean` import closure.
 
 A clean audit must show ONLY Lean 4 standard axioms (`propext`, `Classical.choice`,
-`Quot.sound`) or no axioms — NEVER `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`,
-or any custom axiom.
+`Quot.sound`; zero custom or non-standard axioms) — NEVER `sorryAx`, `Lean.ofReduceBool`,
+`Lean.trustCompiler`, or any custom axiom.
 -/
 
 -- Core definitions and Ford's Lemma 7.2 (Lemma72.lean)

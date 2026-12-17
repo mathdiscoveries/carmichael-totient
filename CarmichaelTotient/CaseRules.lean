@@ -467,8 +467,8 @@ theorem forcedCase2_sound {x p : ℕ} (hx : IsCarmichaelCounterexample x) (h27 :
 
 /-! ## Square-product divisibility -/
 
-/-- For any finite set `S` of primes `≥ 5` whose squares divide `x`, the product
-`(4 * 9) * ∏ p ∈ S, p ^ 2` divides `x`. -/
+/-- If `IsCarmichaelCounterexample x` and `S` is any finite set of primes `≥ 5` whose
+squares divide `x`, then `(4 * 9) * ∏ p ∈ S, p ^ 2` divides `x`. -/
 theorem base_mul_prod_sq_dvd_case1 {x : ℕ} (hx : IsCarmichaelCounterexample x)
     (S : Finset ℕ) (hS : ∀ p ∈ S, Nat.Prime p ∧ 5 ≤ p ∧ p ^ 2 ∣ x) :
     (4 * 9) * (∏ p ∈ S, p ^ 2) ∣ x := by

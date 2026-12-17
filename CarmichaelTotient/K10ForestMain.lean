@@ -12,7 +12,8 @@ import Mathlib.Tactic
 /-!
 # Unconditional Pure-Kernel `k = 10` Divisible-Preimage Bound (`m ≥ 10 ^ 60`)
 
-Assembles the kernel-verified 3154-prime Lucas table (`K10ForestPrimes`) and all
+Assembles the kernel-verified 3,154-prime table (`K10ForestPrimes`: 14 primes below 50 verified by
+trial division and 3,140 verified by Lucas primality certificates) and all
 1327 compressed ray/point descent trees (`K10ForestCert01`..`K10ForestCert41`)
 covering all 8,243 admissible valuation-pair roots below `10 ^ 60` (`K10ForestCover`) to construct
 `k10RungCertificate_60 : K10RungCertificate 60` and prove

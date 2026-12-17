@@ -16,7 +16,8 @@ Carmichael's Totient Conjecture:
 
 1. **Exact `p`-adic valuation of `φ(n)`** (`totient_factorization_eq` and `prime_dvd_totient_iff`):
    For `n ≠ 0` and prime `p`,
-   `v_p(φ(n)) = (v_p(n) - 1) + ∑_{q ∈ primeFactors(n) \ {p}} v_p(q - 1)`,
+   `v_p(φ(n)) = max(v_p(n) - 1, 0) + ∑_{q ∈ primeFactors(n) \ {p}} v_p(q - 1)`
+   (written with truncated natural-number subtraction `v_p(n) ∸ 1`),
    hence `p ∣ φ(n) ↔ p ^ 2 ∣ n ∨ ∃ q ∈ n.primeFactors, p ∣ q - 1`.
 2. **Pomerance's (1974) Sufficient Condition** (`pomerance_sufficient_condition`, Proc. AMS 43):
    If `0 < x` and `∀ p, p.Prime → (p - 1) ∣ φ(x) → p ^ 2 ∣ x`, then `IsCarmichaelCounterexample x`

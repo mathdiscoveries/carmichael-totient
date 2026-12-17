@@ -18,7 +18,8 @@ Re-exports:
   and Erdős's 1958 valence-preserving fiber bijection & counterexample multiplication theorem).
 - `CarmichaelTotient.ValuationTree` (general multi-branch `CarmichaelValuationTree` soundness,
   Klee's 3-way `54k + 1` case split, and Ford's §7.3 `k = 10` divisible-preimage descent tree
-  `K10DescentTree` / `K10RungCertificate` bridging the `K = 50` and `K = 60` 8,243-root runs).
+  `K10DescentTree` / `K10RungCertificate` bridging the `K = 50` (5,681 admissible roots) and
+  `K = 60` (8,243 admissible roots) runs).
 
 And establishes unconditionally inside the Lean 4 kernel (zero `native_decide`):
 - A pure-`Bool` multi-layer bitmask Lucas ladder verifier (`evalLadder`, `splitChunks`,

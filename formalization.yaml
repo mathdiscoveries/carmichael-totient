@@ -10,15 +10,15 @@ project:
     certified Lucas primality ladders totaling 161 prime entries, that its totient satisfies
     m > 10^10,118 with limiting singleton density liminf V1(X)/V(X) < 10^-5,059, and that
     every totient m whose positive preimages are all divisible by 10 satisfies m >= 10^60
-    via an 8,243-root certified descent forest (1,327 compressed trees, 3,154 Lucas primes).
-    Formalizes Ford's Lemma 7.2, Lemmas 7.4-7.5, k = 6 reduction, Klee's 1947 structure,
-    Pomerance's 1974 criterion, Erdos's 1958 algebraic fiber-bijection steps and
-    conditional sieve implication, and zero-written-gap soundness, reciprocal-sum, and
-    bit-transfer theorems for the 10^100,000,160,994 external Lucas certificate. Covers 8 of
-    10 proved preprint claims in pure-kernel Lean 4 (118 compared theorems; the shipped kernel
-    receipt audits 413 declarations in Verify.lean across all 78 files for standard axioms only,
-    zero sorry, zero native_decide). Carmichael's conjecture stays open. Companion paper and verification
-    archive: https://mathdiscoveries.org/results/carmichael-totient
+    via an 8,243-root certified descent forest (1,327 compressed trees, 3,154 kernel-verified
+    primes: 14 below 50 by trial division, 3,140 by Lucas certificates). Formalizes Ford's
+    Lemma 7.2, Lemmas 7.4-7.5, k = 6 reduction, Klee's 1947 structure, Pomerance's 1974
+    criterion, Erdos's 1958 algebraic fiber-bijection steps and conditional sieve implication,
+    and zero-written-gap soundness, reciprocal-sum, and bit-transfer theorems for the
+    10^100,000,160,994 external Lucas certificate. Covers 8 of 10 proved preprint claims in
+    pure-kernel Lean 4 (118 compared theorems; receipt audits 413 Verify.lean declarations
+    across 78 files: standard axioms only, zero sorry, zero native_decide). Carmichael's
+    conjecture stays open. Archive: https://mathdiscoveries.org/results/carmichael-totient
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -40,9 +40,10 @@ sources:
     author_endorsement: participated
     note: >-
       Companion version 6 preprint. Covers 8 of 10 proved claims (80%) in pure-kernel Lean 4
-      with zero written-only theorems or analytic gaps (118 compared theorems in this
-      repository; the shipped kernel receipt audits the 413 declarations listed in
-      CarmichaelTotient/Verify.lean for standard axioms). Only the 2 hundred-billion-digit bounds pair
+      with zero written-only theorems or analytic gaps (118 compared theorems proved in
+      Solution.lean and the library modules outside Challenge.lean, which intentionally holds
+      Palomar Comparator sorry placeholders; the shipped kernel receipt audits the 413
+      declarations listed in CarmichaelTotient/Verify.lean for standard axioms only). Only the 2 hundred-billion-digit bounds pair
       Lean-proved soundness, reciprocal-sum, and bit-transfer theorems with the external
       1.965-billion-prime Lucas computation. Generated and checked by AI systems. No human
       mathematician has yet refereed the proof.
@@ -152,10 +153,11 @@ sources:
 
 status:
   scope: >-
-    All 118 compared theorems in comparator.json (and all 78 CarmichaelTotient modules in
-    this repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero
-    sorry, zero native_decide, and only standard axioms [propext, Quot.sound,
-    Classical.choice]. comparator.json configures Palomar Comparator for the 118 selected
+    All 118 compared theorems in comparator.json (proved in Solution.lean and all 78
+    CarmichaelTotient library modules outside Challenge.lean, which intentionally holds
+    Palomar Comparator sorry placeholders) compile cleanly under leanprover/lean4:v4.35.0
+    with Mathlib, zero sorry outside Challenge.lean, zero native_decide, and only standard
+    axioms [propext, Quot.sound, Classical.choice]. comparator.json configures Palomar Comparator for the 118 selected
     theorems; no Comparator report for this revision is included. The shipped kernel
     receipt (CarmichaelTotient/receipt.json and axioms.out) comes from the unified
     CarmichaelTotient/Verify.lean (identical to CarmichaelTotient/VerifyDraft5.lean),
@@ -568,7 +570,7 @@ alignment:
       lean: "CarmichaelChallenge.carmichael_case1_gt_10_pow_10240"
       module: "Challenge"
       status: proved
-      note: "Unconditional over N when not (27 | x), via 81 kernel-checked Lucas ladders."
+      note: "Unconditional over N when not (27 | x), via one 6-layer kernel-checked Lucas ladder with 81 prime entries."
     - source: "Unconditional Case II bound (10^10,117 < x)"
       lean: "CarmichaelChallenge.carmichael_case2_gt_10_pow_10117"
       module: "Challenge"
@@ -754,6 +756,6 @@ alignment:
       lean: "CarmichaelChallenge.k10_divisible_totient_ge_10_pow_60"
       module: "Challenge"
       status: proved
-      note: "Proves m >= 10^60 across all 8,243 admissible roots via 1,327 compressed trees and 3,154 Lucas primes."
+      note: "Proves m >= 10^60 across all 8,243 admissible roots via 1,327 compressed trees and 3,154 kernel-verified primes (14 below 50 by trial division, 3,140 by Lucas certificates)."
 
 acknowledgements: "Built on Lean 4 and Mathlib."

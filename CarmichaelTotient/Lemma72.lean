@@ -34,8 +34,8 @@ natural number with Euler totient equal to `φ(x)` (equivalently `A(φ(x)) = 1`)
 def IsCarmichaelCounterexample (x : ℕ) : Prop :=
   0 < x ∧ ∀ y : ℕ, Nat.totient y = Nat.totient x → y = x
 
-/-- The squarefree kernel (radical) `s(n) = ∏_{p ∣ n} p`, i.e., the product of
-the distinct prime factors of `n`. -/
+/-- The squarefree kernel (radical) `s(n) = ∏_{p ∈ n.primeFactors} p`, i.e., for `n > 0`
+the product `∏_{p ∣ n} p` of the distinct prime factors of `n`, with convention `rad 0 = 1`. -/
 def rad (n : ℕ) : ℕ :=
   ∏ p ∈ n.primeFactors, p
 
@@ -159,8 +159,9 @@ theorem totient_div_of_dvd_div_rad {w e : ℕ} (hw : 0 < w) (he : e ∣ w / rad 
     exact h1.symm
   exact ⟨hedvd, hprimes_w, htot⟩
 
-/-- **Step 1 of Ford's Lemma 7.2**: Under the coprime-divisor and `e ∣ (x/d)/rad(x/d)`
-hypotheses, if `P = 1 + e * φ(d)` is prime then `P ∣ x`. -/
+/-- **Step 1 of Ford's Lemma 7.2**: If `IsCarmichaelCounterexample x`, `d ∣ x` with
+`Nat.Coprime d (x / d)`, `e ∣ (x / d) / rad (x / d)`, and `P = 1 + e * φ(d)` is prime,
+then `P ∣ x`. -/
 theorem prime_dvd_of_ford_7_2 {x d e : ℕ}
     (hx : IsCarmichaelCounterexample x)
     (hd : d ∣ x)
@@ -238,8 +239,9 @@ theorem prime_sq_dvd_of_pred_primes_dvd {x P : ℕ}
   · have hle : P ≤ P - 1 := Nat.le_of_dvd (by omega) hPPm1
     omega
 
-/-- **Step 2 of Ford's Lemma 7.2**: Given `P = 1 + e * φ(d) ∣ x`, the radical condition
-`rad (φ(d)) ∣ x` and `e ∣ (x/d) / rad(x/d)` force `P ^ 2 ∣ x`. -/
+/-- **Step 2 of Ford's Lemma 7.2**: If `IsCarmichaelCounterexample x`, `d ∣ x`,
+`P = 1 + e * φ(d)` is prime with `P ∣ x`, `rad (φ(d)) ∣ x`, and `e ∣ (x / d) / rad (x / d)`,
+then `P ^ 2 ∣ x`. -/
 theorem prime_sq_dvd_of_ford_7_2 {x d e : ℕ}
     (hx : IsCarmichaelCounterexample x)
     (hd : d ∣ x)

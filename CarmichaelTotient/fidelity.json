@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "ee65526c4c0ac38d74a3e7f0584ec4e0c7f67013034cca57fa76b7a7c2214be7",
+  "sources_sha256": "bda878e2e381e0fd619334e50fd73db54cb001350b95d3e98fa1b8a9cf78da2a",
   "open_problems": [
     {
       "lean_def": "CarmichaelChallenge.CarmichaelConjecture",
@@ -1894,5 +1894,6 @@
       "status": "safe",
       "justification": "Prime powers from distinct members of D are pairwise coprime divisors of x, so their product is a positive divisor. If D is empty the product is 1, also when x=0."
     }
-  ]
+  ],
+  "shipped_source_files": 81
 }

@@ -24,7 +24,7 @@ import Mathlib.Tactic
 Formalizes Section 3 (Corollary 3) of the Carmichael totient manuscript inside Lean 4:
 
 1. **Reciprocal-sum totient-value transfer (`totient_value_gt_of_forced_primes`):**
-   If `d = b * ∏ p ∈ S, p ^ 2 ∣ x` (`b ∈ {36, 108}`, `p ≥ 5` prime for `p ∈ S`),
+   If `0 < x`, `d = b * ∏ p ∈ S, p ^ 2 ∣ x` (`b ∈ {36, 108}`, `p ≥ 5` prime for `p ∈ S`),
    `6 * 10 ^ D ≤ d`, and `∑ p ∈ S, (1 / p : ℝ) < 1 / 2`, then `10 ^ D < Nat.totient x`.
 2. **Ford's Lemmas 7.4–7.5 (`ford_lemma_7_4_7_5`):**
    For every `a ≥ 2` and `X : ℕ`, the count `VDiv X a` of totient values `n ≤ X` whose
@@ -128,7 +128,7 @@ theorem totient_forcedDivisor_eq_real {b : ℕ} {S : Finset ℕ}
   ring
 
 /-- **Totient Value Transfer (Corollary 3, Part 1):**
-If `d = b * ∏ p ∈ S, p ^ 2 ∣ x` (`b ∈ {36, 108}`, primes `p ≥ 5`), `6 * 10 ^ D ≤ d`,
+If `0 < x`, `d = b * ∏ p ∈ S, p ^ 2 ∣ x` (`b ∈ {36, 108}`, primes `p ≥ 5`), `6 * 10 ^ D ≤ d`,
 and `∑ p ∈ S, (1 / p : ℝ) < 1 / 2`, then `10 ^ D < Nat.totient x`. -/
 theorem totient_value_gt_of_forced_primes
     {D b x : ℕ} {S : Finset ℕ}

@@ -20,10 +20,11 @@ estimates completely inside Lean 4's pure kernel (`0 sorry`, `0 native_decide`, 
    For any `M > 0` and positive integers `S`, `∑ p ∈ S, (1 / p : ℝ) ≤ (∑ p ∈ S, ⌈M/p⌉) / M`.
 2. **General Section 3.1 Seed + Tail + `r`-Factor Additional-Primes Reciprocal-Sum Theorem
    (`reciprocal_sum_lt_half_of_seed_batch`, `reciprocal_sum_le_of_seed_decomposition`):**
-   If `S ⊆ T ∪ B_tail ∪ A` where `∑_{s ∈ T} 1/s ≤ 1/3`, `B_tail` has `≤ 10^6` primes all `≥ 10^8`,
-   and every `P ∈ A` has the form `c * (∏ s ∈ K, s) + 1` with `c ∈ Cmult` (`∑ 1/c ≤ 1/4`, covering
-   both Case I `{6, 12}` and Case II `{6, 18}`) and `K ⊆ T` of size `1 ≤ |K| ≤ r`, then
-   `∑ p ∈ S, (1 / p : ℝ) < 1 / 2`.
+   If `S ⊆ T ∪ B_tail ∪ A` with positive seeds (`∀ s ∈ T, 0 < s`), `∑_{s ∈ T} 1/s ≤ 1/3`,
+   `B_tail` having `≤ 10^6` primes all `≥ 10^8`, and every `P ∈ A` of the form
+   `c * (∏ s ∈ K, s) + 1` with positive multipliers `c ∈ Cmult` (`∀ c ∈ Cmult, 0 < c`,
+   `∑ 1/c ≤ 1/4`, covering Case I `{6, 12}` and Case II `{6, 18}`) and `K ⊆ T` of size
+   `1 ≤ |K| ≤ r`, then `∑ p ∈ S, (1 / p : ℝ) < 1 / 2`.
 3. **Pure-Kernel Rational `log₁₀(2)` Bound (`ten_pow_1936274_lt_two_pow_6432163`):**
    Proves `10 ^ 1936274 < 2 ^ 6432163` unconditionally in Lean 4 via elementary derivative bounds
    on `log ((1 + x) / (1 - x))`, plus exact bit-to-value transfer inequalities
@@ -335,8 +336,9 @@ private theorem sum_union_le_of_nonneg {α : Type*} [DecidableEq α]
   linarith
 
 /-- **General Section 3.1 Seed-Decomposition Reciprocal-Sum Bound:**
-If `S ⊆ T ∪ B_tail ∪ A`, with `t = ∑_{s ∈ T} 1/s ≤ t_hi < 1`, every `p ∈ B_tail` at least `L > 0`,
-and every `P ∈ A` of the form `c * ∏_{s ∈ K} s + 1` (`c ∈ Cmult`, `K ⊆ T`, `1 ≤ |K| ≤ r`), then
+If `S ⊆ T ∪ B_tail ∪ A`, with positive seeds (`∀ s ∈ T, 0 < s`), `t = ∑_{s ∈ T} 1/s ≤ t_hi < 1`,
+every `p ∈ B_tail` at least `L > 0`, positive multipliers (`∀ c ∈ Cmult, 0 < c`), and every
+`P ∈ A` of the form `c * ∏_{s ∈ K} s + 1` (`c ∈ Cmult`, `K ⊆ T`, `1 ≤ |K| ≤ r`), then
 `∑ p ∈ S, (1 / p : ℝ) ≤ t_hi + B_tail.card / L + (∑ c ∈ Cmult, 1 / c) * (t_hi / (1 - t_hi))`. -/
 theorem reciprocal_sum_le_of_seed_decomposition
     {S T B_tail A Cmult : Finset ℕ} {L r : ℕ} {t_hi : ℝ}
@@ -382,9 +384,9 @@ theorem reciprocal_sum_le_of_seed_decomposition
   linarith
 
 /-- **Section 3.1 Paper-Specific Reciprocal-Sum Bound (`∑_{p ∈ S} 1/p < 1/2`):**
-Directly formalizes the exact Draft 4 Section 3.1 estimate:
+Directly formalizes the exact Draft 4 Section 3.1 estimate: with positive seeds (`∀ s ∈ T, 0 < s`),
 `t ≤ 1/3`, `|B_tail| ≤ 10^6`, `∀ p ∈ B_tail, 10^8 ≤ p`, and `A` formed from `1..r` seeds with
-multipliers `{6, 12}` (Case I) or `{6, 18}` (Case II) yields `∑ p ∈ S, (1 / p : ℝ) < 1 / 2`. -/
+multipliers `{6, 12}` (Case I) or `{6, 18}` (Case II), `∑ p ∈ S, (1 / p : ℝ) < 1 / 2`. -/
 theorem reciprocal_sum_lt_half_of_seed_batch
     {S T B_tail A Cmult : Finset ℕ} {r : ℕ}
     (hcov : S ⊆ T ∪ B_tail ∪ A)
