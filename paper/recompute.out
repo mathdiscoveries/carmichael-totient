@@ -1,0 +1,12 @@
+Seven-line divisor switch gave phi(36) = phi(42) = 12. The (10,6) product-switch example also holds.
+Case 1 batches, candidates, base/new/total primes, unit/base/new/total bits, exponent: (171, 43866971434, 155792, 1120013445, 1120169237, 5, 37637307, 332155706990, 332193344302, 100000160994)
+Case 2 batches, candidates, base/new/total primes, unit/base/new/total bits, exponent: (179, 45276159886, 117842, 845029477, 845147319, 6, 37045809, 332156630246, 332193676061, 100000260864)
+All 1,000 seeds in each case rederived with fresh Lucas witnesses.
+1,965,316,556 within-case prime entries and 348 four-factor batches. Exact binary-to-decimal inequality verified.
+Archived 705-file SHA-256 manifest and full GCP verification receipt verified against summary_data.json.gz (including s1/s2 exact SHA-256 match and all 5 archived negative controls).
+Seed reciprocal ceiling sums (units 1/100000): 27,595 and 23,756. The forced totient ratio exceeds 1/6. 6Bu - (6D+5)v = 3,541.
+Both input and value exceed 10^100,000,160,994. The lower limiting proportion is below 10^-50,000,080,497.
+In-kernel 161-prime ladder inequalities verified: 10^59 < 2^196, x > 10^10,119, m > 10^10,118, liminf V1(X)/V(X) < 10^-5,059.
+8,243 roots exhausted: 21,329 nodes, 59,755 prime entries, 893 product splits at 710 roots, and 14,786 closed leaves.
+Finite residue-model predictions 2.279324 / 2.209519; observations 2.279365 / 2.208427. Cutoff q = 541.
+All checks passed.

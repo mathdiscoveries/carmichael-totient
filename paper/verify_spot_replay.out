@@ -1,0 +1,4 @@
+Manifest s1/s2 byte-for-byte SHA-256 check: 705-entry manifest matched.
+Live ct_bound.py + ct_recheck.py spot-replay (n=25 seeds, 1,000-seed bases checked): Case 1 (231 primes, 97973 bits, D=29492), Case 2 (161 primes, 122311 bits, D=36819), 0 failures.
+Live negative controls (5/5 rejected): witness->witness, twice->order, unforced->range, base->base, count->count.
+All spot-replay and negative-control checks passed.

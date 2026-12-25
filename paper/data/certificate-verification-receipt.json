@@ -1,0 +1,337 @@
+{
+  "base_1": {
+    "bits": 37637307,
+    "case": 1,
+    "fails": {
+      "count": {},
+      "shown": {}
+    },
+    "lines": 155792,
+    "passed": 155792,
+    "seconds": 9.1,
+    "sha256": "ee28502141da3af0abffa5c2ef04137ac392d17234bbff4b012dfe78579e2dc0"
+  },
+  "base_2": {
+    "bits": 37045809,
+    "case": 2,
+    "fails": {
+      "count": {},
+      "shown": {}
+    },
+    "lines": 117842,
+    "passed": 117842,
+    "seconds": 9.4,
+    "sha256": "dc73963ccbf57ad84e3570a59281a701d36cd92a7bcfec642f2e4b4e0c810e8b"
+  },
+  "date_utc": "2026-11-21",
+  "disk_manifest_sha256": {
+    "certs/files.sha256": "c9134efd45d416b6208daefd42f4a1627dd013795b47808a1e9c45d0ea95be94",
+    "out/certs.sha256": "c9134efd45d416b6208daefd42f4a1627dd013795b47808a1e9c45d0ea95be94",
+    "out/files.sha256": "a4ae6556348ffc43bf0476774c5d74a567b3fe4e93a0cdbd7b1ffbe02c03415e"
+  },
+  "machine": "c2d-highcpu-32 (32 vCPU, us-central1-b)",
+  "manifest_entries": 705,
+  "manifest_file": "data/certificate-inputs.sha256",
+  "planted_controls": {
+    "base": {
+      "fails": {
+        "count": {
+          "base": 1
+        },
+        "shown": {
+          "base": [
+            "run-1/run-000-m6.xz:1 P is a base prime"
+          ]
+        }
+      },
+      "files": [
+        {
+          "bytes": 4928,
+          "case": 1,
+          "chunks": {
+            "0,6,0": [
+              2000,
+              232179
+            ]
+          },
+          "fails": {
+            "count": {
+              "base": 1
+            },
+            "shown": {
+              "base": [
+                "run-1/run-000-m6.xz:1 P is a base prime"
+              ]
+            }
+          },
+          "file": "run-1/run-000-m6.xz",
+          "limit": 0,
+          "lines": 2001,
+          "m": 6,
+          "run": 0,
+          "seconds": 0.03,
+          "sha256": "6aa3c1556e65a3f57163daefa7d15594272ef8fd7ba1bff81416200a1d80de77"
+        }
+      ],
+      "limit": 0,
+      "seconds": 0.03,
+      "workers": 1
+    },
+    "count": {
+      "base_primes": 155792,
+      "bits": 332193344302,
+      "case": 1,
+      "digits": 100000160994,
+      "fails": {
+        "count": {
+          "count": 1
+        },
+        "shown": {
+          "count": [
+            "chunk 0,6,0: mine [25369, 4178305], counts [25369, 4178306]"
+          ]
+        }
+      },
+      "files": 342,
+      "lines": 1120013445,
+      "log10_2_above": true,
+      "p10": 1936274,
+      "primes": 1120013445,
+      "q10": 6432163
+    },
+    "twice": {
+      "fails": {
+        "count": {
+          "order": 1
+        },
+        "shown": {
+          "order": [
+            "run-1/run-000-m6.xz:1002 not after the line before"
+          ]
+        }
+      },
+      "files": [
+        {
+          "bytes": 5012,
+          "case": 1,
+          "chunks": {
+            "0,6,0": [
+              2001,
+              232281
+            ]
+          },
+          "fails": {
+            "count": {
+              "order": 1
+            },
+            "shown": {
+              "order": [
+                "run-1/run-000-m6.xz:1002 not after the line before"
+              ]
+            }
+          },
+          "file": "run-1/run-000-m6.xz",
+          "limit": 0,
+          "lines": 2001,
+          "m": 6,
+          "run": 0,
+          "seconds": 0.03,
+          "sha256": "699ba229b6376927b085925d0b56feaa356fd1ad9477a3571a0b93876bc04ff2"
+        }
+      ],
+      "limit": 0,
+      "seconds": 0.03,
+      "workers": 1
+    },
+    "unforced": {
+      "fails": {
+        "count": {
+          "range": 1
+        },
+        "shown": {
+          "range": [
+            "run-1/run-000-m6.xz:1001 an index outside S"
+          ]
+        }
+      },
+      "files": [
+        {
+          "bytes": 5008,
+          "case": 1,
+          "chunks": {
+            "0,6,0": [
+              1999,
+              232077
+            ]
+          },
+          "fails": {
+            "count": {
+              "range": 1
+            },
+            "shown": {
+              "range": [
+                "run-1/run-000-m6.xz:1001 an index outside S"
+              ]
+            }
+          },
+          "file": "run-1/run-000-m6.xz",
+          "limit": 0,
+          "lines": 2000,
+          "m": 6,
+          "run": 0,
+          "seconds": 0.03,
+          "sha256": "2a413bb8949c9f81acbec19f67fe7bd152896a1a0a77a49ab252386777d052f5"
+        }
+      ],
+      "limit": 0,
+      "seconds": 0.03,
+      "workers": 1
+    },
+    "witness": {
+      "fails": {
+        "count": {
+          "witness": 1
+        },
+        "shown": {
+          "witness": [
+            "run-1/run-000-m6.xz:1001 Lucas test fails"
+          ]
+        }
+      },
+      "files": [
+        {
+          "bytes": 5016,
+          "case": 1,
+          "chunks": {
+            "0,6,0": [
+              1999,
+              232077
+            ]
+          },
+          "fails": {
+            "count": {
+              "witness": 1
+            },
+            "shown": {
+              "witness": [
+                "run-1/run-000-m6.xz:1001 Lucas test fails"
+              ]
+            }
+          },
+          "file": "run-1/run-000-m6.xz",
+          "limit": 0,
+          "lines": 2000,
+          "m": 6,
+          "run": 0,
+          "seconds": 0.03,
+          "sha256": "f51645d2e014e63132bc95ddf1c7fec8e06629960b0ed96aeae579611e9240a9"
+        }
+      ],
+      "limit": 0,
+      "seconds": 0.03,
+      "workers": 1
+    }
+  },
+  "raw_batch_disk_status": "retired_after_independent_verification",
+  "rebuild_run0": {
+    "cases": {
+      "1": [
+        {
+          "check": "files",
+          "holds": true,
+          "text": "rebuilt run-000-m12.xz, run-000-m6.xz; the record's run 0: run-000-m12.xz, run-000-m6.xz"
+        },
+        {
+          "check": "sha256 run-000-m12.xz",
+          "holds": true,
+          "text": "rebuilt 13eb616234287dd2f72c6652fae6979c9b9ac55b9f3b9dd6e58e1156f2eca952, listed 13eb616234287dd2f72c6652fae6979c9b9ac55b9f3b9dd6e58e1156f2eca952"
+        },
+        {
+          "check": "sha256 run-000-m6.xz",
+          "holds": true,
+          "text": "rebuilt a0689ad2a1223572331873b6058c0e257c37595715066b1bff85f5e8b0045f8c, listed a0689ad2a1223572331873b6058c0e257c37595715066b1bff85f5e8b0045f8c"
+        },
+        {
+          "check": "chunks",
+          "holds": true,
+          "text": "2000 rebuilt chunks, 2000 in the record's run 0, 2000 equal in text digest, primes and bits"
+        },
+        {
+          "check": "s.txt",
+          "holds": true,
+          "text": "rebuilt b466eb2d75dafa9ceff95c1f95ca41f76e58340731f29f4d9fb44944306aa5dc, record b466eb2d75dafa9ceff95c1f95ca41f76e58340731f29f4d9fb44944306aa5dc"
+        }
+      ],
+      "2": [
+        {
+          "check": "files",
+          "holds": true,
+          "text": "rebuilt run-000-m18.xz, run-000-m6.xz; the record's run 0: run-000-m18.xz, run-000-m6.xz"
+        },
+        {
+          "check": "sha256 run-000-m18.xz",
+          "holds": true,
+          "text": "rebuilt 1ef5a08cfe5a7dd641c403d54b1a2a21810d5b3164bcd87beefca7e79f0e2880, listed 1ef5a08cfe5a7dd641c403d54b1a2a21810d5b3164bcd87beefca7e79f0e2880"
+        },
+        {
+          "check": "sha256 run-000-m6.xz",
+          "holds": true,
+          "text": "rebuilt 19167713ec14d386aa182ab3afdb235ca6f505ab7faccd8ebc3b1ea5f1f057bf, listed 19167713ec14d386aa182ab3afdb235ca6f505ab7faccd8ebc3b1ea5f1f057bf"
+        },
+        {
+          "check": "chunks",
+          "holds": true,
+          "text": "2000 rebuilt chunks, 2000 in the record's run 0, 2000 equal in text digest, primes and bits"
+        },
+        {
+          "check": "s.txt",
+          "holds": true,
+          "text": "rebuilt ca4cb143e46f1e6f9e980557b9e2e5b10d59a4f9863729e2a0b39fa904d58ff1, record ca4cb143e46f1e6f9e980557b9e2e5b10d59a4f9863729e2a0b39fa904d58ff1"
+        }
+      ]
+    },
+    "holds": true
+  },
+  "schema_version": 1,
+  "timings_seconds": {
+    "base_1": 9.1,
+    "base_2": 9.4,
+    "inputs_hash_705_files": 42,
+    "rebuild_run0_case1": 26,
+    "rebuild_run0_case2": 31,
+    "wave_1_4_files": 120,
+    "wave_2_695_files_32_workers": 3838
+  },
+  "total_1": {
+    "base_primes": 155792,
+    "bits": 332193344302,
+    "case": 1,
+    "digits": 100000160994,
+    "fails": {
+      "count": {},
+      "shown": {}
+    },
+    "files": 342,
+    "lines": 1120013445,
+    "log10_2_above": true,
+    "p10": 1936274,
+    "primes": 1120013445,
+    "q10": 6432163
+  },
+  "total_2": {
+    "base_primes": 117842,
+    "bits": 332193676061,
+    "case": 2,
+    "digits": 100000260864,
+    "fails": {
+      "count": {},
+      "shown": {}
+    },
+    "files": 357,
+    "lines": 845029477,
+    "log10_2_above": true,
+    "p10": 1936274,
+    "primes": 845029477,
+    "q10": 6432163
+  }
+}

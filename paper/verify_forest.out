@@ -1,0 +1,7 @@
+Forest SHA-256 601217241cf4901312c8f1d225522a86695439379b9099fa6b4d00a43bc64af0
+Original checker SHA-256 4c7ae7f08fcc2c703e3db180b6c0a4b670a6e856676dacae4b4a0bc547530867
+Rejected the empty-tree forgery with all admissible root labels, missing and duplicate records, a false initial state and a detached node.
+8,243 required valuation pairs with one linked initial state each.
+Nodes, prime entries, product splits, closed leaves: (21329, 59755, 893, 14786)
+1,366 roots use valuation branching without a product split.
+All original arithmetic and leaf-closure checks passed.
