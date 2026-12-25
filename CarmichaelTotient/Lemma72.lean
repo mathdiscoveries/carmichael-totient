@@ -20,8 +20,12 @@ Formalizes:
 - Fact 2 (`totient_two_mul_odd`): `Odd n → Nat.totient (2 * n) = Nat.totient n`.
 - Corollary (`four_dvd_counterexample`): `IsCarmichaelCounterexample x → 4 ∣ x`.
 - Step 0 (`totient_div_of_dvd_div_rad`): properties of `e ∣ w / rad w`.
-- Step 1 (`prime_dvd_of_ford_7_2`): `P = 1 + e * φ(d)` prime implies `P ∣ x`.
-- Step 2 (`prime_sq_dvd_of_ford_7_2`): `P ∣ x` and all primes of `P - 1` divide `x` implies `P^2 ∣ x`.
+- Step 1 (`prime_dvd_of_ford_7_2`): for a unitary divisor `d ∣ x` (`Nat.Coprime d (x / d)`) and
+  cofactor divisor `e ∣ (x / d) / rad (x / d)`, `P = 1 + e * φ(d)` prime implies `P ∣ x`.
+- General Step 2 (`prime_sq_dvd_of_pred_primes_dvd`): `P ∣ x` and all primes of `P - 1` divide `x`
+  implies `P ^ 2 ∣ x`.
+- Ford Step 2 (`prime_sq_dvd_of_ford_7_2`): specialized to `P = 1 + e * φ(d)` under `d ∣ x`,
+  `rad (φ(d)) ∣ x`, `e ∣ (x / d) / rad (x / d)`, and `P ∣ x`.
 - Full Ford Lemma 7.2 (`ford_lemma_7_2`): `P^2 ∣ x`.
 -/
 

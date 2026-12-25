@@ -30,6 +30,7 @@ closure) together with the Max-Lean hardening modules (`0 sorry`, `0 native_deci
      `carmichael_counterexample_gt_10_pow_10119`, `carmichael_liminf_density_lt_10_pow_neg_5059`.
 2. **Unconditional Pure-Kernel `k = 10` Descent Forest (`K10ForestMain`, `7/10 → 8/10`):**
    - `k10RungCertificate_60 : K10RungCertificate 60` (all 8,243 admissible valuation-pair roots
-     discharged via 3,154 kernel-verified Lucas primes and 1,327 compressed ray/point trees).
+     discharged via 3,154 kernel-verified primes — 14 below 50 by trial division and 3,140 by
+     Lucas certificates — and 1,327 compressed ray/point trees).
    - `k10_divisible_totient_ge_10_pow_60 : ∀ {m : ℕ}, IsDivisibleTotientWitness 10 m → 10 ^ 60 ≤ m`.
 -/

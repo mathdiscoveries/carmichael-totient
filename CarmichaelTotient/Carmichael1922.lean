@@ -25,7 +25,7 @@ Proves unconditionally inside the Lean 4 kernel:
 5. Unconditional Carmichael (1922) bound: `carmichael_counterexample_ge_10_pow_37`
    (`IsCarmichaelCounterexample x → 10 ^ 37 ≤ x`).
 6. Concrete `CarmichaelBoundCertificate` instantiation (`carmichael1922Certificate`) witnessing
-   non-vacuity of the `ct-bound-3` certificate bridge (`digits = 37`).
+   satisfiability of the certificate premise of the `ct-bound-3` certificate bridge (`digits = 37`).
 -/
 
 @[expose] public section

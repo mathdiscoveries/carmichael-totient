@@ -17,7 +17,9 @@ Formalizes two tightly coupled multi-branch valuation descent frameworks:
 1. `ExactPowDvd p a x` (`p ^ a ∥ x`): `p ^ a ∣ x ∧ ¬ p ^ (a + 1) ∣ x`, binary split completeness
    (`exactPowDvd_or_succ_pow_dvd`), and unitary-divisor synthesis (`unitary_of_exactPowDvd_finset`).
 2. `ford_product_split_counterexample`: Multi-prime product generalization of Ford's Lemma 7.2
-   Step 1 — if `∏_{P ∈ S} (P - 1) = e * φ(d)` for a nonempty set `S` of primes, then `∃ P ∈ S, P ∣ x`.
+   Step 1 — for a unitary divisor `d ∣ x` (`Nat.Coprime d (x / d)`) and cofactor divisor
+   `e ∣ (x / d) / rad (x / d)`, if `∏_{P ∈ S} (P - 1) = e * φ(d)` for a nonempty set `S` of
+   primes, then `∃ P ∈ S, P ∣ x`.
 3. `CarmichaelValuationTree` & `carmichaelValuationTree_sound`: General multi-branch valuation
    tree supporting leaf lower bounds, unitary-divisor square forcing, binary prime-power splits
    (`p ^ k ∥ x` vs `p ^ (k + 1) ∣ x`), and multi-prime product splits.
@@ -1421,8 +1423,9 @@ theorem k10_bound_from_rung_certificate {K : ℕ} (cert : K10RungCertificate K) 
   · exact hx_tot ▸ k10_nonroot_closed hx_pos ha_ge2 hb_ge2 ha_exact.1 hb_exact.1 hroot
 
 /-- Concrete unconditional instantiation `K10RungCertificate 4` inside the Lean 4 kernel,
-witnessing non-vacuity of `K10RungCertificate` and `k10_bound_from_rung_certificate` across all
-roots `(a, b)` of `K = 4` (`2 ^ (a + 1) * 5 ^ (b - 1) < 10000`). -/
+witnessing satisfiability of the certificate premise `K10RungCertificate 4` (for
+`k10_bound_from_rung_certificate`) across all roots `(a, b)` of `K = 4`
+(`2 ^ (a + 1) * 5 ^ (b - 1) < 10000`). -/
 theorem k10RungCertificate_4 : K10RungCertificate 4 where
   trees a b hroot := by
     obtain ⟨ha2, hb2, hlt⟩ := hroot

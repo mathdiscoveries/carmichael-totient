@@ -10,8 +10,9 @@ public import CarmichaelTotient
 # Unified Pure-Kernel Axiom Verification Audit for Draft 5 (`CarmichaelTotient.MaxLean`)
 
 Prints the Lean 4 kernel axioms used by the 413 declarations listed below from the
-78-file `CarmichaelTotient.MaxLean` import closure (176 Draft-4 declarations + 237
-Max-Lean hardening declarations = 413 queries).
+77-file `CarmichaelTotient` import closure (176 Draft-4 declarations + 237 Max-Lean
+hardening declarations = 413 queries; `CarmichaelTotient/MaxLean.lean` is the 78th
+library file and is a pure re-export module without additional declarations).
 
 Scope: this file does not query every public declaration in that closure. It omits many
 public definitions, structures, inductive types, and abbreviations, among them the
