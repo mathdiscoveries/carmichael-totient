@@ -7,8 +7,6 @@ These are the programs of the paper, with the files they read and write. The Lea
 | `paper/ct_bound.py` | Deterministic forced-prime certificate producer past Schlafly and Wagon's sets, by Ford's runs, each with its Lucas primality certificate, and the lower bound on a counterexample x that they give. | Sections 4, 7 | used by `verify_spot_replay.py` |
 | `paper/ct_recheck.py` | Independent full rechecker for Carmichael forced-prime certificates: verifies every base certificate and every run line from scratch with code independent of the producer (ct_bound.py). | Sections 4, 7 | used by `verify_spot_replay.py` |
 | `paper/data/descent_check.py` | See the comment at its top; it also names files that are not here | not named in the text | used by `verify_forest.py` |
-| `paper/figures/make_figures.py` | Draw the branch diagram and the observed descent forest from recorded integers. | not named in the text | 2 s |
-| `paper/figures/make_hero.py` | Generate the panoramic 3-panel hero graphic for Carmichael's Totient Conjecture. | not named in the text | 1 s |
 | `paper/recompute.py` | Check the manuscript's literal example, aggregate arithmetic, transfers, and archived certificate manifest/receipt consistency. | Sections 4, 7 | 9 s |
 | `paper/verify_forest.py` | Verify the complete, pinned K=60 forest plus the negative regression. | Sections 4, 7 | 3 s |
 | `paper/verify_spot_replay.py` | Live deterministic end-to-end spot-replay of ct_bound.py and ct_recheck.py over the 2,000 certified seeds (25-seed run-0 slice for Cases I and II) plus all five RR6 planted-fault negative controls. | Sections 4, 7 | 2 s |
@@ -22,8 +20,8 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and gmpy2, matplotlib, numpy, ouropen_emit.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+They need Python 3 and gmpy2, numpy, ouropen_emit.
 
 ## Copies with changes
 
