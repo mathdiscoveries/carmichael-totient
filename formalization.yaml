@@ -151,6 +151,119 @@ sources:
     location: "Int. Math. Res. Not. IMRN 2014 (2014), no. 11, 2955-2971; https://arxiv.org/abs/1212.3498"
     relationship: background
     note: "Full text read. Background sieve reference cited in the companion paper."
+  - title: "On Carmichael's Conjecture"
+    authors:
+      - "Florentin Smarandache"
+    id: "https://arxiv.org/abs/0704.2453"
+    type: paper
+    location: "arXiv:0704.2453 (2007)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read. Shows that phi(x) = n has finitely many solutions for each n and derives divisibility conditions on a unique solution."
+  - title: "On the image of Euler's totient function"
+    authors:
+      - "Rodney Coleman"
+    id: "https://arxiv.org/abs/0910.2223"
+    type: paper
+    location: "arXiv:0910.2223 (2009)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Only the abstract was read. Studies properties of the image of Euler's totient function and the structure of the preimages of certain elements of that image."
+  - title: "Some remarks on Euler's totient function"
+    authors:
+      - "Rodney Coleman"
+    id: "https://arxiv.org/abs/1207.4446"
+    type: paper
+    location: "arXiv:1207.4446 (2012)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Only the abstract was read. Considers which even numbers are values of the totient function and the structure of the preimages of certain values."
+  - title: "The Family $X_{qp^s}$ for Distinct Primes $q,p$ in Connection with Carmichael's Totient Conjecture"
+    authors:
+      - "Tian-Xiao He"
+    id: "https://arxiv.org/abs/2610.34808"
+    type: paper
+    location: "arXiv:2610.34808 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and introduction read. Studies the solution sets of phi(n) = q p^s for distinct primes q and p, and leaves the values 2^s q with s >= 3 and q an odd prime open."
+  - title: "Some aspects of Carmichael's conjecture"
+    authors:
+      - "Walid Amin Ramadan-Jradi"
+    id: "https://doi.org/10.1017/S0004972700032123"
+    type: paper
+    location: "Bull. Austral. Math. Soc. 58 (1998), no. 1, 173-175"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read. Three-page published summary of a 1997 PhD thesis on Carmichael's conjecture, describing without proofs the form that a counterexample would take."
+  - title: "A note on Carmichael's conjecture"
+    authors:
+      - "A. A. Andrade"
+      - "G. Z. Cundari"
+    id: "https://doi.org/10.12732/ijam.v35i3.3"
+    type: paper
+    location: "Int. J. Appl. Math. 35 (2022), no. 3, 393-396"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read. Treats special cases of Carmichael's conjecture and gives no lower bound for a counterexample; nothing from it is used here."
+  - title: "Carmichael's Totient Conjecture and Fermat Primes"
+    authors:
+      - "Cathy Cannizzo"
+    id: "https://doi.org/10.13016/m2n5gm-vyx6"
+    type: paper
+    location: "University of Maryland, Baltimore County (2008)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Only the abstract was read. Studies how many solutions phi(x) = N has for particular N, and which values of N never occur."
+  - title: "The number of solutions of phi(x) = m"
+    authors:
+      - "Kevin Ford"
+    id: "https://doi.org/10.2307/121103"
+    type: paper
+    location: "Ann. of Math. (2) 150 (1999), no. 1, 283-311; https://arxiv.org/abs/math/9907204"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract and statement of Theorem 1 read. Proves Sierpinski's conjecture that for every integer k >= 2 there is an m for which phi(x) = m has exactly k solutions. Also arXiv:math/9907204."
+  - title: "The Investigation of Euler's Totient Function Preimages"
+    authors:
+      - "Ruslan Skuratovskii"
+    id: "https://doi.org/10.26855/jamc.2019.03.001"
+    type: paper
+    location: "Journal of Applied Mathematics and Computation 3 (2019), no. 3"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Only the abstract was read. Concerns lower bounds for the number of preimages of a totient value and a formula for that number at certain powers of two."
+  - title: "The Investigation of Euler's Totient Function Preimages for phi(n) = 2^m p_1^alpha p_2^beta and the Cardinality of Pre-totients in General Case"
+    authors:
+      - "Ruslan Skuratovskii"
+    id: "https://doi.org/10.37394/23206.2022.21.7"
+    type: paper
+    location: "WSEAS Trans. Math. 21 (2022), 44-52"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Only the abstract was read. Concerns the integers whose totient has the form 2^m p_1^alpha p_2^beta with distinct odd primes p_1 and p_2, and lower bounds for the number of preimages of a totient value."
+  - title: "An arithmetic function arising from Carmichael's conjecture"
+    authors:
+      - "Florian Luca"
+      - "Paul Pollack"
+    id: "https://doi.org/10.5802/jtnb.783"
+    type: paper
+    location: "J. Theor. Nombres Bordeaux 23 (2011), no. 3, 697-714"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Only the abstract and a zbMATH review were read. Studies the normal behavior of the number of solutions m of phi(m) = phi(n)."
+  - title: "On the special cases of Carmichael's totient conjecture"
+    authors:
+      - "Anthony G. Shannon"
+      - "Peter J.-S. Shiue"
+      - "Tian-Xiao He"
+      - "Christopher Saito"
+    id: "https://doi.org/10.7546/nntdm.2025.31.3.504-534"
+    type: paper
+    location: "Notes Number Theory Discrete Math. 31 (2025), no. 3, 504-534"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Read in part. Studies the solution sets of phi(n) = k for k = 2^t, 2p^s, 2^2 p and 2pq, where p and q are distinct primes."
 
 status:
   scope: >-
